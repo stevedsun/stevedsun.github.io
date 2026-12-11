@@ -2,7 +2,7 @@
 title: "Steve Sun"
 ---
 
-{{< ascii-fish >}}
+{{< ascii-sunrise >}}
 
 - Deconstruct complex problems.
 - Write about good software design taste.

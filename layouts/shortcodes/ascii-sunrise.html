@@ -2,7 +2,7 @@
   ASCII 日出画 —— 首页头图（静态，字符画 + 颜色渐变）。
   纯 HTML/CSS：<pre> 内按颜色分组的 ASCII 字符，无 JS、无外部依赖。
   天空为疏密渐变的抖动点阵；海面 ~ 波浪 + 金色倒影。
-  自带深色底色，不随主题变化。
+  无底色，与页面背景一致。注意：色块之间的空格必须保留，只裁剪行尾空格。
 */ -}}
 <pre class="ascii-sunrise" aria-hidden="true"><span style="color:#1a2050"> .    .. .     :  : .             . ..                   .</span>
 <span style="color:#222862">             ..  .    .    .           :   .:   : .: .</span>
@@ -11,18 +11,18 @@
 <span style="color:#463d9c">  .     .:   :    .       : :    .         :: .        :     .</span>
 <span style="color:#5843a2">       .      .     .  .      ..  . . .: .: .                 .</span>
 <span style="color:#6d48a2">  . . .  .  .      .       .</span><span style="color:#fff0a0">#########</span><span style="color:#6d48a2">...    ..       ..  . . : .</span>
-<span style="color:#834e9c">     . :  :        :</span><span style="color:#ffe27a">#################</span><span style="color:#834e9c">  . .      . .      ...</span>
-<span style="color:#9a558f"> .    ... :  :     .</span><span style="color:#ffd45e">###################</span><span style="color:#9a558f">..  .              ..</span>
+<span style="color:#834e9c">     . :  :        :    </span><span style="color:#ffe27a">#################</span><span style="color:#834e9c">  . .      . .      ...</span>
+<span style="color:#9a558f"> .    ... :  :     .   </span><span style="color:#ffd45e">###################</span><span style="color:#9a558f">..  .              ..</span>
 <span style="color:#b05f7d">.     . .:     .    .</span><span style="color:#ffc247">#######################</span><span style="color:#b05f7d">   : .  :  :   : .</span>
 <span style="color:#c36d68">   ::  .   ..  .  :.</span><span style="color:#ffaf33">#########################</span><span style="color:#c36d68"> .     .    :..  .</span>
 <span style="color:#d48155"> :..:  .. . . .  : .</span><span style="color:#ff9c21">#########################</span><span style="color:#d48155">  :   . :     :..</span>
 <span style="color:#e39a49">  .:  .  .:.:.   ...</span><span style="color:#ff8a12">#########################</span><span style="color:#e39a49">. ..   : . :  :..:.</span>
 <span style="color:#f0a04b">~~~~~~~~~~~~~~~~~~~~~</span><span style="color:#ffd76a">=======================</span><span style="color:#f0a04b">~~~~~~~~~~~~~~~~~~~~</span>
-<span style="color:#45426f">~~~~~~ ~~~~~ ~  ~~~~~~</span><span style="color:#f7bd4e">=======</span><span style="color:#f7bd4e">====</span><span style="color:#45426f">~</span><span style="color:#f7bd4e">======</span><span style="color:#f7bd4e">=</span><span style="color:#45426f">  ~~~~~~~ ~ ~    ~~~</span>
+<span style="color:#45426f">~~~~~~ ~~~~~ ~  ~~~~~~</span><span style="color:#f7bd4e">=======</span><span style="color:#45426f"> </span><span style="color:#f7bd4e">====</span><span style="color:#45426f">~</span><span style="color:#f7bd4e">======</span><span style="color:#45426f"> </span><span style="color:#f7bd4e">=</span><span style="color:#45426f">  ~~~~~~~ ~ ~    ~~~</span>
 <span style="color:#383a63"> ~~~~~~ ~~~~~ ~~~~  ~~~~</span><span style="color:#e8a83c">+++++</span><span style="color:#383a63">~</span><span style="color:#e8a83c">+++++</span><span style="color:#383a63">~</span><span style="color:#e8a83c">++</span><span style="color:#383a63">~~</span><span style="color:#e8a83c">+</span><span style="color:#383a63">~~~~~~~ ~~~~  ~ ~~  ~~~</span>
-<span style="color:#2c3156">~~~~ ~  ~ ~~~~~~~~~~~ ~</span><span style="color:#d1912e">++++++++++++</span><span style="color:#2c3156"> ~~~ ~~~~~~~~~~~ ~  ~~~~</span>
+<span style="color:#2c3156">~~~~ ~  ~ ~~~~~~~~~~~ ~   </span><span style="color:#d1912e">++++++++++++</span><span style="color:#2c3156"> ~~~ ~~~~~~~~~~~ ~  ~~~~</span>
 <span style="color:#22284a">~ ~~~~~~ ~~~~~~~~~~~~~~ ~~~~~</span><span style="color:#b57a24">********</span><span style="color:#22284a"> ~~~ ~~  ~  ~~~~~~~~ ~~~~ ~</span>
-<span style="color:#1a203e">   ~~ ~~~   ~~~~~~~ ~~~ ~ ~  ~~</span><span style="color:#9c6218">**</span><span style="color:#9c6218">*</span><span style="color:#1a203e"> ~~~ ~~  ~ ~ ~~ ~~~~~~~ ~~  ~</span>
+<span style="color:#1a203e">   ~~ ~~~   ~~~~~~~ ~~~ ~ ~  ~~</span><span style="color:#9c6218">**</span><span style="color:#1a203e"> </span><span style="color:#9c6218">*</span><span style="color:#1a203e"> ~~~ ~~  ~ ~ ~~ ~~~~~~~ ~~  ~</span>
 <span style="color:#131733"> ~~ ~~~~~~~ ~ ~~~~~~ ~~ ~~~~~~~~</span><span style="color:#7a4d12">.</span><span style="color:#131733">~~ ~~~ ~~~~ ~~ ~ ~  ~~~ ~ ~~~ ~</span></pre>
 <style>
 .ascii-sunrise {
@@ -31,13 +31,10 @@
   line-height: 1.15;
   width: fit-content;
   margin: 0 auto 1em;
-  padding: 0.9em 1.1em;
-  background: #141833;
-  border-radius: 8px;
   overflow: hidden;
   user-select: none;
 }
 @media (max-width: 600px) {
-  .ascii-sunrise { font-size: 7px; padding: 0.8em; }
+  .ascii-sunrise { font-size: 7px; }
 }
 </style>

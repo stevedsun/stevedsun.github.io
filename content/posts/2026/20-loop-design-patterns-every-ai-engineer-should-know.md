@@ -5,13 +5,14 @@ date: 2026-07-02T00:00:01+08:00
 categories: [AI]
 tags: [AI, loop, design-patterns, agent, translation]
 description: "Rahul 总结了生产级 AI 系统中反复出现的 20 个循环设计模式，覆盖质量改进、记忆循环、规划循环、探索循环和系统优化循环五大类别"
+via:
+  original: "20 Loop Design Patterns Every AI Engineer Should Know"
+  url: "https://x.com/sairahul1/status/2072258045460226373"
+  author: "Rahul (@sairahul1)"
+  note: "本文由 AI 翻译，可能包含错误"
 ---
 
 ![header](https://raw.githubusercontent.com/stevedsun/blog-img/main/20-loop-patterns-swirl-v2-header.png)
-
-> **原文**：[20 Loop Design Patterns Every AI Engineer Should Know](https://x.com/sairahul1/status/2072258045460226373)  
-> **作者**：Rahul (@sairahul1)  
-> **声明**：本文由 AI 翻译，可能包含错误
 
 大多数 AI 工程师知道如何构建一个 agent。
 

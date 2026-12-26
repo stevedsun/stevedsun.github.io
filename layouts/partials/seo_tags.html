@@ -1,6 +1,15 @@
 <!-- Primary Meta Tags -->
+{{ $desc := "" }}
+{{ if .Description }}
+  {{ $desc = .Description }}
+{{ else if .IsPage }}
+  {{/* Summary fallback: strip ASCII art / decoration, then truncate. */}}
+  {{ $desc = .Summary | plainify | chomp | replaceRE `[^\p{Han}\p{Latin}0-9，。、；：？！「」（）,.!?:;()\[\] ]` "" | truncate 140 }}
+{{ else }}
+  {{ $desc = .Site.Params.Description }}
+{{ end }}
 <meta name="title" content="{{ with .Title }}{{ . }}{{ else }}{{ .Site.Title }}{{ end }}" />
-<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ if .IsPage }}{{ .Summary }}{{ else }}{{ with .Site.Params.Description }}{{ . }}{{ end }}{{ end }}{{ end }}" />
+<meta name="description" content="{{ $desc }}" />
 <meta name="keywords" content="{{ if .IsPage }}{{ range $index, $tag := .Params.tags }}{{ $tag }},{{ end }}{{ else }}{{ range $plural, $terms := .Site.Taxonomies }}{{ range $term, $val := $terms }}{{ printf "%s," $term }}{{ end }}{{ end }}{{ end }}" />
 
 {{- /* Taxonomy/term pages (tags, categories) are thin content — don't index them. */ -}}

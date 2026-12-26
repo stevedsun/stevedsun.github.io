@@ -1,0 +1,16 @@
+{{- /* Recent posts — rendered inline on the homepage right under the
+       intro, ahead of the projects list (posts are this site's product). */ -}}
+{{ $posts := first 5 (where .Site.RegularPages "Section" "posts") }}
+{{ if gt (len $posts) 0 }}
+<h2>{{ i18n "recent_posts" }}</h2>
+<ul class="blog-posts">
+  {{ range $posts }}
+  <li>
+    <span class="grouped">
+      <i><time datetime='{{ .Date.Format "2006-01-02" }}' pubdate>{{ .Date.Format "1.2" }}</time></i>
+    </span>
+    <a href="{{ .Permalink }}">{{ .Title }}</a>
+  </li>
+  {{ end }}
+</ul>
+{{ end }}

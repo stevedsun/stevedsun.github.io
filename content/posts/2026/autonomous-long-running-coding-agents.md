@@ -6,13 +6,14 @@ categories: [AI]
 tags: [AI, Coding Agents, Translation, Claude Code, Autonomous]
 aliases: [/posts/autonomous-long-running-coding-agents/]
 description: "自主编程正从更好的提示词转向更好的控制系统。DAIR.AI Academy 分享了用目标、评估器、循环和工件来封装 Agent 的系统设计方法。"
+via:
+  original: "Autonomous Long-Running Coding Agents"
+  url: "https://x.com/omarsar0/status/2065880971031834786"
+  author: "Elvis（@omarsar0），DAIR.AI Academy"
+  note: "本文由 AI 翻译，可能包含错误"
 ---
 
 ![](https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-long-running-coding-agents-header.png)
-
-> **原文**：[Autonomous Long-Running Coding Agents](https://x.com/omarsar0/status/2065880971031834786)  
-> **作者**：Elvis（@omarsar0），DAIR.AI Academy  
-> **声明**：本文由 AI 翻译，可能包含错误
 
 ![](https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-cover.jpg)
 

@@ -5,13 +5,14 @@ date: 2026-06-25T17:00:00+08:00
 categories: [AI]
 tags: [AI, Automated Development, Engineering, Warp]
 description: "Warp CEO Zach Lloyd 的全员信——在 Automated Development 范式下，工程师的角色正从「写代码的人」转变为「造工厂的人」"
+via:
+  original: "We are now factory engineers, not product engineers"
+  url: "https://x.com/zachlloydtweets/status/2069789929073262945"
+  author: "Zach Lloyd"
+  note: "本文由 AI 翻译，可能包含错误"
 ---
 
 ![](https://raw.githubusercontent.com/stevedsun/blog-img/main/factory-engineers-header.png)
-
-> **原文**：[We are now factory engineers, not product engineers](https://x.com/zachlloydtweets/status/2069789929073262945)··
-> **作者**：Zach Lloyd··
-> **声明**：本文由 AI 翻译，可能包含错误
 
 ![](https://raw.githubusercontent.com/stevedsun/blog-img/main/factory-cover.jpg)
 

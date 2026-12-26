@@ -1,21 +1,26 @@
 ---
 title: "Steve Sun"
+description: "Deconstructing complex problems, writing about software design taste, and exploring engineering practices."
 ---
 
 {{< ascii-sunrise >}}
 
-- Deconstruct complex problems.
-- Write about good software design taste.
-- Explore engineering practices.
+I'm Steve Sun, a software architect. This is where I unpack complex problems and hone my taste for software design — from AI agents and Go to engineering practice, in long essays and short notes.
+
+{{< recent-posts >}}
 
 ---
 
 ## Projects
 
-- [Notion Graph View](https://github.com/stevedsun/notion-graph-view) - Generate a Roam Research-style network graph from your Notion pages.
-- [Useless Ideas Public API](https://q24.io/useless) - A public REST API serving quotes and ideas. Powered by [灵感买家俱乐部](https://club.q24.io/).
-- [Useless Ideas Chrome Extension](https://github.com/stevedsun/useless-idea-chrome-extension) - A Chrome extension that shows a random quote on every new tab.
-- [F1 MAP](https://f1.sund.site) - Interactive maps and information overview for F1 circuits.
+<div class="project-list">
+
+- [Notion Graph View](https://github.com/stevedsun/notion-graph-view) <span class="project-meta">2021 · Maintained</span> - Generate a Roam Research-style network graph from your Notion pages.
+- [Useless Ideas Public API](https://q24.io/useless) <span class="project-meta">Online</span> - A public REST API serving quotes and ideas. Powered by [灵感买家俱乐部](https://club.q24.io/).
+- [Useless Ideas Chrome Extension](https://github.com/stevedsun/useless-idea-chrome-extension) <span class="project-meta">2020 · Archived</span> - A Chrome extension that shows a random quote on every new tab.
+- [F1 MAP](https://f1.sund.site) <span class="project-meta">Online</span> - Interactive maps and information overview for F1 circuits.
+
+</div>
 
 ---
 

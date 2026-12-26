@@ -7,17 +7,14 @@ categories: [AI, Engineering]
 tags: [AI, Claude Code, Engineering, Translation, 工程管理, AI Agent]
 aliases: [/posts/running-an-ai-native-engineering-org/]
 description: "Anthropic Claude Code 工程总监 Fiona Fung 的实战分享：当 agentic coding 成为默认工作方式后，规划、审查、团队角色的四条被重写的规范。"
+via:
+  original: "Running an AI-native engineering org"
+  url: "https://claude.com/blog/running-an-ai-native-engineering-org"
+  author: "Fiona Fung，Anthropic Claude Code & Claude Cowork 工程总监"
+  note: "AI 辅助翻译"
 ---
 
 ![](https://raw.githubusercontent.com/stevedsun/blog-img/main/running-an-ai-native-engineering-org-header-900x383.png)
-
-> **原文**：[Running an AI-native engineering org](https://claude.com/blog/running-an-ai-native-engineering-org)
->
-> **作者**：Fiona Fung，Anthropic Claude Code & Claude Cowork 工程总监
->
-> **翻译**：AI 辅助翻译
-
----
 
 很多年的工程组织方式，从瀑布到敏捷，都建立在一个假设之上：**写代码是贵的那个环节。**
 

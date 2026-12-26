@@ -2,15 +2,43 @@
 {{ if eq .Type "posts" }}
 {{ if not .Params.menu }}
 <h1>{{ .Title }}</h1>
-{{ if .Date }}
-<p>
-  <i>
+{{/* Date + tags + (for translations) source info — one small meta block
+     in --text-color-secondary, not scattered <p>s in tertiary gray. */}}
+{{ if or .Date .Params.via }}
+<div class="post-meta-block">
+  {{ if .Date }}
+  <p class="post-meta">
     <time datetime='{{ .Date.Format "2006-01-02" }}' pubdate>
       {{ .Date.Format "2006-01-02" }}
     </time>
-  </i>
-</p>
+    {{ range (.GetTerms "tags") }}
+    <a href="{{ .Permalink }}">#{{ .LinkTitle }}</a>
+    {{ end }}
+  </p>
+  {{ end }}
+  {{ with .Params.via }}
+  <p class="post-meta post-meta-via">
+    {{ i18n "via_original" }}：<a href="{{ .url }}" rel="noopener">{{ .original }}</a>
+    · {{ i18n "via_author" }}：{{ if .authorurl }}<a href="{{ .authorurl }}" rel="noopener">{{ .author }}</a>{{ else }}{{ .author }}{{ end }}
+    {{ with .note }}· {{ . }}{{ end }}
+  </p>
+  {{ end }}
+</div>
 {{ end }}
+{{ end }}
+{{ else }}
+<h1>{{ .Title }}</h1>
+{{ end }}
+
+{{/* Collapsible in-content TOC — shown below 1280px where the fixed
+     sidebar doesn't fit; only rendered when the TOC has entries. */}}
+{{ if eq .Type "posts" }}
+{{ $tocEnabled := default .Site.Params.toc .Params.toc }}
+{{ if and $tocEnabled (findRE "<li" .TableOfContents) }}
+<details class="toc-inline">
+  <summary>{{ i18n "toc_title" }}</summary>
+  <div class="toc-nav">{{ .TableOfContents }}</div>
+</details>
 {{ end }}
 {{ end }}
 
@@ -98,18 +126,65 @@
 </script>
 </div>
 
-<p>
-  {{ range (.GetTerms "tags") }}
-  <a href="{{ .Permalink }}">#{{ .LinkTitle }}</a>
-  {{ end }}
-</p>
-
-<!-- Place the TOC at the end to ensure the article content loads first. -->
+{{/* Fixed sidebar TOC — ≥1280px only (CSS), wrapped in .toc-nav so the
+     existing styles actually match the DOM Hugo emits. */}}
+{{ if eq .Type "posts" }}
 {{ $tocEnabled := default .Site.Params.toc .Params.toc }}
-{{ if $tocEnabled }}
-<div class="toc">
-{{ .TableOfContents }}
-</div>
+{{ if and $tocEnabled (findRE "<li" .TableOfContents) }}
+<aside class="toc" aria-label="{{ i18n "toc_title" }}">
+  <div class="toc-nav">{{ .TableOfContents }}</div>
+</aside>
+<script>
+(function () {
+  // Highlight the TOC entry of the section currently in view.
+  var links = document.querySelectorAll('.toc a[href^="#"], .toc-inline a[href^="#"]');
+  if (!links.length) return;
+
+  function hrefId(link) {
+    var h = link.getAttribute('href').slice(1);
+    try { return decodeURIComponent(h); } catch (e) { return h; }
+  }
+
+  var byId = {}, i;
+  for (i = 0; i < links.length; i++) {
+    var id = hrefId(links[i]);
+    if (!byId[id]) byId[id] = [];
+    byId[id].push(links[i]);
+  }
+
+  var headings = [];
+  var all = document.querySelectorAll('h2, h3, h4');
+  for (i = 0; i < all.length; i++) {
+    if (all[i].id && byId[all[i].id]) headings.push(all[i]);
+  }
+  if (!headings.length) return;
+
+  var activeId = null;
+  function setActive(id) {
+    if (activeId === id) return;
+    activeId = id;
+    for (var j = 0; j < links.length; j++) links[j].classList.remove('active');
+    var group = byId[id];
+    if (group) for (var k = 0; k < group.length; k++) group[k].classList.add('active');
+  }
+
+  function update() {
+    var line = window.innerHeight * 0.33;
+    var id = headings[0].id;
+    for (var j = 0; j < headings.length; j++) {
+      if (headings[j].getBoundingClientRect().top <= line) id = headings[j].id;
+      else break;
+    }
+    setActive(id);
+  }
+
+  var io = new IntersectionObserver(update, { rootMargin: '0px 0px -67% 0px' });
+  for (i = 0; i < headings.length; i++) io.observe(headings[i]);
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+{{ end }}
 {{ end }}
 
 {{ end }}

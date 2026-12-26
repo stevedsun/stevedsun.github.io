@@ -6,16 +6,14 @@ categories: [AI]
 tags: [AI, AI-First, Engineering, Translation, AI Agent]
 aliases: [/posts/why-your-ai-first-strategy-translation/]
 description: "CREAO CTO Peter Pang 的实战报告：99% 生产代码由 AI 编写，每天 3-8 次生产部署，25 人团队如何重新设计工程流程。"
+via:
+  original: "Why Your \"AI-First\" Strategy Is Probably Wrong"
+  url: "https://x.com/intuitiveml/status/2043545596699750791"
+  author: "Peter Pang"
+  note: "本文由 AI 翻译，可能包含错误"
 ---
-
 
 ![](https://raw.githubusercontent.com/stevedsun/blog-img/main/ai-first-strategy-header-900x383.png)
-
-> **原文**：[Why Your "AI-First" Strategy Is Probably Wrong](https://x.com/intuitiveml/status/2043545596699750791)  
-> **作者**：Peter Pang  
-> **声明**：本文由 AI 翻译，可能包含错误
-
----
 
 我们 99% 的生产代码由 AI 编写。上周二，我们上午 10 点发布了一个新功能，中午做了 A/B 测试，下午 3 点因为数据不通过把它下线了。下午 5 点，我们发布了更好的版本。三个月前，这样一个循环需要六周。
 

@@ -5,9 +5,13 @@
   <small>
     <a href="{{ "blog" | relURL }}">{{ i18n "clear_filter" }}</a>
   </small>
+  {{ else }}
+  <h1>{{ .Title }}</h1>
   {{ end }}
   {{ if .Site.Params.postSearch }}
-  <input id="search-input" type="text" placeholder="{{ i18n "search_placeholder" }}" style="margin-top: 16px" />
+  <input id="search-input" class="search-input" type="text"
+         placeholder="{{ i18n "search_placeholder" }}"
+         aria-label="{{ i18n "search_label" }}" />
   <script>
     // 等待 DOM 完全加载后执行
     document.addEventListener('DOMContentLoaded', function () {
@@ -15,6 +19,7 @@
       const searchInput = document.getElementById('search-input');
       const posts = document.querySelectorAll('.blog-posts li');
       const years = document.querySelectorAll('.blog-posts h3');
+      const searchEmpty = document.getElementById('search-empty');
 
       // 更新搜索结果
       function updateSearchResults(searchTerm) {
@@ -43,6 +48,9 @@
         const countText = '{{ printf (i18n "post_count") 0 }}'.replace('0', visiblePosts);
         document.getElementById('post-count').innerHTML = countText;
         {{ end }}
+
+        // 空态：给一句说明，而不是只有「共 0 篇」
+        if (searchEmpty) searchEmpty.hidden = visiblePosts > 0;
       }
 
       searchInput.addEventListener('input', function () {
@@ -87,6 +95,9 @@
     </li>
     {{ end }}
   </ul>
+  {{ if .Site.Params.postSearch }}
+  <p id="search-empty" class="search-empty" hidden>{{ i18n "no_search_results" }}</p>
+  {{ end }}
   {{ if .Data.Singular }}
   {{else}}
   <small>

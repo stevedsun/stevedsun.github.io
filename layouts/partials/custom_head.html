@@ -39,7 +39,12 @@
   {{ if not $absImage }}{{ $absImage = "images/share.png" }}{{ end }}
 
   {{ $desc := "" }}
-  {{ with .Description }}{{ $desc = . }}{{ else }}{{ $desc = .Summary }}{{ end }}
+  {{ with .Description }}
+    {{ $desc = . }}
+  {{ else }}
+    {{/* Summary fallback: strip ASCII art / decoration, then truncate. */}}
+    {{ $desc = .Summary | plainify | chomp | replaceRE `[^\p{Han}\p{Latin}0-9，。、；：？！「」（）,.!?:;()\[\] ]` "" | truncate 140 }}
+  {{ end }}
   {{ $desc = $desc | plainify | chomp }}
 
   {{ $authorName := .Site.Title }}

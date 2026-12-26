@@ -122,6 +122,11 @@ noclasses = false
 lineNos = false
 style = "friendly"
 
+# 允许正文里的内联 HTML（首页项目列表的 <span>、旧文里的 <img> 等）。
+# 默认 false 会把原始 HTML 静默丢成 <!-- raw HTML omitted -->。
+[markup.goldmark.renderer]
+unsafe = true
+
 [markup.tableOfContents]
 # 从 h2 开始到 h4 结束，后续的 h 等级将不会被渲染
 # From h2 to h4, subsequent h levels will not be rendered.

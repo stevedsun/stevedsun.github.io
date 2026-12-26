@@ -6,15 +6,14 @@ categories: [AI]
 tags: [AI, Human Value, Translation, Philosophy]
 aliases: [/posts/you-can-just-say-it/]
 description: "Caleb Gross 的一篇短文：当人们试图用人类与 AI 的能力差距来论证人类价值时，他们其实没必要绕这个弯。"
+via:
+  original: "You Can Just Say It"
+  url: "https://noperator.dev/posts/you-can-just-say-it/"
+  author: "Caleb Gross"
+  authorurl: "https://x.com/noperator"
 ---
 
 ![](https://raw.githubusercontent.com/stevedsun/blog-img/main/you-can-just-say-it-header-900x383.png)
-
-> **原文**：[You Can Just Say It](https://noperator.dev/posts/you-can-just-say-it/)
->
-> **作者**：Caleb Gross（[@noperator](https://x.com/noperator)）
-
----
 
 有一种评估人类及其创造性产物价值的奇怪论证范式，大致长这样：在 AI 时代，某些角色还是应该优先用人类，因为 AI 永远无法执行该角色所需的任务。或者，至少人类做得更好。又或者，人类和 AI 的输出看起来可能差不多，但人类的产物更优，有一些微妙的风格原因是 AI 无法复制的。再或者，至少 AI 无法一致地复制它。
 

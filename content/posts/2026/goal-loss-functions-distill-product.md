@@ -7,13 +7,15 @@ categories: [AI]
 tags: [AI, Agent, Loss-Function, Translation, LLM, Codex]
 aliases: [/posts/goal-loss-functions-distill-product/]
 description: "Elvis 分享如何用 Loss Function Development (LFD) 让 AI agent 在 30 小时内、花 40 美元完成一次完整的产品逆向工程"
+via:
+  original: "/goal + Loss Functions: How to Distill a Product in 30 Hours with One Prompt [Full Playbook]"
+  url: "https://x.com/elvissun/status/2065035615800864954"
+  author: "Elvis"
+  authorurl: "https://x.com/elvissun"
+  note: "AI 辅助翻译"
 ---
 
 ![](https://raw.githubusercontent.com/stevedsun/blog-img/main/goal-loss-functions-distill-product-header-900x383.png)
-
-> **原文**：[`/goal + Loss Functions: How to Distill a Product in 30 Hours with One Prompt [Full Playbook]`](https://x.com/elvissun/status/2065035615800864954)
-> **作者**：Elvis ([@elvissun](https://x.com/elvissun))
-> **翻译**：AI 辅助翻译
 
 99% 的人用 `/goal` 和 agent loop 的方式是错的。
 

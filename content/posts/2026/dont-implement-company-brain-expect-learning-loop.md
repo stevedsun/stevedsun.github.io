@@ -6,13 +6,14 @@ categories: [AI]
 tags: [AI, Learning Loop, Company Brain, Translation, Seth Rosen, Organizational AI]
 aliases: [/posts/dont-implement-company-brain-expect-learning-loop/]
 description: "Seth Rosen 回应 Satya Nadella 的爆文，提出长期 AI 战略的核心是学习循环，而不是把全公司塞进一个知识图谱。"
+via:
+  original: "Please don't implement a \"company brain\" and expect a learning loop"
+  url: "https://x.com/sethrosen/status/2066534763511316540"
+  author: "Seth Rosen"
+  note: "本文由 AI 翻译，可能包含错误"
 ---
 
 ![](https://raw.githubusercontent.com/stevedsun/blog-img/main/dont-implement-company-brain-header-900x383.png)
-
-> **原文**：[Please don't implement a "company brain" and expect a learning loop](https://x.com/sethrosen/status/2066534763511316540)  
-> **作者**：Seth Rosen  
-> **声明**：本文由 AI 翻译，可能包含错误
 
 Satya 的那篇[推文](https://x.com/satyanadella/status/2066182223213293753?s=20)爆了，不奇怪。
 

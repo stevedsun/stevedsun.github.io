@@ -2,9 +2,11 @@
   ASCII 日出画 —— 首页头图（静态，字符画 + 颜色渐变）。
   纯 HTML/CSS：<pre> 内按颜色分组的 ASCII 字符，无 JS、无外部依赖。
   天空为疏密渐变的抖动点阵；海面 ~ 波浪 + 金色倒影。
+  两份字符画按视口切换：宽版 ~56 列（桌面），窄版 ~36 列（手机）。
+  手机不再靠把字号硬缩到 7px —— 细节会糊，直接换成窄版字符画。
   无底色，与页面背景一致。注意：色块之间的空格必须保留，只裁剪行尾空格。
 */ -}}
-<pre class="ascii-sunrise" aria-hidden="true"><span style="color:#1a2050"> .    .. .     :  : .             . ..                   .</span>
+<pre class="ascii-sunrise ascii-sunrise--wide" aria-hidden="true"><span style="color:#1a2050"> .    .. .     :  : .             . ..                   .</span>
 <span style="color:#222862">             ..  .    .    .           :   .:   : .: .</span>
 <span style="color:#2c3076">   .    .   .  :     .     .            :    .  .         .    .</span>
 <span style="color:#38378a">  :.   :               .  .     :    :   ..         . :     .</span>
@@ -24,6 +26,21 @@
 <span style="color:#22284a">~ ~~~~~~ ~~~~~~~~~~~~~~ ~~~~~</span><span style="color:#b57a24">********</span><span style="color:#22284a"> ~~~ ~~  ~  ~~~~~~~~ ~~~~ ~</span>
 <span style="color:#1a203e">   ~~ ~~~   ~~~~~~~ ~~~ ~ ~  ~~</span><span style="color:#9c6218">**</span><span style="color:#1a203e"> </span><span style="color:#9c6218">*</span><span style="color:#1a203e"> ~~~ ~~  ~ ~ ~~ ~~~~~~~ ~~  ~</span>
 <span style="color:#131733"> ~~ ~~~~~~~ ~ ~~~~~~ ~~ ~~~~~~~~</span><span style="color:#7a4d12">.</span><span style="color:#131733">~~ ~~~ ~~~~ ~~ ~ ~  ~~~ ~ ~~~ ~</span></pre>
+<pre class="ascii-sunrise ascii-sunrise--narrow" aria-hidden="true"><span style="color:#1a2050">  .   ..  :  .     .   :  .  .</span>
+<span style="color:#222862">    :  .    .   :   .  :   .   .</span>
+<span style="color:#38378a"> .   .  :   .    .   :   .   .  .</span>
+<span style="color:#5843a2"> .. .:   . </span><span style="color:#fff0a0">####</span><span style="color:#5843a2">  :.. .   .  .       </span>
+<span style="color:#834e9c">   :     :</span><span style="color:#ffe27a">######</span><span style="color:#834e9c">     :    .   :     </span>
+<span style="color:#9a558f"> :       </span><span style="color:#ffd45e">########</span><span style="color:#9a558f">     :      ... :  </span>
+<span style="color:#c36d68"> .      </span><span style="color:#ffaf33">##########</span><span style="color:#c36d68">      ..   . :   :</span>
+<span style="color:#e39a49">   .   </span><span style="color:#ff8a12">############</span><span style="color:#e39a49">          :      </span>
+<span style="color:#f0a04b">~~~~~~~</span><span style="color:#ffd76a">============</span><span style="color:#f0a04b">~~~~~~~~~~~~~~~~~</span>
+<span style="color:#45426f">~~~~~~~</span><span style="color:#f7bd4e">======</span><span style="color:#45426f">~~</span><span style="color:#f7bd4e">==</span><span style="color:#45426f">~~~~~~~~~~~~~~~~~~~</span>
+<span style="color:#383a63">~~~~~~~~</span><span style="color:#e8a83c">+++++</span><span style="color:#383a63">~</span><span style="color:#e8a83c">++</span><span style="color:#383a63">~~~~~~~~~~~~~~~~~~~~</span>
+<span style="color:#2c3156">~~~~~~~~~~</span><span style="color:#d1913e">+++++</span><span style="color:#2c3156">~~~~~~~~~~~~~~~~~~~~~</span>
+<span style="color:#22284a">~~~~~~~~~~</span><span style="color:#b57a24">****</span><span style="color:#22284a">~~~~~~~~~~~~~~~~~~~~~~</span>
+<span style="color:#1a203e">~~~~~~~~~~~</span><span style="color:#9c6218">***</span><span style="color:#1a203e">~~~~~~~~~~~~~~~~~~~~~~</span>
+<span style="color:#131733">~~~~~~~~~~~</span><span style="color:#7a4d12">..</span><span style="color:#131733">~~~~~~~~~~~~~~~~~~~~~~~</span></pre>
 <style>
 .ascii-sunrise {
   font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
@@ -34,7 +51,12 @@
   overflow: hidden;
   user-select: none;
 }
+.ascii-sunrise--narrow {
+  font-size: 12px;
+  display: none;
+}
 @media (max-width: 600px) {
-  .ascii-sunrise { font-size: 7px; }
+  .ascii-sunrise--wide { display: none; }
+  .ascii-sunrise--narrow { display: block; }
 }
 </style>

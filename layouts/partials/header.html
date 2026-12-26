@@ -1,0 +1,7 @@
+{{/* Overrides the theme's header: the site name is a 22px link, not an h1.
+     Every page keeps exactly one h1 — its own heading. On the homepage the
+     site title itself is that h1 (inline, same size). */}}
+<a href="{{ "" | relURL }}" class="site-title">
+  {{- if .IsHome }}<h1>{{ .Site.Title }}</h1>{{ else }}{{ .Site.Title }}{{ end -}}
+</a>
+<nav>{{- partial "nav.html" . -}}</nav>

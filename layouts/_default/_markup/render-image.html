@@ -1,0 +1,44 @@
+{{- /* Overrides the theme's image hook.
+     Empty alt = decorative: render a bare <img alt="" aria-hidden>, no
+     <figure>, so no empty <figcaption> pollutes the DOM.
+     Non-empty alt keeps the theme's figure/caption (and zoom) markup. */ -}}
+{{- if .Text -}}
+<figure
+    class="image-caption{{ if $.Page.Site.Params.imageZoom }} image-zoom-container{{ end }}"
+>
+    {{ if $.Page.Site.Params.imageZoom }}
+    <input
+        type="checkbox"
+        id="img-{{ substr (md5 .Destination) 0 8 }}"
+        class="image-zoom-toggle"
+        aria-label="放大图片：{{ .Text }}"
+    />
+    <label
+        for="img-{{ substr (md5 .Destination) 0 8 }}"
+        class="image-zoom-label"
+    >
+        <img
+            src="{{ .Destination | safeURL }}"
+            alt="{{ .Text }}"
+            loading="lazy"
+            class="zoomable-image"
+        />
+    </label>
+    <label
+        for="img-{{ substr (md5 .Destination) 0 8 }}"
+        class="image-zoom-overlay"
+    >
+        <img
+            src="{{ .Destination | safeURL }}"
+            alt="{{ .Text }}"
+            class="zoomable-image"
+        />
+    </label>
+    {{ else }}
+    <img src="{{ .Destination | safeURL }}" alt="{{ .Text }}" loading="lazy" />
+    {{ end }}
+    <figcaption>{{ .Text }}</figcaption>
+</figure>
+{{- else -}}
+<img src="{{ .Destination | safeURL }}" alt="" aria-hidden="true" loading="lazy" />
+{{- end -}}

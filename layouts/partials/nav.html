@@ -1,4 +1,5 @@
-<a href="{{ .Site.Home.RelPermalink }}">{{ i18n "home" }}</a>
-{{ range .Site.Menus.main }}
-<a href="{{ .URL }}">{{ .Name }}</a>
+{{/* Current section gets aria-current="page"; styling lives in style.html. */}}
+<a href="{{ .Site.Home.RelPermalink }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ i18n "home" }}</a>
+{{ range .Site.Menus.main }}{{ $current := eq $.RelPermalink .URL }}{{ if and (not $current) (not $.IsHome) }}{{ with .Page }}{{ if and .IsSection (eq $.Section .Section) }}{{ $current = true }}{{ end }}{{ end }}{{ end }}
+<a href="{{ .URL }}"{{ if $current }} aria-current="page"{{ end }}>{{ .Name }}</a>
 {{ end }}

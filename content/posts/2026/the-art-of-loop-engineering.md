@@ -5,13 +5,14 @@ date: 2026-06-18T00:00:01+08:00
 categories: [AI]
 tags: [agent, loop engineering, langchain]
 description: "Agent 的潜力在于你围绕它们构建的循环——四个层级的循环堆叠，从基础 agent 到自动改进的爬坡循环。"
+via:
+  original: "The Art of Loop Engineering"
+  url: "https://x.com/sydneyrunkle/status/2066928783534289358"
+  author: "Sydney Runkle (LangChain)"
+  note: "本文由 AI 翻译，可能包含错误"
 ---
 
 ![](https://raw.githubusercontent.com/stevedsun/blog-img/main/the-art-of-loop-engineering-header.png)
-
-> **原文**：[The Art of Loop Engineering](https://x.com/sydneyrunkle/status/2066928783534289358)··
-> **作者**：Sydney Runkle (LangChain)··
-> **声明**：本文由 AI 翻译，可能包含错误
 
 Agent 之所以有用，是因为它们能通过在真实世界中采取行动来帮我们自动化工作。但要让 agent 可靠地完成有价值的工作，光有一个好模型是不够的——还需要一个精心设计的 harness（控制框架），且这个 harness 要适配具体的任务集。
 

@@ -26,7 +26,10 @@
     --bg-color-tertiary: #F5F1E8;    /* blockquote / aside bg */
     --text-color-primary: #2A2722;
     --text-color-secondary: #5C5750;
-    --text-color-tertiary: #8C8780;
+    /* ≥ 4.5:1 on the paper bg (AA for small text) */
+    --text-color-tertiary: #6E6A63;
+    /* Links read as body text in both themes; the dashed underline marks them.
+       Amber (--accent) is reserved for hover / emphasis. */
     --link-color: #2A2722;
     --link-visited-color: #6B6259;
     --border-color: rgba(42, 39, 34, 0.12);   /* hairline */
@@ -34,7 +37,7 @@
     --upvoted-color: #C9A66B;       /* minimal use accent (warm sand) */
     --accent: #C9A66B;
 
-    --paper-texture-opacity: 0.06;
+    --paper-texture-opacity: 0.02;
     --paper-blend: multiply;
 }
 
@@ -46,14 +49,14 @@
     --bg-color-tertiary: #2C2820;
     --text-color-primary: #E8E4DC;
     --text-color-secondary: #B8B2A8;
-    --text-color-tertiary: #807A72;
-    --link-color: #C9A66B;
-    --link-visited-color: #B8956A;
+    --text-color-tertiary: #9A938A;
+    --link-color: #E8E4DC;
+    --link-visited-color: #B8B2A8;
     --border-color: rgba(232, 228, 220, 0.14);
     --border-color-strong: rgba(232, 228, 220, 0.24);
     --upvoted-color: #C9A66B;
     --accent: #C9A66B;
-    --paper-texture-opacity: 0.08;
+    --paper-texture-opacity: 0.04;
     --paper-blend: screen;
 }
 
@@ -65,14 +68,14 @@
         --bg-color-tertiary: #2C2820;
         --text-color-primary: #E8E4DC;
         --text-color-secondary: #B8B2A8;
-        --text-color-tertiary: #807A72;
-        --link-color: #C9A66B;
-        --link-visited-color: #B8956A;
+        --text-color-tertiary: #9A938A;
+        --link-color: #E8E4DC;
+        --link-visited-color: #B8B2A8;
         --border-color: rgba(232, 228, 220, 0.14);
         --border-color-strong: rgba(232, 228, 220, 0.24);
         --upvoted-color: #C9A66B;
         --accent: #C9A66B;
-        --paper-texture-opacity: 0.08;
+        --paper-texture-opacity: 0.04;
         --paper-blend: screen;
     }
 }
@@ -122,7 +125,7 @@ h1, h2, h3, h4, h5, h6 {
     line-height: 1.25;
 }
 
-h1 { font-size: 2rem; margin-top: 0; }
+h1 { font-size: clamp(2.25rem, 5vw, 2.75rem); margin-top: 0; }
 h2 { font-size: 1.55rem; }
 h3 { font-size: 1.25rem; }
 h4 { font-size: 1.1rem; color: var(--text-color-secondary); }
@@ -151,23 +154,42 @@ a:visited {
     color: var(--link-visited-color);
 }
 
+/* Keyboard focus is always visible (2px amber ring). */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
 /* ============================================================
    Title (header) & nav
    ============================================================ */
-.title {
+/* Site title in the header — never an h1 (each page's h1 is its own
+   heading); 22px / 600 so it doesn't compete with article titles. */
+.site-title {
     text-decoration: none;
     border: 0;
     font-family: var(--font-primary);
+    font-size: 22px;
+    font-weight: 600;
     color: var(--text-color-primary);
 }
 
-.title:hover {
+.site-title:hover {
     text-decoration: none;
     color: var(--accent);
 }
 
-.title span {
-    font-weight: 400;
+/* On the homepage the site title doubles as the page's single h1. */
+.site-title h1 {
+    display: inline;
+    font-size: 1em;
+    font-weight: 600;
+    margin: 0;
+    line-height: inherit;
 }
 
 nav a {
@@ -179,6 +201,11 @@ nav a {
 nav a:hover {
     color: var(--accent);
     text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+    color: var(--text-color-primary);
+    font-weight: 500;
 }
 
 textarea {
@@ -259,7 +286,34 @@ i { font-style: normal; }
 time {
     font-family: var(--font-secondary);
     font-size: 14px;
-    color: var(--text-color-tertiary);
+    color: inherit;
+}
+
+/* ============================================================
+   Post meta — date + tags + (for translations) source info,
+   as one small block under the title instead of scattered <p>s
+   ============================================================ */
+.post-meta-block {
+    margin: 0.4em 0 2em;
+}
+
+.post-meta {
+    font-size: 0.85em;
+    color: var(--text-color-secondary);
+    margin: 0.35em 0;
+}
+
+.post-meta a {
+    color: var(--text-color-secondary);
+    margin-left: 0.4em;
+}
+
+.post-meta a:first-of-type {
+    margin-left: 0.75em;
+}
+
+.post-meta-via a:first-of-type {
+    margin-left: 0;
 }
 
 /* ============================================================
@@ -326,7 +380,7 @@ footer {
     padding: 32px 0;
     text-align: center;
     font-size: var(--font-size-secondary);
-    color: var(--text-color-tertiary);
+    color: var(--text-color-secondary);
     margin-top: 4em;
     border-top: 1px solid var(--border-color);
 }
@@ -362,14 +416,67 @@ ul.blog-posts li a:visited {
 }
 
 /* ============================================================
-   TOC sidebar (preserved from theme) — adjust colors for serif
+   Search input on /posts/ — styled, no UA default chrome
    ============================================================ */
-div.toc {
+input.search-input {
+    width: 100%;
+    max-width: 320px;
+    margin-top: 16px;
+    padding: 8px 12px;
+    font-size: 16px;   /* ≥16px so iOS Safari doesn't zoom on focus */
+    font-family: var(--font-body);
+    color: var(--text-color-primary);
+    background: var(--bg-color-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+input.search-input::placeholder {
+    color: var(--text-color-tertiary);
+}
+
+input.search-input:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+    border-color: var(--accent);
+}
+
+.search-empty {
+    color: var(--text-color-secondary);
+    margin-top: 12px;
+}
+
+/* ============================================================
+   Project list (homepage) — year/status meta, hover arrow
+   ============================================================ */
+.project-list .project-meta {
+    color: var(--text-color-tertiary);
+    font-size: 0.82em;
+    margin-left: 0.35em;
+}
+
+.project-list li > a:first-child:hover::after,
+.project-list li > a:first-child:focus-visible::after {
+    content: " →";
+    color: var(--accent);
+}
+
+/* ============================================================
+   TOC — two faces, one source of truth.
+   ≥1280px: fixed sidebar next to the content column.
+   <1280px: collapsible <details> block at the top of the post
+   (a 135px-wide sidebar between 992–1100px would wrap every
+   Chinese title into 3 lines, so it only appears when it fits).
+   ============================================================ */
+.toc {
+    display: none;
     position: fixed;
     top: 50%;
     left: calc((100vw + var(--width-max)) / 2);
     transform: translateY(-50%);
     width: calc((90vw - var(--width-max)) / 2);
+    max-width: 320px;
     max-height: 80vh;
     overflow-y: auto;
     border: none;
@@ -380,7 +487,13 @@ div.toc {
     scrollbar-width: none;
 }
 
-div.toc::-webkit-scrollbar {
+@media (min-width: 1280px) {
+    .toc {
+        display: block;
+    }
+}
+
+.toc::-webkit-scrollbar {
     display: none;
 }
 
@@ -401,9 +514,9 @@ div.toc::-webkit-scrollbar {
 .toc-nav a {
     display: block;
     text-decoration: none;
-    color: transparent;
+    color: var(--text-color-tertiary);
     padding: 0 12px;
-    transition: all 0.2s ease;
+    transition: color 0.2s ease;
     font-size: 0.9rem;
     line-height: 1.4;
     text-align: left;
@@ -412,10 +525,6 @@ div.toc::-webkit-scrollbar {
     text-overflow: ellipsis;
     max-width: 100%;
     font-family: var(--font-primary);
-}
-
-.toc-nav:hover a {
-    color: var(--text-color-tertiary);
 }
 
 .toc-nav a::before {
@@ -448,6 +557,47 @@ div.toc::-webkit-scrollbar {
 .toc-nav a.active::before,
 .toc-nav a:hover::before {
     background-color: var(--accent);
+}
+
+/* Collapsible in-content TOC — the mobile/medium-width face. */
+.toc-inline {
+    display: none;
+    margin: 0 0 2em;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background: var(--bg-color-tertiary);
+}
+
+.toc-inline summary {
+    cursor: pointer;
+    padding: 10px 14px;
+    font-weight: 600;
+    font-size: 0.9em;
+    color: var(--text-color-secondary);
+}
+
+.toc-inline[open] summary {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.toc-inline .toc-nav {
+    padding: 10px 8px;
+}
+
+/* Unlike the sidebar, inline entries wrap long titles instead
+   of ellipsizing them. */
+.toc-inline .toc-nav a {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    line-height: 1.5;
+    padding: 3px 10px;
+}
+
+@media (max-width: 1279.98px) {
+    .toc-inline {
+        display: block;
+    }
 }
 
 /* ============================================================
@@ -642,10 +792,6 @@ body:has(.image-zoom-toggle:checked) {
         max-width: 100%;
         margin-left: auto;
         margin-right: auto;
-    }
-
-    div.toc {
-        display: none;
     }
 
     .image-zoom-label {

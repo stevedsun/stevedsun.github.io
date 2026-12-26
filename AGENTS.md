@@ -51,13 +51,25 @@ Body text and headings use **different** font families. This is deliberate; don'
 | Body text, lists, blockquotes, tables, nav, footer | sans — `Inter` + `Noto Sans SC` (思源黑体) | `--font-body` |
 | `h1`–`h6`, site title (`.title`), TOC (`.toc-nav a`) | serif — `Source Serif 4` + `Noto Serif SC` (思源宋体) | `--font-primary` |
 
-- Defined in `layouts/partials/style.html`; the Google Fonts `<link>` is in
+- Defined in `layouts/partials/style.html`; the fonts `<link>` is in
   `layouts/partials/custom_head.html`. Both families must stay in that one link
   tag (`display=swap`).
+- **Fonts are served via `fonts.loli.net` / `gstatic.loli.net`** (Google Fonts
+  mainland-China mirror), NOT fonts.googleapis.com — the primary audience is in
+  China where Google hosts are blocked (a blocked render-blocking stylesheet
+  stalls first paint). Same css2 API; if the mirror ever dies, swap hosts back
+  or to another mirror in one place. Only actually-used weights are requested
+  (serif 400/600/700, sans 400/500/600/700).
+- KaTeX + Mermaid load from `registry.npmmirror.com` (Alibaba npm mirror) for
+  the same reason — cdn.jsdelivr.net is unreliable in mainland China. Versions
+  are pinned (`katex@0.16.11`, `mermaid@10.9.8`).
+- `--font-primary` puts `Source Serif 4` **before** `Charter`: Charter is
+  macOS-only, so leading with it made Mac render different heading glyphs than
+  every other platform. Keep the webfont first.
 - Inline `strong` / `b` has **no** `font-family` of its own — it inherits, so it
   renders sans inside a paragraph and serif inside a heading. Keep it that way.
-- `.title` and `.toc-nav a` set `font-family` explicitly because they no longer
-  inherit a serif body.
+- `.site-title` and `.toc-nav a` set `font-family` explicitly because they no
+  longer inherit a serif body.
 
 ## Bilingual post rule — mandatory check before every new post
 

@@ -7,8 +7,10 @@
 :root {
     --width-max: 720px;
 
-    /* Typography */
-    --font-primary: 'Charter', 'Bitstream Charter', 'Source Serif 4', 'Lora',
+    /* Typography — Source Serif 4 leads so every platform renders the same
+       glyphs now that the webfont actually loads via the China-reachable
+       mirror. Charter (macOS-only) stays as an offline fallback. */
+    --font-primary: 'Source Serif 4', 'Charter', 'Bitstream Charter', 'Lora',
                      'Source Han Serif SC', 'Noto Serif SC', serif;
     /* Body text is sans (思源黑体 / Source Han Sans). Headings stay serif. */
     --font-body: 'Inter', 'Source Han Sans SC', 'Source Han Sans CN',

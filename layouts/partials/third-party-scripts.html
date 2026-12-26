@@ -1,8 +1,9 @@
 {{ if or (strings.Contains .Content "$$") (strings.Contains .Content "$ ") }}
-<!-- KaTeX -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+<!-- KaTeX — served from registry.npmmirror.com (Alibaba's npm mirror):
+     cdn.jsdelivr.net is intermittently unreachable in mainland China. -->
+<link rel="stylesheet" href="https://registry.npmmirror.com/katex/0.16.11/files/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://registry.npmmirror.com/katex/0.16.11/files/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://registry.npmmirror.com/katex/0.16.11/files/dist/contrib/auto-render.min.js" crossorigin="anonymous"
     onload="renderMathInElement(document.body, {
       delimiters: [
         {left: '$$', right: '$$', display: true},
@@ -14,8 +15,8 @@
 {{ end }}
 
 {{ if strings.Contains .Content "mermaid" }}
-<!-- Mermaid -->
-<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js" crossorigin="anonymous"></script>
+<!-- Mermaid — npmmirror, pinned to the last 10.x (what jsdelivr's mermaid@10 resolved to). -->
+<script src="https://registry.npmmirror.com/mermaid/10.9.8/files/dist/mermaid.min.js" crossorigin="anonymous"></script>
 <script>
   document.addEventListener('DOMContentLoaded', function() {
     mermaid.initialize({

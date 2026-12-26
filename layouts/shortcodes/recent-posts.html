@@ -2,7 +2,11 @@
        intro, ahead of the projects list (posts are this site's product). */ -}}
 {{ $posts := first 5 (where .Site.RegularPages "Section" "posts") }}
 {{ if gt (len $posts) 0 }}
-<h2>{{ i18n "recent_posts" }}</h2>
+<section class="home-section">
+<div class="section-head">
+  <h2>{{ i18n "recent_posts" }}</h2>
+  <a class="section-more" href="{{ "posts/" | relLangURL }}">{{ i18n "all_posts" }} →</a>
+</div>
 <ul class="blog-posts">
   {{ range $posts }}
   <li>
@@ -13,4 +17,5 @@
   </li>
   {{ end }}
 </ul>
+</section>
 {{ end }}

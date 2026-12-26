@@ -38,6 +38,7 @@
     --border-color-strong: rgba(42, 39, 34, 0.22);
     --upvoted-color: #C9A66B;       /* minimal use accent (warm sand) */
     --accent: #C9A66B;
+    --accent-strong: #B8873F;       /* same hue, ≥3:1 on paper for large display marks */
 
     --paper-texture-opacity: 0.02;
     --paper-blend: multiply;
@@ -58,6 +59,7 @@
     --border-color-strong: rgba(232, 228, 220, 0.24);
     --upvoted-color: #C9A66B;
     --accent: #C9A66B;
+    --accent-strong: #C9A66B;
     --paper-texture-opacity: 0.04;
     --paper-blend: screen;
 }
@@ -450,12 +452,210 @@ input.search-input:focus-visible {
 }
 
 /* ============================================================
+   Homepage — typographic front page.
+   Hero statement (serif, amber full stop) → hairline-separated
+   sections: recent writing, projects, contact.
+   ============================================================ */
+.home-hero {
+    position: relative;
+    display: block;
+    width: 100vw;
+    margin: 0 calc(50% - 50vw);
+    height: clamp(300px, 46vh, 440px);
+    overflow: hidden;
+    background-color: #2B2620;
+}
+
+.home-hero > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    border-radius: 0;
+    object-fit: cover;
+    object-position: center 58%;
+    content-visibility: visible;
+}
+
+.home-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(24, 20, 16, 0.56);
+}
+
+@media (max-width: 640px) {
+    /* Keep the sun clear of the headline on phones: show more of the left sky. */
+    .home-hero > img {
+        object-position: 20% 55%;
+    }
+}
+
+.home-hero-credit {
+    position: absolute;
+    right: 14px;
+    bottom: 10px;
+    z-index: 1;
+    padding: 2px 8px;
+    border-radius: 4px;
+    background: rgba(24, 20, 16, 0.38);
+    font-size: 12px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.78);
+    text-decoration: none;
+}
+
+.home-hero-credit:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+.home-hero-body {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0 max(20px, calc((100vw - var(--width-max)) / 2));
+}
+
+.home-lede {
+    display: block;
+    font-family: var(--font-primary);
+    font-size: clamp(1.9rem, 4.2vw, 2.6rem);
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 0.01em;
+    color: #FFFFFF;
+    text-shadow: 0 1px 18px rgba(0, 0, 0, 0.35);
+}
+
+.home-lede-dot {
+    color: #F1C97E;
+}
+
+.home-intro {
+    display: block;
+    margin-top: 1em;
+    max-width: 30em;
+    font-size: 1rem;
+    line-height: 1.75;
+    color: rgba(255, 255, 255, 0.84);
+}
+
+.home .home-section {
+    margin-top: 2.8em;
+    padding-top: 1.5em;
+    border-top: 1px solid var(--border-color);
+}
+
+.home h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 0 0.7em;
+    line-height: 1.4;
+    letter-spacing: 0;
+}
+
+.section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1em;
+    margin-bottom: 0.9em;
+}
+
+.section-head h2 {
+    margin: 0;
+}
+
+.section-more {
+    font-size: 0.9rem;
+    color: var(--text-color-secondary);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.section-more:hover {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+/* Recent writing: date column tightened, rows breathe a little. */
+.home ul.blog-posts li {
+    align-items: baseline;
+    padding: 0.4em 0;
+}
+
+.home ul.blog-posts li span.grouped {
+    flex: 0 0 56px;
+}
+
+.home ul.blog-posts li a {
+    font-size: 1.06em;
+    line-height: 1.6;
+}
+
+/* Projects: one row per project, description on its own line. */
+.home .project-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.home .project-list li {
+    margin: 0 0 1.2em;
+}
+
+.home .project-list li:last-child {
+    margin-bottom: 0;
+}
+
+.home .project-title {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.home .project-desc {
+    margin: 0.15em 0 0;
+    font-size: 0.92em;
+    line-height: 1.7;
+    color: var(--text-color-secondary);
+}
+
+.home .project-desc a {
+    color: var(--text-color-secondary);
+}
+
+.home .project-desc a:hover {
+    color: var(--accent);
+}
+
+/* Contact: one quiet row of links. */
+.home .contact-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em 1.8em;
+}
+
+.home .contact-list li {
+    margin: 0;
+}
+
+/* ============================================================
    Project list (homepage) — year/status meta, hover arrow
    ============================================================ */
 .project-list .project-meta {
     color: var(--text-color-tertiary);
     font-size: 0.82em;
     margin-left: 0.35em;
+    white-space: nowrap;
 }
 
 .project-list li > a:first-child:hover::after,

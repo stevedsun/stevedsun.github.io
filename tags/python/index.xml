@@ -142,42 +142,18 @@
 &lt;p&gt;，一个 pool 可能管理了 100 个 32 个字节的 block，也可能管理了 100 个 64 个字节的 block，但是绝不会有一个管理了 50 个 32 字节的 block 和 50 个 64 字节的 block 的 pool 存在&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p&gt;Python 对于内存块的管理类似对象的策略，每次内存分配一整个 block，回收时先将不用的 Block 加入闲置的队列里等待重新利用，不是直接回收。(惰性回收策略)&lt;/p&gt;
 &lt;p&gt;管理多个 pool 的数据对象是 arena。下图可见，pool 结构是一次性分配好一块内存，而 arena 则是通过指针连向一块 pool。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/2duvofnkP9LEO8x.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i.loli.net/2021/03/05/2duvofnkP9LEO8x.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;而 python 维护一个名叫 arenas 的数组，数组元素就是 arena 对象。arena 之间通过由两条链表相连。它们分别是：&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;em&gt;unused_arena_objects&lt;/em&gt; 是单向量表，指向未分配 pool 的 arena&lt;/li&gt;
 &lt;li&gt;&lt;em&gt;usable_arenas&lt;/em&gt; 是双向链表，表示已经分配了 pool 的 arena&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/duFq5I6lWACjQyw.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i.loli.net/2021/03/05/duFq5I6lWACjQyw.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;当一个 arena 的 area_object 没有与 pool 集合建立联系时，这时的 arena 处于“未使用”状态；一旦建立了联系，这时 arena 就转换到了“可用”状态。对于每一种状态，都有一个 arena 的链表。“未使用”的 arena 的链表表头是 unused_arena_objects、arena 与 arena 之间通过 nextarena 连接，是一个单向链表；而“可用”的 arena 的链表表头是 usable_arenas、arena 与 arena 之间通过 nextarena 和 prevarena 连接，是一个双向链表。&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p&gt;&lt;strong&gt;Pool 是 python 管理内存的对象，arena 虽然更上层，但是 arena 内的 pool 集合可能管理 32 字节的 block，也可能管理 64 字节的 block，所以 arena 无法决定销毁和分配内存。Python 仍然以 pool 为单位管理内存开销。(pool 有 size 概念，arena 没有 size 概念)&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Pool 有三种状态 full、empty 和 used。其中 full 不需要连接起来，其他两种状态会被 freepools 和 usedpools 连接起来方便管理。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/mZr1P7ocQYbpCFB.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i.loli.net/2021/03/05/mZr1P7ocQYbpCFB.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h3 id="arena-的分配"&gt;arena 的分配&lt;/h3&gt;
 &lt;p&gt;arena 可以指向 32 位 pool 集合，也可以指向 64 位 pool 集合。分配内存的过程如下：&lt;/p&gt;
 &lt;ol&gt;
@@ -211,40 +187,16 @@
 &lt;li&gt;这样，再有分配内存的请求时，先从 usable_arenas 表头顺序查，排在前边 pool 多的 arena 就被利用的充分，pool 少的 arena 就更有可能变成 unused 状态，容易被释放掉。达到节省内存的目的&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h3 id="内存池全景"&gt;内存池全景&lt;/h3&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/1Lh6u4awv8ZyQ9H.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i.loli.net/2021/03/05/1Lh6u4awv8ZyQ9H.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="python-垃圾回收机制"&gt;Python 垃圾回收机制&lt;/h2&gt;
 &lt;p&gt;除了计数器，python 还是使用了标记-清除，分代回收机制。&lt;/p&gt;
 &lt;h3 id="标记---清除"&gt;标记 - 清除&lt;/h3&gt;
 &lt;h4 id="三色模型"&gt;三色模型&lt;/h4&gt;
 &lt;p&gt;根据系统内所有对象的引用情况建立有向图，沿着有向图从根开始的逐层染色，黑色代表该节点所有引用都检查过了，灰色表示节点是可达的，当所有灰色节点都变为黑色，检查结束。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/2a1kYDnyT4fBQxP.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i.loli.net/2021/03/05/2a1kYDnyT4fBQxP.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h3 id="python-中的标记清除"&gt;Python 中的标记清除&lt;/h3&gt;
 &lt;p&gt;Python 的对象由三大部分组成，PyGC_Head，PyObject_Head 和本体。其中 PyObject_Head 里存计数器用来标记当前节点是否可回收，但是对于循环引用的情况，就需要 PyGC_Head 里的 refs，python 会根据一些触发条件进行三色模型的标记，某个对象的「可达次数」标记在 PyGC_Head 里，当这个可达次数为 0 时，代表对象不可达，也就需要回收之。PyGC_Head 之间有一条双向链表连接了所有对象，将他们纳入内存回收管理系统里。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/UT5ry697VXINBQp.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i.loli.net/2021/03/05/UT5ry697VXINBQp.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="流程"&gt;流程&lt;/h4&gt;
 &lt;ol&gt;
 &lt;li&gt;在垃圾收集的第一步，就是遍历可收集对象链表，将每个对象的 gc.gc_ref 值设置为其 ob_refcnt 值。&lt;/li&gt;
@@ -254,15 +206,7 @@
 &lt;h3 id="分代回收"&gt;分代回收&lt;/h3&gt;
 &lt;blockquote&gt;
 &lt;p&gt;这种以空间换时间的总体思想是：将系统中的所有内存块根据其存活时间划分为不同的集合，每一个集合就称为一个“代”，垃圾收集的频率随着“代”的存活时间的增大而减小，也就是说，活得越长的对象，就越可能不是垃圾，就应该越少去收集。&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/mQuPrwyD73ZjhBv.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i.loli.net/2021/03/05/mQuPrwyD73ZjhBv.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;Python 采用了三代的分代收集机制，如果当前收集的是第 1 代，那么在开始垃圾收集之前，Python 会将比其“年轻”的所有代的内存链表（当然，在这里只有第 0 代）整个地链接到第 1 代内存链表之后，这个操作是通过 gc_list_merge 实现的。&lt;/p&gt;&lt;/blockquote&gt;
 &lt;h3 id="总结"&gt;总结&lt;/h3&gt;
@@ -323,15 +267,7 @@
 &lt;p&gt;在 PyCodeObject 对象的 co_code 域中保存着字节码指令和字节码指令的参数，Python 虚拟机执行字节码指令序列的过程就是从头到尾遍历整个 co_code、依次执行字节码指令的过程。&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p&gt;由上文引用可见，python 在编译阶段将代码块的字节码保存在 PyCodeObject 的 co_code 属性里，然后在执行阶段从头到尾遍历这个 co_code 属性解读字节码。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Python 运行时环境&lt;/strong&gt; Python 在运行时用 PyInterpreterState 结构维护进程运行环境，PyThreadState 维护线程运行环境，PyFrameObject 维护栈帧运行环境，三者是依次包含关系，如下图所示：&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/GHImB214fvxSXgk.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i.loli.net/2021/03/05/GHImB214fvxSXgk.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Python 虚拟机就是一个「软 CPU」，动态加载上述三种结构进内存，并模拟操作系统执行过程。程序执行后，先创建各个运行时环境，再将栈帧中的字节码载入，循环遍历解释执行。&lt;/p&gt;
 &lt;h2 id="python-字节码"&gt;Python 字节码&lt;/h2&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="n"&gt;i&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="mi"&gt;1&lt;/span&gt;
@@ -340,15 +276,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;例如 python 的一条语句&lt;code&gt;i=1&lt;/code&gt;可以解释为下面两行字节码，最左边的第 1 列数字代表这行字节码在内存中的偏移位置，第 2 列是字节码的名字(CPU 并不关心名字，它只是根据偏移量读出字节码，所以这个名字是方便阅读用的)，第 3 列是字节码的参数，如&lt;code&gt;LOAD_CONST&lt;/code&gt;对应的数据在变量&lt;code&gt;f-&amp;gt;f_code-&amp;gt;co_consts&lt;/code&gt;里，0 就是这个参数位于&lt;code&gt;f-&amp;gt;f_code-&amp;gt;co_consts&lt;/code&gt;的偏移量。最后一列的括号里是从参数里取到的 value。&lt;/p&gt;
 &lt;h2 id="python-的异常抛出机制"&gt;Python 的异常抛出机制&lt;/h2&gt;
 &lt;p&gt;异常处理的操作都在&lt;code&gt;Python/traceback.c&lt;/code&gt;文件里，python 每次调用一层函数，就创建改函数对应的 PyFrameObject 对象来保存函数运行时信息，PythonFrameObject 里调用 PyEval_EvalFrameEx 循环解释字节码，如果抛出异常就创建 PyTraceBackObject 对象，将对象交给上一层 PyFrameObject 里的 PyTracebackObject 组成链表，最后返回最上层 PyRun_SimpleFileExFlags 函数，该函数调用 PyErr_Print 遍历 PyTraceBackObject 链表打印出异常信息。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/9bEUBjYov8mZy3s.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i.loli.net/2021/03/05/9bEUBjYov8mZy3s.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="函数对象的实现"&gt;函数对象的实现&lt;/h2&gt;
 &lt;p&gt;PyFunctionObject 是函数对象。在 python 调用函数时，生成 PyFunctionObject 对象，该对象的 f_global 指针用来将外层的全局变量传递给函数内部，然后在&lt;code&gt;ceval.c&lt;/code&gt;文件的&lt;code&gt;fast_function&lt;/code&gt;里解出 PyFunctionObject 对象里携带的信息，创建新的 PyFrameObject 对象(上文说过这个对象是维护运行时环境的)，最后调用执行字节码的函数&lt;code&gt;PyEval_EvalFrameEx&lt;/code&gt;执行真正函数字节码。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Python 执行一段代码需要什么？&lt;/strong&gt; 从书中描述可见，python 执行一段代码需要做几件事：&lt;/p&gt;
@@ -359,15 +287,7 @@
 &lt;li&gt;将结果或异常存入 PyFrameObject 的变量( 异常是存入 f_blockstack 里，外层判断 f_blockstack 里的数据是被 except 捕获还是没有捕获而继续下一步操作) 抛给外层&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;值得注意的是，&lt;strong&gt;python 在执行阶段，将对函数参数的键值查找，转换为索引查找&lt;/strong&gt;，即在转换 PyCodeObject 为 PyFrameObject 时，将参数信息按位置参数、键参数按照一定顺序存储在 f_localsplus 变量中，再用索引来查找对应参数，而需要查找键值。这样提高了运行时效率。下图是&lt;code&gt;foo('Rboert', age=5)&lt;/code&gt;在内存中的存储形式。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/IGy8JTzZpgmN6sL.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i.loli.net/2021/03/05/IGy8JTzZpgmN6sL.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="闭包的实现"&gt;闭包的实现&lt;/h2&gt;
 &lt;p&gt;Python 在编译阶段就把函数闭包内层和闭包外层使用的变量存入 PyCodeObject 中：&lt;/p&gt;
 &lt;ul&gt;
@@ -375,26 +295,10 @@
 &lt;li&gt;co_freevars：通常也是一个 tuple，保存使用了的外层作用域中的变量名集合。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;在执行阶段，PyFrameObject 的 f_localsplus 中也为闭包的变量划分的内存区域，如下图所示：&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/fUB4wC36dAc7rqt.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i.loli.net/2021/03/05/fUB4wC36dAc7rqt.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="元类"&gt;元类&lt;/h2&gt;
 &lt;p&gt;元类&lt;code&gt;&amp;lt;type type&amp;gt;&lt;/code&gt;和其他类的关系如下图：&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/N76woqSlmR28Oyt.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i.loli.net/2021/03/05/N76woqSlmR28Oyt.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;可调用性（callable）&lt;/strong&gt; ，只要一个对象对应的 class 对象中实现了“&lt;strong&gt;call&lt;/strong&gt;”操作（更确切地说，在 Python 内部的 PyTypeObject 中，tp_call 不为空）那么这个对象就是一个可调用的对象，换句话说，在 Python 中，所谓“调用”，就是执行对象的 type 所对应的 class 对象的 tp_call 操作。&lt;/p&gt;
 &lt;h2 id="descriptor"&gt;Descriptor&lt;/h2&gt;
 &lt;blockquote&gt;
@@ -412,15 +316,7 @@
 &lt;li&gt;Python 虚拟机按照 instance 属性、class 属性的顺序选择属性，即 instance 属性优先于 class 属性；&lt;/li&gt;
 &lt;li&gt;如果在 class 属性中发现同名的 data descriptor，那么该 descriptor 会优先于 instance 属性被 Python 虚拟机选择&lt;/li&gt;
 &lt;/ol&gt;&lt;/blockquote&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/1xKk3IVPdjWb8iB.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i.loli.net/2021/03/05/1xKk3IVPdjWb8iB.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h3 id="引申python-黑魔法-descriptor-描述器"&gt;引申：Python 黑魔法 Descriptor (描述器)&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="http://www.jianshu.com/p/250f0d305c35" rel="noopener noreferrer"&gt;http://www.jianshu.com/p/250f0d305c35&lt;/a&gt;
@@ -446,15 +342,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="n"&gt;func&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;在代码[1]里，实例 a 调用类方法 f，python 底层会自动完成实例 a 和类方法 f 之间的绑定动作(调用&lt;code&gt;func_ descr_get(A.f, a, A)&lt;/code&gt;，将实例地址和函数对象 PyFunctionObject 封装到一个 PyMethodObject)，而代码[2]里直接通过 A 调用，则 f 为非绑定的 PyMethodObject，里面没有实例信息，需要传入 a。&lt;/p&gt;
 &lt;p&gt;比较绑定方法与非绑定方法可知，通过[1]的方式每次都要绑定一次实例，开销非常大，下图比较的是[1]和[3]两种方式，绑定操作的执行次数。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/TpCcdaYmHlQnXzE.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://i.loli.net/2021/03/05/TpCcdaYmHlQnXzE.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;结论： &lt;strong&gt;调用类实例绑定的方法时，如果方法执行次数非常多，最好将方法赋值给一个变量，防止重复绑定增加开销&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>《Python源码剖析》第一部分——Python对象基础</title><link>https://sund.site/posts/2017/python/</link><pubDate>Wed, 12 Jul 2017 00:00:00 +0000</pubDate><guid>https://sund.site/posts/2017/python/</guid><description>&lt;h2 id="python-的对象初始化"&gt;Python 的对象初始化&lt;/h2&gt;
 &lt;blockquote&gt;
 &lt;p&gt;在 Python 中，对象就是为 C 中的结构体在堆上申请的一块内存，一般来说，对象是不能被静态初始化的，并且也不能在栈空间上生存。唯一的例外就是类型对象，Python 中所有的内建的类型对象（如整数类型对象，字符串类型对象）都是被静态初始化的。&lt;/p&gt;&lt;/blockquote&gt;
@@ -504,15 +392,7 @@
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;开链法(哈希桶)：
-&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://i.loli.net/2021/03/05/bQuAwlOTUIXkJ7x.gif" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;img src="https://i.loli.net/2021/03/05/bQuAwlOTUIXkJ7x.gif" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;开放定址法：

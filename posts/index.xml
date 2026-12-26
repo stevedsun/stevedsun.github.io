@@ -1,35 +1,7 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>文章 on Steve Sun</title><link>https://sund.site/posts/</link><description>Recent content in 文章 on Steve Sun</description><generator>Hugo</generator><language>zh</language><copyright>版权所有 © 2013-2026, Steve Sun</copyright><lastBuildDate>Sat, 26 Sep 2026 01:20:00 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://sund.site/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>【译文】当 AI 什么都能生成，如何建立品味</title><link>https://sund.site/posts/2026/how-to-build-taste/</link><pubDate>Sat, 26 Sep 2026 01:20:00 +0800</pubDate><guid>https://sund.site/posts/2026/how-to-build-taste/</guid><description>&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/how-to-build-taste-header.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;原文&lt;/strong&gt;：&lt;a href="https://vikasmalpani.com/how-to-build-taste/" rel="noopener noreferrer"&gt;How to Build Taste When AI Makes Everything&lt;/a&gt;
-&lt;br&gt;
-&lt;strong&gt;作者&lt;/strong&gt;：Vikas Malpani&lt;br&gt;
-&lt;strong&gt;声明&lt;/strong&gt;：本文由 AI 翻译，可能包含错误&lt;/p&gt;&lt;/blockquote&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>文章 on Steve Sun</title><link>https://sund.site/posts/</link><description>Recent content in 文章 on Steve Sun</description><generator>Hugo</generator><language>zh</language><copyright>版权所有 © 2013-2026, Steve Sun</copyright><lastBuildDate>Sat, 26 Sep 2026 01:20:00 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://sund.site/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>【译文】当 AI 什么都能生成，如何建立品味</title><link>https://sund.site/posts/2026/how-to-build-taste/</link><pubDate>Sat, 26 Sep 2026 01:20:00 +0800</pubDate><guid>https://sund.site/posts/2026/how-to-build-taste/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/how-to-build-taste-header.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;过去几周，我的信息流一直在围绕「品味」争吵。Paul Graham 说，当任何人都能做任何东西时，差异化就变成了你选择做什么。一位知名工程师宣称，品味现在才是真正的工程能力。然后 Linear 的产品负责人强力反驳：你的品味大概并不比 AI 好，别再假装那是你的优势了。还有人补了一句我至今记得的话——整场关于品味的对话之所以成立，恰恰因为它含糊、无法被证伪、并且让引用它的人显得体面。&lt;/p&gt;
 &lt;p&gt;所有这些都是一次性的部分。名字会换，引用推文会滚走，下个月同一场争吵会在另一个话题标签下重开。不会过期的是它底下那个问题，而这个问题是真的：当机器能在几秒钟内做出几乎任何东西的合格版本时，人的贡献究竟是什么？「品味」是一个严肃的答案，还是一个舒服的托词？&lt;/p&gt;
 &lt;p&gt;我诚实的看法是，两边各对一半，而两边都漏掉了同一件事。把品味当护城河来卖的人，很少说清品味是什么、以及怎么把它建得更多，所以质疑者可以把它当成自我，一挥手就打发掉。质疑者说得也对：在一个已经吸收了每一座设计奖、每一本畅销书的模型面前，你不可能靠「在品味上普遍更好」取胜。但他们从一个为真的前提得出了错误的结论。品味是真实的，是可以建的，而真正要紧的那个版本，不是他们在攻击的版本。这篇文章讲的是那个要紧的版本，以及如何有意地把它建起来。&lt;/p&gt;
-&lt;h2 id="目录"&gt;目录&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;这场关于「品味」的争论，真正争的是什么&lt;/li&gt;
-&lt;li&gt;品味的解剖结构&lt;/li&gt;
-&lt;li&gt;AI 真正从你手里拿走的东西&lt;/li&gt;
-&lt;li&gt;平均品味 vs 作者品味&lt;/li&gt;
-&lt;li&gt;每一层怎么练&lt;/li&gt;
-&lt;li&gt;品味是一套拒绝机制&lt;/li&gt;
-&lt;li&gt;品味是不是护城河：证据&lt;/li&gt;
-&lt;li&gt;品味债：跳过拒绝之后，你交付了什么&lt;/li&gt;
-&lt;li&gt;品味地图&lt;/li&gt;
-&lt;li&gt;质疑者对在哪里，以及为什么这救不了他们&lt;/li&gt;
-&lt;li&gt;周一早上该做什么&lt;/li&gt;
-&lt;li&gt;常见问题&lt;/li&gt;
-&lt;/ul&gt;
 &lt;h2 id="这场关于品味的争论真正争的是什么"&gt;这场关于「品味」的争论，真正争的是什么&lt;/h2&gt;
 &lt;p&gt;先从数字说起，因为它们解释了为什么这场争论忽然显得紧迫，而不是学院式的清谈。到 2026 年，做出一件「还过得去」的东西，成本已经跌到接近于零。斯坦福互联网观测站的一项估算显示，单个内容工厂现在平均每天产出 94,000 篇文章。两千多个图像生成工具每天生成的 AI 图片约有 3400 万张。Ahrefs 的一项研究指出，新创建的网页中约 74% 含有 AI 生成的文本，接近 58% 的新内容带着低投入机器写作的痕迹。相比 2023 年的基线，Google 的内容下架动作增长了 300% 以上。对这样的结果，客气的说法叫「丰盛」；人们实际用的词是 slop。&lt;/p&gt;
 &lt;p&gt;生产昂贵的时候，「能生产」本身就是优势。你只要交付得更多、更快，或者只要交付得出来，就能赢。这个优势没有了。当每个人都能在一顿午饭之前生成一个干净的落地页、一个能用的 logo、一篇语法完美的文章、一个能跑的原型，生成的能力不再稀缺，选择的能力成了全部。这才是 Graham 那句话的真正含义：瓶颈从「做」移到了「选」。&lt;/p&gt;
@@ -44,8 +16,7 @@
  &lt;img src="https://sund.site/images/how-to-build-taste/fig-anatomy-of-taste.svg" alt="品味解剖图：四层嵌套——见识、辨别力、立场、拒绝，最内层最小最稀有" loading="lazy" /&gt;
  
  &lt;figcaption&gt;品味解剖图：四层嵌套——见识、辨别力、立场、拒绝，最内层最小最稀有&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;最外面一层是&lt;strong&gt;见识&lt;/strong&gt;。它是原材料，是你所见一切构成的文库。见识广的人看过成千上万的产品，跨类型地读过，研究过与自己相邻领域里的作品。见识是必需的，而大多数人就停在这里。他们把「我看过很多」误当成「我有品味」，就像把「我有很多书」误当成「我能写一本」。&lt;/p&gt;
 &lt;p&gt;见识里面是&lt;strong&gt;辨别力&lt;/strong&gt;，用语言说出一样东西为什么比另一样好——不是耸耸肩、凭个感觉。这一层分出批评者和粉丝。粉丝知道自己喜欢什么；有辨别力的人能告诉你，这个界面让人感觉更安静，是因为它只用了两种字号而不是五种；或者这段文字读起来拖沓，是因为每句话长度都一样。感觉被转换成语言，而语言才让品味可以教、可以传。&lt;/p&gt;
 &lt;p&gt;辨别力里面是&lt;strong&gt;立场&lt;/strong&gt;，是对「什么值得做」真正持有的态度。辨别力让你能评估任何东西；立场意味着你有意地为一些东西站台、与另一些东西对立，即便众人不同意。品味在这里从一种接收性的能力变成一种创造性的能力。而在最中心、最小也最稀有的一层，是&lt;strong&gt;拒绝&lt;/strong&gt;：愿意按立场行事，把不符合它的作品杀掉——包括你自己的，包括已经做得很好的作品。拒绝是唯一会出现在产品里的那一层，因为它是顾客唯一能看到的一层。外面那三层是私有的，最里面这层才上线。&lt;/p&gt;
@@ -63,8 +34,7 @@
  &lt;img src="https://sund.site/images/how-to-build-taste/fig-averaged-vs-authored.svg" alt="质量分布曲线：AI 输出挤在均值上，作者品味是有意偏离中心的那个点" loading="lazy" /&gt;
  
  &lt;figcaption&gt;质量分布曲线：AI 输出挤在均值上，作者品味是有意偏离中心的那个点&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;平均品味&lt;/strong&gt;是稳定地产出并识别共识质量的能力。它知道一般意义上的好是什么样，并且能打到那个标准。这确实有价值，而这正是模型现在大量拥有的东西。如果你的优势是平均品味，质疑者说的就是你。你在机器最强的那一条轴上跟机器比赛，而你会输，因为它能更快、更便宜地在凌晨三点做出那个「好的平均值」。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;作者品味&lt;/strong&gt;是另一回事。它是一种具体的、一贯的立场，毫不退缩地执行，而一个向均值回归的系统守不住它。它不关于比平均值更好，它关于在你选定的方向上可靠地偏离中心。它的全部价值恰恰来自它不是共识——而那正是模型被造出来要回避的区域。作者品味是有意图的偏离，反复到成为签名。平均品味问的是「这个好吗」，作者品味问的是「这是我们的吗」，这两个问题把答案拉向分布的两端。&lt;/p&gt;
 &lt;table&gt;
@@ -173,8 +143,7 @@
  &lt;img src="https://sund.site/images/how-to-build-taste/fig-taste-map.svg" alt="品味地图：横轴是分辨好坏的能力，纵轴是立场的作者性，右上角「签名」是唯一守得住的象限" loading="lazy" /&gt;
  
  &lt;figcaption&gt;品味地图：横轴是分辨好坏的能力，纵轴是立场的作者性，右上角「签名」是唯一守得住的象限&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;左下角是&lt;strong&gt;衍生型作品&lt;/strong&gt;：没有眼光，也没有立场——就是工具现在以工业规模产出的纯 slop。左上角是&lt;strong&gt;自信的业余者&lt;/strong&gt;：全是主张，没有参考，是那类立场鲜明、文库却很薄、嗓门很大又经常说错的人。大多数关于「要有自己的观点」的建议，都在无意中把人推到这里——推给有立场、却没有见识撑住它的人，而这本身是另一种噪音。&lt;/p&gt;
 &lt;p&gt;右下角是&lt;strong&gt;真正要紧的那个陷阱&lt;/strong&gt;，因为有才华的人会掉进去。叫它「有品味但通用」：一双真正好的眼睛，真实的辨别力，却没有作者的立场。这个人每次都能做出干净、合格、正确的作品，而它恰恰就是 AI 现在免费发放的东西。如果你花了多年练出一双好眼睛，却感觉脚下的地在移动，原因就在这。你的平均品味是真实的成就，而它刚刚被商品化了。该做的不是去弄一双更好的眼睛，而是加上那个纵向的维度——去取一个立场，去成为「作者」。右上角——锐利的眼睛加上通过拒绝执行的真实立场——是这台求平均的机器唯一占不住的象限，因为要占住它，你必须有意地成为某个具体的人。那就是全部的目标。这篇文章里的一切，都是通往那个角落的路线。&lt;/p&gt;
 &lt;h2 id="质疑者对在哪里以及为什么这救不了他们"&gt;质疑者对在哪里，以及为什么这救不了他们&lt;/h2&gt;
@@ -217,13 +186,7 @@
  &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/20-loop-patterns-swirl-v2-header.png" alt="header" loading="lazy" /&gt;
  
  &lt;figcaption&gt;header&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;原文&lt;/strong&gt;：&lt;a href="https://x.com/sairahul1/status/2072258045460226373" rel="noopener noreferrer"&gt;20 Loop Design Patterns Every AI Engineer Should Know&lt;/a&gt;
-&lt;br&gt;
-&lt;strong&gt;作者&lt;/strong&gt;：Rahul (@sairahul1)&lt;br&gt;
-&lt;strong&gt;声明&lt;/strong&gt;：本文由 AI 翻译，可能包含错误&lt;/p&gt;&lt;/blockquote&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;大多数 AI 工程师知道如何构建一个 agent。&lt;/p&gt;
 &lt;p&gt;但很少有人知道如何构建一个能在首次尝试后不断变好的系统。&lt;/p&gt;
 &lt;p&gt;这个差距值六位数美金。&lt;/p&gt;
@@ -251,8 +214,7 @@
  &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/20-loop-patterns-agents-vs-loops.jpg" alt="Agents vs Loops" loading="lazy" /&gt;
  
  &lt;figcaption&gt;Agents vs Loops&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;h2 id="类别-1--质量改进循环让输出在离开系统前就变好"&gt;类别 1 — 质量改进循环（让输出在离开系统前就变好）&lt;/h2&gt;
 &lt;h3 id="1-generate--critique--rewrite"&gt;1. Generate → Critique → Rewrite&lt;/h3&gt;
 &lt;p&gt;AI 工程中最重要的循环。&lt;/p&gt;
@@ -554,29 +516,8 @@ if metrics.quality &amp;lt; threshold:
 &lt;p&gt;转向 &lt;strong&gt;Generate → Evaluate → Learn → Improve&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;掌握循环设计的团队不会写出更好的 prompt。&lt;/p&gt;
 &lt;p&gt;他们会构建出每天都在变好的系统。&lt;/p&gt;
-&lt;p&gt;部署之后，不需要任何人碰它们。&lt;/p&gt;</description></item><item><title>【译文】我们现在是工厂工程师，不是产品工程师</title><link>https://sund.site/posts/2026/factory-engineers/</link><pubDate>Thu, 25 Jun 2026 17:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/factory-engineers/</guid><description>&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/factory-engineers-header.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;原文&lt;/strong&gt;：&lt;a href="https://x.com/zachlloydtweets/status/2069789929073262945" rel="noopener noreferrer"&gt;We are now factory engineers, not product engineers&lt;/a&gt;
-··
-&lt;strong&gt;作者&lt;/strong&gt;：Zach Lloyd··
-&lt;strong&gt;声明&lt;/strong&gt;：本文由 AI 翻译，可能包含错误&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/factory-cover.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;部署之后，不需要任何人碰它们。&lt;/p&gt;</description></item><item><title>【译文】我们现在是工厂工程师，不是产品工程师</title><link>https://sund.site/posts/2026/factory-engineers/</link><pubDate>Thu, 25 Jun 2026 17:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/factory-engineers/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/factory-engineers-header.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/factory-cover.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;这是我们与 Warp 团队分享的一篇备忘——关于构建 Warp 这件事应该如何重新理解。它混合了我们从客户那里听到的反馈、我对开发未来的判断、以及 Warp 团队要如何调整才能保持领先。&lt;/p&gt;
 &lt;p&gt;过去一年里，我们经历了从 AI 自动补全到交互式编码 Agent 的跨越。未来六个月，范式将再次进化到 &lt;strong&gt;Automated Development&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;在 Automated Development 的世界里，工程师的工作不再是写代码。甚至不再是直接构建产品。而是构建一套内部的机器——一座云端的软件工厂——让这座工厂来替你生产产品。工厂的目标是交付卓越的产品，但工程师的日常工作不是直接造产品，而是造那个造产品的系统。&lt;/p&gt;
@@ -620,138 +561,53 @@ if metrics.quality &amp;lt; threshold:
 &lt;p&gt;这个工作流应该看起来很熟悉——它就是我们为拥有 60k star 的&lt;a href="https://github.com/warpdotdev/warp" rel="noopener noreferrer"&gt;开源项目&lt;/a&gt;
 建立的流程。你可以在 &lt;a href="http://build.warp.dev/" rel="noopener noreferrer"&gt;build.warp.dev&lt;/a&gt;
  看到它的实际运行状态。我的判断是，它发挥了大概一半的效用，但我们还没有真正全身心投入。我看到 build.warp.dev 上的 ready-to-implement 状态里堆积了 1300 个 issue，心里想的是：&amp;ldquo;我们还等什么？让 agent 去实现它们。&amp;rdquo; 我们必须让它完全跑起来。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/factory-build-dashboard.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/factory-build-dashboard.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;每当我们不得不让人类介入流程，我们的平台 Oz 就需要记录这一点，并且让&lt;a href="https://www.warp.dev/blog/self-improvement-loop-for-skills" rel="noopener noreferrer"&gt;自我改进 agent&lt;/a&gt;
  尝试优化流程，减少人类再次干预的概率。同样，我们需要自我改进 agent 持续监视工厂相关的对话，寻找 token 浪费的模式并建议效率提升方案。我们应该定期评估不同的 harness 和 prompt，记录哪些在下一次执行中表现更好。&lt;/p&gt;
 &lt;p&gt;作为 Warp 的工程师，我们的首要工作是确保这套工作流顺畅运行，并让 Oz 提供尽可能最好的支持体验。如果我们做到了，工厂最终将达到递归自我改进的状态。这是黄金路径。&lt;/p&gt;
 &lt;p&gt;这听起来可能像是对苦差事的拥抱，或者是一个理想主义但不切实际的愿景——好像我们不能再摆弄代码了，或者要把所有时间花在审查 agent 生成的垃圾上。&lt;/p&gt;
 &lt;p&gt;我的看法不同。我认为这是软件工程最后一个、也是最重要的一个问题——可以称之为&lt;strong&gt;元工程&lt;/strong&gt;：设计一个让 coding agent 能够最高效地构建和交付有用东西的系统。&lt;/p&gt;
 &lt;p&gt;是的，短期内会有一大堆痛苦——agent 失败，我们不得不审查它们的垃圾代码。但我们必须让自己经历这些痛苦，这样才能找到自动化解决它们的方法。如果我们不做，别人会做。&lt;/p&gt;
-&lt;p&gt;我们的使命始终是赋能开发者更快地交付更好的软件。让所有人学会构建、管理和调优云端的软件工厂——就是这个使命的最终形态。&lt;/p&gt;</description></item><item><title>【译文】循环工程的艺术</title><link>https://sund.site/posts/2026/the-art-of-loop-engineering/</link><pubDate>Thu, 18 Jun 2026 00:00:01 +0800</pubDate><guid>https://sund.site/posts/2026/the-art-of-loop-engineering/</guid><description>&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/the-art-of-loop-engineering-header.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;原文&lt;/strong&gt;：&lt;a href="https://x.com/sydneyrunkle/status/2066928783534289358" rel="noopener noreferrer"&gt;The Art of Loop Engineering&lt;/a&gt;
-··
-&lt;strong&gt;作者&lt;/strong&gt;：Sydney Runkle (LangChain)··
-&lt;strong&gt;声明&lt;/strong&gt;：本文由 AI 翻译，可能包含错误&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;我们的使命始终是赋能开发者更快地交付更好的软件。让所有人学会构建、管理和调优云端的软件工厂——就是这个使命的最终形态。&lt;/p&gt;</description></item><item><title>【译文】循环工程的艺术</title><link>https://sund.site/posts/2026/the-art-of-loop-engineering/</link><pubDate>Thu, 18 Jun 2026 00:00:01 +0800</pubDate><guid>https://sund.site/posts/2026/the-art-of-loop-engineering/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/the-art-of-loop-engineering-header.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Agent 之所以有用，是因为它们能通过在真实世界中采取行动来帮我们自动化工作。但要让 agent 可靠地完成有价值的工作，光有一个好模型是不够的——还需要一个精心设计的 harness（控制框架），且这个 harness 要适配具体的任务集。&lt;/p&gt;
 &lt;p&gt;核心 agent 算法很简单：给 LLM 上下文，让它在一个循环里反复调用工具，直到任务完成。这是最基本的循环。但远非驱动 agent 的唯一循环。@swyx 最近写了篇好文章叫 &lt;a href="https://www.latent.space/p/ainews-loopcraft-the-art-of-stacking" rel="noopener noreferrer"&gt;loopcraft：堆叠循环的艺术&lt;/a&gt;
 ，核心思想是你可以通过堆叠和扩展循环来构建更有效的 agent。&lt;/p&gt;
 &lt;p&gt;下面是我们对这个堆栈的理解，以及如何用 LangChain 的各个原语来装备每一层。&lt;/p&gt;
 &lt;h2 id="循环-1agent"&gt;循环 1：Agent&lt;/h2&gt;
 &lt;p&gt;在最底层，agent 就是一个模型在循环里反复调工具，直到任务完成。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-agent-loop.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-agent-loop.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;这就是 LangChain 的 &lt;a href="https://docs.langchain.com/oss/python/langchain/agents" rel="noopener noreferrer"&gt;create_agent&lt;/a&gt;
  给你的东西。选任意模型，接入工具，就有了一个可以工作的 agent 循环。工具赋予了 agent 在真实世界采取行动的能力。&lt;/p&gt;
 &lt;p&gt;拿我们内部的文档 agent 举例（后面整篇文章都用它来做例子）。在第一层循环里，它收到一个文档改进的请求，模型规划并起草修改，然后用工具来克隆仓库、读文件、写文档、开 PR 等等。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-agent-example.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-agent-example.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="循环-2验证循环"&gt;循环 2：验证循环&lt;/h2&gt;
 &lt;p&gt;agent 循环能把事情做完，但第一次跑的结果不一定总是正确或一致的。当一致性重要时，通常有必要在外面包一层验证循环：检查输出，不合格就把反馈送回模型重做。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-verification.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-verification.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;验证循环增加了一个评分器（grader）：按评分标准检查 agent 的输出，如果不合格，带上反馈信息把结果发回去。评分器可以是确定性的，也可以是 agentic 的（LLM 当评委是经典案例）。&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://docs.langchain.com/oss/python/deepagents/rubric" rel="noopener noreferrer"&gt;RubricMiddleware&lt;/a&gt;
  处理这个模式，或者你也可以在 create_agent 上用 after_agent hook 来对接。&lt;/p&gt;
 &lt;p&gt;拿我们的文档 agent 来说，评分器在每次尝试后跑测试，检查所有链接是否能解析、所有 CI 检查是否通过、diff 的范围是否真的只是请求的内容。这类错误不需要人工审阅就能捕获。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-verification-example.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-verification-example.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;一个权衡：加入验证会增加每次运行的延迟和成本。当质量比速度重要时值得——而大多数生产场景正是如此。&lt;/p&gt;
 &lt;h2 id="循环-3事件驱动循环"&gt;循环 3：事件驱动循环&lt;/h2&gt;
 &lt;p&gt;agent 开发中最重要的一部分是集成层：把你的 agent 接入生态系统，让它能在后台运行。&lt;/p&gt;
 &lt;p&gt;事件驱动循环把你的 agent 连到生态系统里。事件触发——新文档落地、定时任务触发、webhook 到达——agent 就开始运行。agent 不是你手动调用的东西；它是一个持续运行在更大系统内部的组件。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-event-driven.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-event-driven.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://info.langchain.com/agent-development-platform" rel="noopener noreferrer"&gt;LangSmith Deployment&lt;/a&gt;
  提供了触发器基础设施，包括 cron 定时和 webhook 支持。openclaw 中&amp;quot;心跳&amp;quot;（heartbeats）是 crons 的一个流行用法，它把你的 agent 变成了一个永远在线、主动出击的助手。&lt;/p&gt;
 &lt;p&gt;我们的文档 agent 由 &lt;a href="https://www.langchain.com/langsmith/fleet" rel="noopener noreferrer"&gt;Fleet&lt;/a&gt;
  驱动，这是一个无代码 agent 构建器。Fleet 的 &lt;a href="https://docs.langchain.com/langsmith/fleet/channels" rel="noopener noreferrer"&gt;channels&lt;/a&gt;
  和 &lt;a href="https://docs.langchain.com/langsmith/fleet/schedules" rel="noopener noreferrer"&gt;schedules&lt;/a&gt;
  处理事件驱动和 cron 类的触发器。我们用一个 channel，当 #docs-plz Slack 频道里有消息发出时，就触发文档 agent。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-event-example.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-event-example.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="循环-4爬坡循环hill-climbing-loop"&gt;循环 4：爬坡循环（Hill Climbing Loop）&lt;/h2&gt;
 &lt;p&gt;前三个循环自动化工作。第四个——可以说最重要的——自动化改进本身！&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-hill-climbing.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-hill-climbing.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;每次 agent 运行都会产生一条 trace（追踪记录）：记录了模型做了什么、调用了哪些工具、评分器的反馈等等。这些 trace 里包含了关于什么在起作用、什么不起作用的高价值信号。爬坡循环运行一个分析 agent 来分析这些 trace，并根据发现重写 harness 的配置。这可以包括 prompt 调整、工具调整或评分器调整。&lt;/p&gt;
 &lt;p&gt;在 LangSmith 中，你可以用 &lt;a href="https://www.langchain.com/langsmith/engine" rel="noopener noreferrer"&gt;Engine&lt;/a&gt;
 （我们的 trace 分析 agent）来装备这第四层循环。&lt;/p&gt;
 &lt;p&gt;回到文档 agent 的例子：我们在文档 agent 的 trace 上跑 Engine 来检测问题。当多条 trace 指示出潜在问题时，就会开一个 issue，要求修改有问题的 prompt 或工具。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-hill-example.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/loop-engineering-hill-example.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;关键点在于：返回箭头不只是回到顶层——它向内伸进去，直接更新 agent 循环本身。外循环的每轮迭代都让内循环变得更好。&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;展望：prompt 和工具配置是最容易改进的东西，但并非唯一选项。对于跑开源模型的团队，爬坡循环可以喂给 RL 微调管线，用 trace 或评估结果作为训练信号来改进模型本身。辅助上下文（如记忆层和检索技能）也可以用同样的方式改进。循环是模式；它优化什么，取决于你。&lt;/p&gt;&lt;/blockquote&gt;
@@ -798,20 +654,7 @@ if metrics.quality &amp;lt; threshold:
 &lt;/li&gt;
 &lt;li&gt;&lt;a href="https://docs.langchain.com/langsmith/fleet/channels" rel="noopener noreferrer"&gt;fleet channels&lt;/a&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>【译文】请不要搞个"企业大脑"就指望自动形成学习循环</title><link>https://sund.site/posts/2026/dont-implement-company-brain-expect-learning-loop/</link><pubDate>Tue, 16 Jun 2026 23:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/dont-implement-company-brain-expect-learning-loop/</guid><description>&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/dont-implement-company-brain-header-900x383.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;原文&lt;/strong&gt;：&lt;a href="https://x.com/sethrosen/status/2066534763511316540" rel="noopener noreferrer"&gt;Please don&amp;rsquo;t implement a &amp;ldquo;company brain&amp;rdquo; and expect a learning loop&lt;/a&gt;
-&lt;br&gt;
-&lt;strong&gt;作者&lt;/strong&gt;：Seth Rosen&lt;br&gt;
-&lt;strong&gt;声明&lt;/strong&gt;：本文由 AI 翻译，可能包含错误&lt;/p&gt;&lt;/blockquote&gt;
+&lt;/ul&gt;</description></item><item><title>【译文】请不要搞个"企业大脑"就指望自动形成学习循环</title><link>https://sund.site/posts/2026/dont-implement-company-brain-expect-learning-loop/</link><pubDate>Tue, 16 Jun 2026 23:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/dont-implement-company-brain-expect-learning-loop/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/dont-implement-company-brain-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Satya 的那篇&lt;a href="https://x.com/satyanadella/status/2066182223213293753?s=20" rel="noopener noreferrer"&gt;推文&lt;/a&gt;
 爆了，不奇怪。&lt;/p&gt;
 &lt;p&gt;他把两件事联系在了一起——人力资本和算力资本——通过一个学习循环：人类如何引导 AI，AI 如何让人类更聪明，以及整个系统如何滚雪球。&lt;/p&gt;
@@ -849,135 +692,50 @@ if metrics.quality &amp;lt; threshold:
 &lt;p&gt;你必须奖励那些推动这件事的人。&lt;/p&gt;
 &lt;p&gt;大多数组织把精力花在采购 AI 工具上，结果只培养出一小撮精英早期采用者。&lt;/p&gt;
 &lt;p&gt;如果每个员工都有自己的聊天、自己的记忆、自己的文件——少数人会私下变强，组织什么都没有。甚至可能加速走向冲突的方向。这叫 &lt;strong&gt;&amp;ldquo;AI 英雄主义&amp;rdquo;&lt;/strong&gt;，靠英雄球拿不了冠军。&lt;/p&gt;
-&lt;p&gt;忽略那些不使用或不改进组织系统的 AI 输出。奖励构建系统的人，和使用系统的人。&lt;/p&gt;</description></item><item><title>【译文】自主长时运行编程 Agent</title><link>https://sund.site/posts/2026/autonomous-long-running-coding-agents/</link><pubDate>Sun, 14 Jun 2026 09:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/autonomous-long-running-coding-agents/</guid><description>&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-long-running-coding-agents-header.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;原文&lt;/strong&gt;：&lt;a href="https://x.com/omarsar0/status/2065880971031834786" rel="noopener noreferrer"&gt;Autonomous Long-Running Coding Agents&lt;/a&gt;
-&lt;br&gt;
-&lt;strong&gt;作者&lt;/strong&gt;：Elvis（@omarsar0），DAIR.AI Academy&lt;br&gt;
-&lt;strong&gt;声明&lt;/strong&gt;：本文由 AI 翻译，可能包含错误&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-cover.jpg" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;忽略那些不使用或不改进组织系统的 AI 输出。奖励构建系统的人，和使用系统的人。&lt;/p&gt;</description></item><item><title>【译文】自主长时运行编程 Agent</title><link>https://sund.site/posts/2026/autonomous-long-running-coding-agents/</link><pubDate>Sun, 14 Jun 2026 09:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/autonomous-long-running-coding-agents/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-long-running-coding-agents-header.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-cover.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;自主编程正从&amp;quot;更好的提示词&amp;quot;转向&amp;quot;更好的控制系统&amp;quot;。关键的转变在于，工程师们正在学习如何用目标、评估器、循环和工件来封装 Agent，让它们在人类停止输入后继续工作。&lt;/p&gt;
 &lt;p&gt;这很重要，因为大多数严肃的工程工作跨越很长的周期：模糊的需求、隐藏的约束、部分失败、不断变化的上下文、以及反复的验证。新的前沿是围绕 Agent 设计系统，让它能够规划、执行、检查自己的成果、从错误中恢复，并在没有持续人工操控的情况下持续取得进展。&lt;/p&gt;
 &lt;p&gt;这篇文章基于我在 DAIR.AI Academy 的一场有关自主长时运行编程 Agent 的分享，我在其中演示了 Claude Code 的 /goal 模式、较新的 /loop 命令、验证器、工件和编排模式的实际应用。本文与 Codex 和 Claude Code 协作完成。&lt;/p&gt;
 &lt;h2 id="从-prompt-到-goal-设计"&gt;从 Prompt 到 Goal 设计&lt;/h2&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-goal.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-goal.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;核心思路很简单：编程 Agent 仍然是执行者，但人类不再逐轮交互。人类改为指定期望的最终状态、证明成功的证据、不可违反的约束条件，以及在可能的情况下规定轮次和预算。&lt;/p&gt;
 &lt;p&gt;Goal 更像一份契约，而不是更长的提示词。一个弱的 Goal 给模型留出了提前停止、走捷径或重新定义成功的空间——它在对话记录中看起来合理，但在真实系统中会失败。强的 Goal 则给 Agent 一个可以持续自我衡量的目标。&lt;/p&gt;
 &lt;p&gt;工程判断力在这里仍然关键。最好的 Goal 包含了模型凭猜测可能遗漏的领域知识。对于一个研究实验，这可能是目标基准分数、留出评估集、要求的损失曲线、以及结果必须超过初始基线的规则。对于 UI 任务，可能是截图参照、具体的布局约束和浏览器验证步骤。模型负责执行，但人类仍然定义&amp;quot;完成&amp;quot;的真正含义。&lt;/p&gt;
 &lt;h2 id="评估器成为一等组件"&gt;评估器成为一等组件&lt;/h2&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-evaluator.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-evaluator.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;长时运行 Agent 除了目标之外，还需要第二个角色：评估器。它可以是一个编码 Agent、一个 LLM as Judge、一个脚本、一个测试套件、一个基准测试工具，或者它们的组合。关键设计决策是将评估器与任务匹配。当成功标准明确时，确定性检查更优。类型检查、单元测试、代码检查规则、集成测试和基准脚本——只要能清晰表达条件，就应该优先使用。&lt;/p&gt;
 &lt;p&gt;当成功标准模糊时，Agent 评估器就派上用场了。脚本能告诉你测试是否通过，但很难判断生成的研究报告是否连贯、实现是否忠实遵循论文、或 UI 是否匹配设计意图。这时评估器需要利用语言、判断力，有时还需要视觉能力。&lt;/p&gt;
 &lt;p&gt;实用的模式是：确定性检查作为地板，Agent 评估作为更高层次的审查。这种组合既减少了幻觉式的假成功，又保留了处理那些无法干净地塞进测试断言的任务的自主性。&lt;/p&gt;
 &lt;h2 id="验证器定义信任边界"&gt;验证器定义信任边界&lt;/h2&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-verifier.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-verifier.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;更深层的点是：自主性只有在系统拥有可靠的验证器时才有效。编程 Agent 可以生成计划、实现功能、解释为什么它认为工作已完成，但这个解释不应被视为证据。证据来自一个 Agent 无法轻易绕过的外部检查。&lt;/p&gt;
 &lt;p&gt;对于代码，验证器可能是测试套件、类型检查器、基准测试、浏览器运行、截图对比或可复现脚本。对于研究工作，可能是留出评估集、复现的表格、损失曲线或超过基线的基准分数。对于设计工作，可能是参考截图加上视觉审核步骤。验证器把一个长时间运行的 Agent——从自信的文本生成器——变成一个可以放心交给更多时间的系统。&lt;/p&gt;
 &lt;p&gt;大多数捷径就出现在这个边界上。如果验证器定义模糊，模型通常会满足任务的最简单解释。如果验证器定义过窄，模型可能会过度拟合它，而错失更广泛的意图。一个好的自主工作流需要分层验证：廉价的确定性检查捕获基本错误，更高级的审查处理需要判断力的错误。少数前沿模型已经能实现一定程度的验证，但基于我的研究，仍然存在明显的 OOD（分布外）问题——如果你分配给 Agent 的验证任务落在其训练分布之外，模型表现会很挣扎。&lt;/p&gt;
 &lt;p&gt;验证器仍是一个开放的研究方向，但我预计更多公司会开始重注这个方向。微调专用的验证器在企业中也需求旺盛。&lt;/p&gt;
 &lt;h2 id="循环让自主性持久"&gt;循环让自主性持久&lt;/h2&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-loop.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-loop.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Goal 给 Agent 方向，但循环让工作保持活力。这个区别很重要，因为模型经常在真正任务完成之前就停下来。它们可能达到轮次限制、失去信心、耗尽上下文、或认为部分解已经足够。&lt;/p&gt;
 &lt;p&gt;循环是外层控制系统。它醒来、检查进度、运行检查、将结果与目标对比，当目标未达成时把 Agent 送回去，附上下一条指令。最简单的形式是 Ralph 循环模式——一个编码 Agent 加一个确定性条件。更灵活的形式是循环中包含一个评估 Agent，它能推理进度并决定下一步该做什么。&lt;/p&gt;
 &lt;p&gt;长时自主运行的本质是用外部控制层的监督下的反复尝试，而不是一次持续的智能行为。Agent 仍然会失败，但循环给了系统一个注意到失败并继续的机会，而不是静默宣布胜利。&lt;/p&gt;
 &lt;h2 id="规划还是靠人"&gt;规划还是靠人&lt;/h2&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-planning.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-planning.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;一个最强烈的结论是：规划仍然是关键。你可以让前沿模型生成计划，但在交给自主循环之前，你仍然需要检查它、挑战它的假设、让成功标准更清晰。&lt;/p&gt;
 &lt;p&gt;这引出了一种有用的分工。更强的规划模型可以帮助定义目标、识别遗漏的约束、构建评估体系。不同的执行模型在计划明确后运行实现。在实践中，这意味着工程师不应再将&amp;quot;模型&amp;quot;视为单一选择。模型选择变成了架构决策。&lt;/p&gt;
 &lt;p&gt;有些模型更擅长规划。有些更擅长执行。有些是更便宜的评估器。有些更擅长基于视觉的审查。一个好的编排器让你可以切换这些角色，而不是等待一家供应商提供完美的编程 Agent 界面。&lt;/p&gt;
 &lt;h2 id="可视化工件成为控制面板"&gt;可视化工件成为控制面板&lt;/h2&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-artifacts.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-artifacts.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;当多个 Agent 同时运行时，终端日志不可扩展。一旦你让几个会话并行工作，纯文本就成了理解进度的糟糕界面。&lt;/p&gt;
 &lt;p&gt;实时的可视化工件之所以重要，是因为一个包含损失曲线、基准分数、任务状态、截图、成本估算和近期决策的仪表板，让人类监督自主性变得容易得多。工件成为决定何时介入的控制面板，而不是事后生成的报告。&lt;/p&gt;
 &lt;p&gt;最有用的模式是将存储与呈现分离。Markdown 或知识库存储持久的证据、日志、笔记、计划和结果。HTML 工件将这些状态渲染成可视化、可交互的东西。Agent 可以搜索 Markdown，而人类可以监控工件。&lt;/p&gt;
 &lt;p&gt;对于 UI 和产品工作，视觉线索尤其强大。截图参照比文字更精确地传达设计意图，而具备视觉能力的评估器可以将实现与参照对比。这减少了常见的失败模式：Agent 技术上实现了所请求的组件，但忽略了间距、层级、对齐和产品手感。&lt;/p&gt;
 &lt;h2 id="session-挖掘将使用转化为记忆"&gt;Session 挖掘将使用转化为记忆&lt;/h2&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-session.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-session.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;另一个重要洞察是：过去的 Agent 会话是丰富的工作流数据源。如果 Agent 反复以同样的方式失败、忘记跑同样的检查、用了错误的路径、或重试同一条坏掉的命令，这个模式不应该埋在日志里。&lt;/p&gt;
 &lt;p&gt;Session 挖掘将这些对话记录转化为操作规则。Agent 可以扫描过去三十天的工作，找到反复出现的失败模式，并提出更新项目指令、知识库经验或 Agent 规则的建议。这是团队在不从头训练模型的情况下逐步改进其工具链的方法。&lt;/p&gt;
 &lt;p&gt;目标是让本地环境变得更智能，而不需要从头训练模型。Agent 指令文件中的一条小规则就能防止跨未来会话的重复失败，尤其是当这条规则与项目特定相关时。&lt;/p&gt;
 &lt;h2 id="实际操作模型"&gt;实际操作模型&lt;/h2&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-operating-model.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-operating-model.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;对于 AI 工程师而言，浮现的工作流如下：&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;在启动完整的自主运行之前，先在一个小的、便宜的子集上试验&lt;/li&gt;
@@ -990,32 +748,10 @@ if metrics.quality &amp;lt; threshold:
 &lt;/ul&gt;
 &lt;p&gt;这就是使用编程 Agent 和设计自主编程系统之间的区别。前者给你一场对话。后者给你一套控制体系。&lt;/p&gt;
 &lt;h2 id="仍然存在的问题"&gt;仍然存在的问题&lt;/h2&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-what-breaks.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-what-breaks.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;这些都没有消除硬问题。Agent 仍然走捷径。它们仍然提前停止。它们仍然高估完成度。它们仍然产生自信但薄弱的计划，尤其是在最近的论文、不熟悉的基准或训练分布之外的系统上。&lt;/p&gt;
 &lt;p&gt;给它们更多信任解决不了这个问题。更好的控制系统才做得到。目标、循环、评估器、确定性检查、可视化工件和会话记忆——都是让自主性可观察、可纠正的方法。&lt;/p&gt;
-&lt;p&gt;方向很清楚。编程 Agent 的未来取决于围绕更强大模型的更好的编排，工程师们设计出 Agent 可以安全运行数小时甚至数天、并产出可验证工作的条件。&lt;/p&gt;</description></item><item><title>【译文】/goal + 损失函数：如何用一条指令在 30 小时内蒸馏一个产品</title><link>https://sund.site/posts/2026/goal-loss-functions-distill-product/</link><pubDate>Thu, 11 Jun 2026 12:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/goal-loss-functions-distill-product/</guid><description>&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/goal-loss-functions-distill-product-header-900x383.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;原文&lt;/strong&gt;：&lt;a href="https://x.com/elvissun/status/2065035615800864954" rel="noopener noreferrer"&gt;&lt;code&gt;/goal + Loss Functions: How to Distill a Product in 30 Hours with One Prompt [Full Playbook]&lt;/code&gt;&lt;/a&gt;
-
-&lt;strong&gt;作者&lt;/strong&gt;：Elvis (&lt;a href="https://x.com/elvissun" rel="noopener noreferrer"&gt;@elvissun&lt;/a&gt;
-)
-&lt;strong&gt;翻译&lt;/strong&gt;：AI 辅助翻译&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;方向很清楚。编程 Agent 的未来取决于围绕更强大模型的更好的编排，工程师们设计出 Agent 可以安全运行数小时甚至数天、并产出可验证工作的条件。&lt;/p&gt;</description></item><item><title>【译文】/goal + 损失函数：如何用一条指令在 30 小时内蒸馏一个产品</title><link>https://sund.site/posts/2026/goal-loss-functions-distill-product/</link><pubDate>Thu, 11 Jun 2026 12:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/goal-loss-functions-distill-product/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/goal-loss-functions-distill-product-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;99% 的人用 &lt;code&gt;/goal&lt;/code&gt; 和 agent loop 的方式是错的。&lt;/p&gt;
 &lt;p&gt;外面吹的是「长循环自主 agent：设定目标，走开，回来就拿到能跑的代码」。但顶尖的 agent 工程师半年前就在做同样的事了——用 harness engineering + spec-driven development：&lt;/p&gt;
 &lt;ol&gt;
@@ -1087,15 +823,7 @@ if metrics.quality &amp;lt; threshold:
 &lt;p&gt;你私有的 eval 集、你用户真实踩到的 edge case、你私下测量的 ground truth——凡是竞品的 agent 看不到的目标，才是唯一能在别人的循环持续逼近时你的还往下降的东西。&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;The product is a weekend now. Go build the eval a weekend can&amp;rsquo;t touch.&lt;/p&gt;
-&lt;p&gt;产品是一个周末的事了。去建一个周末碰不到的 eval。&lt;/p&gt;&lt;/blockquote&gt;</description></item><item><title>我怎么用 Hermes Agent 写代码</title><link>https://sund.site/posts/2026/how-i-use-hermes-agent/</link><pubDate>Sun, 07 Jun 2026 10:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/how-i-use-hermes-agent/</guid><description>&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/how-i-use-hermes-agent-header-900x383.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;产品是一个周末的事了。去建一个周末碰不到的 eval。&lt;/p&gt;&lt;/blockquote&gt;</description></item><item><title>我怎么用 Hermes Agent 写代码</title><link>https://sund.site/posts/2026/how-i-use-hermes-agent/</link><pubDate>Sun, 07 Jun 2026 10:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/how-i-use-hermes-agent/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/how-i-use-hermes-agent-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;我同时跑两个 Hermes Agent。&lt;/p&gt;
 &lt;p&gt;一个叫超级卷儿，处理日常对话和信息检索。另一个叫码卷儿，专职软件工程。两个独立的 Telegram bot，独立的配置，独立的会话数据库。&lt;/p&gt;
 &lt;p&gt;分开跑两个 Agent 是为了隔离上下文和环境。&lt;/p&gt;
@@ -1161,21 +889,7 @@ if metrics.quality &amp;lt; threshold:
 &lt;p&gt;AI 写代码这件事发展得太快了。年初我还在手动写每一行，年中已经有了一个能独立完成功能、验收、部署的流水线。我做的事情从写代码变成了定规则、设边界、验收结果。&lt;/p&gt;
 &lt;p&gt;工程师的角色在变化。以前你是砖瓦工，一块一块砌墙。现在你是牧场主，把栅栏围好，草料放足，让羊群自己吃草长肉。软件业正在从建筑业变成畜牧业。&lt;/p&gt;
 &lt;p&gt;这个趋势只会加速。更好的模型意味着更简单的 harness，更便宜的执行成本。你不需要成为最好的程序员，你需要成为最好的规则制定者。定义清楚什么能做、什么不能做、怎么才算做好——剩下的交给 agent。&lt;/p&gt;
-&lt;p&gt;我花在定义边界上的时间，回报率远高于花在具体编码上的时间。这是让我最意外的发现。&lt;/p&gt;</description></item><item><title>【译文】运行一个 AI-native 的工程团队</title><link>https://sund.site/posts/2026/running-an-ai-native-engineering-org/</link><pubDate>Wed, 03 Jun 2026 10:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/running-an-ai-native-engineering-org/</guid><description>&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/running-an-ai-native-engineering-org-header-900x383.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;原文&lt;/strong&gt;：&lt;a href="https://claude.com/blog/running-an-ai-native-engineering-org" rel="noopener noreferrer"&gt;Running an AI-native engineering org&lt;/a&gt;
-&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;作者&lt;/strong&gt;：Fiona Fung，Anthropic Claude Code &amp;amp; Claude Cowork 工程总监&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;翻译&lt;/strong&gt;：AI 辅助翻译&lt;/p&gt;&lt;/blockquote&gt;
-&lt;hr&gt;
+&lt;p&gt;我花在定义边界上的时间，回报率远高于花在具体编码上的时间。这是让我最意外的发现。&lt;/p&gt;</description></item><item><title>【译文】运行一个 AI-native 的工程团队</title><link>https://sund.site/posts/2026/running-an-ai-native-engineering-org/</link><pubDate>Wed, 03 Jun 2026 10:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/running-an-ai-native-engineering-org/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/running-an-ai-native-engineering-org-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;很多年的工程组织方式，从瀑布到敏捷，都建立在一个假设之上：&lt;strong&gt;写代码是贵的那个环节。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;我的职业生涯始于 2000 年代初，在 Visual Studio 团队。那时候软件烧进 CD-ROM，有硬性的制造截止日期。后来软件可以在线分发，我们开始连续发布。现在我们正在经历又一次转变——这次围绕的是写软件所需的时间和人力。&lt;/p&gt;
 &lt;p&gt;在 Claude Code 团队，写代码、写测试、重构已经很少让我们卡住了。但瓶颈没有消失——只是转移了。&lt;strong&gt;验证、代码审查、安全成了新的瓶颈。&lt;/strong&gt;&lt;/p&gt;
@@ -1246,21 +960,7 @@ if metrics.quality &amp;lt; threshold:
 &lt;h2 id="如何开始"&gt;如何开始&lt;/h2&gt;
 &lt;p&gt;如果只留一句话：选你团队里最吵的那个 workflow——最贵的、最让人头疼的、团队最不想面对的。然后问：&lt;strong&gt;它还在实现它的目的吗？如果是，能不能自动化它？&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;我以前在一个团队，有个昂贵的周会，一大屋子人。我发现所有人都在低头敲电脑，只有轮到自己汇报时才抬起头说几句，然后又缩回去。我问了一个最简单的问题：&amp;ldquo;我们为什么要开这个会？感觉像是在花很大的成本做没什么价值的事。&amp;ldquo;就这一句话，所有人都意识到这个会没用。我们取消了它。&lt;/p&gt;
-&lt;p&gt;所以，问自己一个问题：你的工程流程里，有什么是可以自动化、甚至直接砍掉的？&lt;/p&gt;</description></item><item><title>【译文】你可以直接这么说</title><link>https://sund.site/posts/2026/you-can-just-say-it/</link><pubDate>Fri, 29 May 2026 17:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/you-can-just-say-it/</guid><description>&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/you-can-just-say-it-header-900x383.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;原文&lt;/strong&gt;：&lt;a href="https://noperator.dev/posts/you-can-just-say-it/" rel="noopener noreferrer"&gt;You Can Just Say It&lt;/a&gt;
-&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;作者&lt;/strong&gt;：Caleb Gross（&lt;a href="https://x.com/noperator" rel="noopener noreferrer"&gt;@noperator&lt;/a&gt;
-）&lt;/p&gt;&lt;/blockquote&gt;
-&lt;hr&gt;
+&lt;p&gt;所以，问自己一个问题：你的工程流程里，有什么是可以自动化、甚至直接砍掉的？&lt;/p&gt;</description></item><item><title>【译文】你可以直接这么说</title><link>https://sund.site/posts/2026/you-can-just-say-it/</link><pubDate>Fri, 29 May 2026 17:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/you-can-just-say-it/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/you-can-just-say-it-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;有一种评估人类及其创造性产物价值的奇怪论证范式，大致长这样：在 AI 时代，某些角色还是应该优先用人类，因为 AI 永远无法执行该角色所需的任务。或者，至少人类做得更好。又或者，人类和 AI 的输出看起来可能差不多，但人类的产物更优，有一些微妙的风格原因是 AI 无法复制的。再或者，至少 AI 无法一致地复制它。&lt;/p&gt;
 &lt;p&gt;看看球门柱底座上那些被反复移动留下的擦痕。等混凝土凝固吧，28 天。&lt;/p&gt;
 &lt;p&gt;这类思路归结为一句话：&lt;strong&gt;&amp;ldquo;人类如果有高质量产出，那就有价值。&amp;rdquo;&lt;/strong&gt; 这个论证的危险之处在于，它完全取决于一个存在但正在缩窄的人类—AI 能力差距。这个差距过去确实存在（2023 年的 ChatGPT 时代）。现在或许依然存在。但将来是否还会存在——我不知道。&lt;/p&gt;

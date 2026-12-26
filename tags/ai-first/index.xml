@@ -1,18 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI-First on Steve Sun</title><link>https://sund.site/tags/ai-first/</link><description>Recent content in AI-First on Steve Sun</description><generator>Hugo</generator><language>zh</language><copyright>版权所有 © 2013-2026, Steve Sun</copyright><lastBuildDate>Mon, 25 May 2026 23:55:00 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://sund.site/tags/ai-first/index.xml" rel="self" type="application/rss+xml"/><item><title>【译文】为什么你的"AI-First"策略很可能是错的</title><link>https://sund.site/posts/2026/why-your-ai-first-strategy-translation/</link><pubDate>Mon, 25 May 2026 23:55:00 +0800</pubDate><guid>https://sund.site/posts/2026/why-your-ai-first-strategy-translation/</guid><description>&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/ai-first-strategy-header-900x383.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;原文&lt;/strong&gt;：&lt;a href="https://x.com/intuitiveml/status/2043545596699750791" rel="noopener noreferrer"&gt;Why Your &amp;ldquo;AI-First&amp;rdquo; Strategy Is Probably Wrong&lt;/a&gt;
-&lt;br&gt;
-&lt;strong&gt;作者&lt;/strong&gt;：Peter Pang&lt;br&gt;
-&lt;strong&gt;声明&lt;/strong&gt;：本文由 AI 翻译，可能包含错误&lt;/p&gt;&lt;/blockquote&gt;
-&lt;hr&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI-First on Steve Sun</title><link>https://sund.site/tags/ai-first/</link><description>Recent content in AI-First on Steve Sun</description><generator>Hugo</generator><language>zh</language><copyright>版权所有 © 2013-2026, Steve Sun</copyright><lastBuildDate>Mon, 25 May 2026 23:55:00 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://sund.site/tags/ai-first/index.xml" rel="self" type="application/rss+xml"/><item><title>【译文】为什么你的"AI-First"策略很可能是错的</title><link>https://sund.site/posts/2026/why-your-ai-first-strategy-translation/</link><pubDate>Mon, 25 May 2026 23:55:00 +0800</pubDate><guid>https://sund.site/posts/2026/why-your-ai-first-strategy-translation/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/ai-first-strategy-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;我们 99% 的生产代码由 AI 编写。上周二，我们上午 10 点发布了一个新功能，中午做了 A/B 测试，下午 3 点因为数据不通过把它下线了。下午 5 点，我们发布了更好的版本。三个月前，这样一个循环需要六周。&lt;/p&gt;
 &lt;p&gt;我们不是通过给 IDE 装上 Copilot 走到这一步的。我们拆掉了原有的工程流程，围绕 AI 重新搭建。我们改变了计划、构建、测试、部署和组织团队的方式。我们改变了公司里每个人的角色。&lt;/p&gt;
 &lt;p&gt;CREAO 是一个 agent 平台。25 名员工，10 名工程师。我们从 2025 年 11 月开始构建 agent，两个月前我从零重构了整个产品架构和工程工作流。&lt;/p&gt;

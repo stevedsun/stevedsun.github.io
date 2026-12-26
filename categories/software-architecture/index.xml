@@ -52,15 +52,7 @@
 &lt;p&gt;当 Cursor 试图补全用户代码或根据上下文生成新代码时，Cursor 会检索这个 Turbopuffer 数据库，匹配到相似度最高的向量并得到这段代码的文件路径、行号。之后 Cursor 在用户代码仓库中查找到对应的源代码并放入 LLM 的系统上下文里。最后 LLM 返回生成的新代码给 Cursor。&lt;/p&gt;
 &lt;p&gt;有&lt;a href="https://x.com/ProgramerJohann/status/1927296026861252934" rel="noopener noreferrer"&gt;网友&lt;/a&gt;
 整理了这张流程图：&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://sund.site/images/ast-chunk/cursor.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://sund.site/images/ast-chunk/cursor.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="cline"&gt;Cline&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://cline.bot/blog/why-cline-doesnt-index-your-codebase-and-why-thats-a-good-thing" rel="noopener noreferrer"&gt;Cline 的官方博客&lt;/a&gt;
  可以让我们窥见它的实现思路。&lt;/p&gt;
@@ -70,15 +62,7 @@
 &lt;p&gt;When you point Cline at a codebase, it doesn&amp;rsquo;t immediately try to read every file. Instead, it begins by understanding the architecture. Using Abstract Syntax Trees (ASTs), Cline extracts a high-level map of your code – the classes, functions, methods, and their relationships. This happens through our list_code_definition_names tool, which provides structural understanding without requiring full implementation details.&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p&gt;Cline 会使用它们的 &lt;code&gt;list_code_definition_names&lt;/code&gt;工具将源代码转换成 AST。Cline 把这个 AST 当作整个源代码的「地图」。&lt;/p&gt;
 &lt;p&gt;当 Cline 自动执行任务时，它会分析当前要修改的文件，从文件构建 AST，从 AST 生成自然语言上下文（类似 DeepWIKI 把代码转换成文档）。并将上下文传给 LLM，让 LLM 决定下一步是该修改文件，还是需要查看另一个文件补充更多上下文。&lt;/p&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://sund.site/images/ast-chunk/cline.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://sund.site/images/ast-chunk/cline.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;如果说 Cursor 比较的是向量空间代码片段的相似度，Cline 就是将代码片段转换成自然语言的描述，然后让 LLM 通过语义的理解，在源代码仓库中搜寻线索，比较代码片段之间的语义相似度。&lt;/p&gt;
 &lt;p&gt;Cline 这种实现方式，显然更安全，企业用户不用担心 Cline 滥用源代码。但是副作用就是消耗了更多 Token。不断在不同文件之间获取上下文也花费更多时间。对于一些特殊情况，它甚至会在两个文件之间循环跳转，陷入死循环。&lt;/p&gt;
 &lt;p&gt;从我自身感受来说，Cline 在一些模型（Deepseek-r1, OpenAI-4o）的表现上比 Cursor 的 Agent 模式更好，因为 Cline 的语义理解比向量相似度更充分利用这些模型的自然语言能力。&lt;/p&gt;
@@ -158,8 +142,7 @@
  &lt;img src="https://sund.site/images/pairing-with-ai-01/functional_core.png" alt="functional_core.png" loading="lazy" /&gt;
  
  &lt;figcaption&gt;functional_core.png&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
 &lt;h2 id="小结"&gt;小结&lt;/h2&gt;
@@ -196,8 +179,7 @@
  &lt;img src="https://sund.site/images/go-dependency-inject/example.png" alt="Go example" loading="lazy" /&gt;
  
  &lt;figcaption&gt;Go example&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;接下来非常轻松地，我们实现两个接口，并写了他们的实现类。同时我们还在 UserService 的实现类里写了一个 NewUserService，来把它依赖的 UserRepository 实现注入进来。&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-go" data-lang="go"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;// 在 user_repository.go 中实现具体的接口&lt;/span&gt;&lt;span class="w"&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="w"&gt;&lt;/span&gt;&lt;span class="kd"&gt;type&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;UserRepository&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kd"&gt;interface&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="w"&gt;
@@ -624,8 +606,7 @@ Syslog 协议适配性很好，基于 mTLS 的 Syslog 传输可以在兼容传�
  &lt;img src="https://sund.site/images/audit-system-design/Linux-Auditd-Architecture.png" alt="auditd-architecture" loading="lazy" /&gt;
  
  &lt;figcaption&gt;auditd-architecture&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;大部分 Linux 默认的审计服务，配合 rsyslog 等工具，可以解决本地设备的日志采集、查看、过滤。 rsyslog 基于字符串 template 的日志格式配置可以满足使用不同 SIEM 系统的用户集成的需要。&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;优点：基于进程通信，标准日志格式，易于导出。性能优异。&lt;/li&gt;
@@ -639,8 +620,7 @@ Syslog 协议适配性很好，基于 mTLS 的 Syslog 传输可以在兼容传�
  &lt;img src="https://sund.site/images/audit-system-design/aws-audit.png" alt="aws log" loading="lazy" /&gt;
  
  &lt;figcaption&gt;aws log&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;AWS 的 Cloud Trail 采用应用服务主动推送审计事件的模式，用户可以为设计追踪服务设置策略，收集到的日志会分别按需流入后续的批处理和流处理工具链中。&lt;/p&gt;
 &lt;p&gt;kubernetes 的日志收集与 AWS 实现类似，也是基于中心化的服务，但是这套架构设计并非只为审计日志一种情况设计。它遵循了很多 kubernetes 声明式设计的理念，非常值得学习。&lt;/p&gt;
 &lt;p&gt;&lt;figure
@@ -650,8 +630,7 @@ Syslog 协议适配性很好，基于 mTLS 的 Syslog 传输可以在兼容传�
  &lt;img src="https://sund.site/images/audit-system-design/k8s-audit.png" alt="kubernetes log" loading="lazy" /&gt;
  
  &lt;figcaption&gt;kubernetes log&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;例如 kubernetes 专门为审计设计的 stage：&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;每个请求都可被记录其相关的阶段（stage）。已定义的阶段有：&lt;/p&gt;
@@ -676,8 +655,7 @@ Syslog 协议适配性很好，基于 mTLS 的 Syslog 传输可以在兼容传�
  &lt;img src="https://sund.site/images/audit-system-design/opentel.png" alt="OpenTel" loading="lazy" /&gt;
  
  &lt;figcaption&gt;OpenTel&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;OpenTelemetry 是现在云原生最主流的日志框架。可以支持侵入式（SDK）、非侵入式（Agent）两种日志采集模式。Collector 的设计可以让一部分日志处理的工作放在日志发送端完成。&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;优点：微服务设计，支持 kubernetes 等基础设施，多语言多平台提供了 SDK 和扩展能力。有完善的安全、完整性考虑。适合中小企业。&lt;/li&gt;

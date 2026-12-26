@@ -1,35 +1,7 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Judgment on Steve Sun</title><link>https://sund.site/tags/judgment/</link><description>Recent content in Judgment on Steve Sun</description><generator>Hugo</generator><language>zh</language><copyright>版权所有 © 2013-2026, Steve Sun</copyright><lastBuildDate>Sat, 26 Sep 2026 01:20:00 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://sund.site/tags/judgment/index.xml" rel="self" type="application/rss+xml"/><item><title>【译文】当 AI 什么都能生成，如何建立品味</title><link>https://sund.site/posts/2026/how-to-build-taste/</link><pubDate>Sat, 26 Sep 2026 01:20:00 +0800</pubDate><guid>https://sund.site/posts/2026/how-to-build-taste/</guid><description>&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/how-to-build-taste-header.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;原文&lt;/strong&gt;：&lt;a href="https://vikasmalpani.com/how-to-build-taste/" rel="noopener noreferrer"&gt;How to Build Taste When AI Makes Everything&lt;/a&gt;
-&lt;br&gt;
-&lt;strong&gt;作者&lt;/strong&gt;：Vikas Malpani&lt;br&gt;
-&lt;strong&gt;声明&lt;/strong&gt;：本文由 AI 翻译，可能包含错误&lt;/p&gt;&lt;/blockquote&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Judgment on Steve Sun</title><link>https://sund.site/tags/judgment/</link><description>Recent content in Judgment on Steve Sun</description><generator>Hugo</generator><language>zh</language><copyright>版权所有 © 2013-2026, Steve Sun</copyright><lastBuildDate>Sat, 26 Sep 2026 01:20:00 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://sund.site/tags/judgment/index.xml" rel="self" type="application/rss+xml"/><item><title>【译文】当 AI 什么都能生成，如何建立品味</title><link>https://sund.site/posts/2026/how-to-build-taste/</link><pubDate>Sat, 26 Sep 2026 01:20:00 +0800</pubDate><guid>https://sund.site/posts/2026/how-to-build-taste/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/how-to-build-taste-header.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;过去几周，我的信息流一直在围绕「品味」争吵。Paul Graham 说，当任何人都能做任何东西时，差异化就变成了你选择做什么。一位知名工程师宣称，品味现在才是真正的工程能力。然后 Linear 的产品负责人强力反驳：你的品味大概并不比 AI 好，别再假装那是你的优势了。还有人补了一句我至今记得的话——整场关于品味的对话之所以成立，恰恰因为它含糊、无法被证伪、并且让引用它的人显得体面。&lt;/p&gt;
 &lt;p&gt;所有这些都是一次性的部分。名字会换，引用推文会滚走，下个月同一场争吵会在另一个话题标签下重开。不会过期的是它底下那个问题，而这个问题是真的：当机器能在几秒钟内做出几乎任何东西的合格版本时，人的贡献究竟是什么？「品味」是一个严肃的答案，还是一个舒服的托词？&lt;/p&gt;
 &lt;p&gt;我诚实的看法是，两边各对一半，而两边都漏掉了同一件事。把品味当护城河来卖的人，很少说清品味是什么、以及怎么把它建得更多，所以质疑者可以把它当成自我，一挥手就打发掉。质疑者说得也对：在一个已经吸收了每一座设计奖、每一本畅销书的模型面前，你不可能靠「在品味上普遍更好」取胜。但他们从一个为真的前提得出了错误的结论。品味是真实的，是可以建的，而真正要紧的那个版本，不是他们在攻击的版本。这篇文章讲的是那个要紧的版本，以及如何有意地把它建起来。&lt;/p&gt;
-&lt;h2 id="目录"&gt;目录&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;这场关于「品味」的争论，真正争的是什么&lt;/li&gt;
-&lt;li&gt;品味的解剖结构&lt;/li&gt;
-&lt;li&gt;AI 真正从你手里拿走的东西&lt;/li&gt;
-&lt;li&gt;平均品味 vs 作者品味&lt;/li&gt;
-&lt;li&gt;每一层怎么练&lt;/li&gt;
-&lt;li&gt;品味是一套拒绝机制&lt;/li&gt;
-&lt;li&gt;品味是不是护城河：证据&lt;/li&gt;
-&lt;li&gt;品味债：跳过拒绝之后，你交付了什么&lt;/li&gt;
-&lt;li&gt;品味地图&lt;/li&gt;
-&lt;li&gt;质疑者对在哪里，以及为什么这救不了他们&lt;/li&gt;
-&lt;li&gt;周一早上该做什么&lt;/li&gt;
-&lt;li&gt;常见问题&lt;/li&gt;
-&lt;/ul&gt;
 &lt;h2 id="这场关于品味的争论真正争的是什么"&gt;这场关于「品味」的争论，真正争的是什么&lt;/h2&gt;
 &lt;p&gt;先从数字说起，因为它们解释了为什么这场争论忽然显得紧迫，而不是学院式的清谈。到 2026 年，做出一件「还过得去」的东西，成本已经跌到接近于零。斯坦福互联网观测站的一项估算显示，单个内容工厂现在平均每天产出 94,000 篇文章。两千多个图像生成工具每天生成的 AI 图片约有 3400 万张。Ahrefs 的一项研究指出，新创建的网页中约 74% 含有 AI 生成的文本，接近 58% 的新内容带着低投入机器写作的痕迹。相比 2023 年的基线，Google 的内容下架动作增长了 300% 以上。对这样的结果，客气的说法叫「丰盛」；人们实际用的词是 slop。&lt;/p&gt;
 &lt;p&gt;生产昂贵的时候，「能生产」本身就是优势。你只要交付得更多、更快，或者只要交付得出来，就能赢。这个优势没有了。当每个人都能在一顿午饭之前生成一个干净的落地页、一个能用的 logo、一篇语法完美的文章、一个能跑的原型，生成的能力不再稀缺，选择的能力成了全部。这才是 Graham 那句话的真正含义：瓶颈从「做」移到了「选」。&lt;/p&gt;
@@ -44,8 +16,7 @@
  &lt;img src="https://sund.site/images/how-to-build-taste/fig-anatomy-of-taste.svg" alt="品味解剖图：四层嵌套——见识、辨别力、立场、拒绝，最内层最小最稀有" loading="lazy" /&gt;
  
  &lt;figcaption&gt;品味解剖图：四层嵌套——见识、辨别力、立场、拒绝，最内层最小最稀有&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;最外面一层是&lt;strong&gt;见识&lt;/strong&gt;。它是原材料，是你所见一切构成的文库。见识广的人看过成千上万的产品，跨类型地读过，研究过与自己相邻领域里的作品。见识是必需的，而大多数人就停在这里。他们把「我看过很多」误当成「我有品味」，就像把「我有很多书」误当成「我能写一本」。&lt;/p&gt;
 &lt;p&gt;见识里面是&lt;strong&gt;辨别力&lt;/strong&gt;，用语言说出一样东西为什么比另一样好——不是耸耸肩、凭个感觉。这一层分出批评者和粉丝。粉丝知道自己喜欢什么；有辨别力的人能告诉你，这个界面让人感觉更安静，是因为它只用了两种字号而不是五种；或者这段文字读起来拖沓，是因为每句话长度都一样。感觉被转换成语言，而语言才让品味可以教、可以传。&lt;/p&gt;
 &lt;p&gt;辨别力里面是&lt;strong&gt;立场&lt;/strong&gt;，是对「什么值得做」真正持有的态度。辨别力让你能评估任何东西；立场意味着你有意地为一些东西站台、与另一些东西对立，即便众人不同意。品味在这里从一种接收性的能力变成一种创造性的能力。而在最中心、最小也最稀有的一层，是&lt;strong&gt;拒绝&lt;/strong&gt;：愿意按立场行事，把不符合它的作品杀掉——包括你自己的，包括已经做得很好的作品。拒绝是唯一会出现在产品里的那一层，因为它是顾客唯一能看到的一层。外面那三层是私有的，最里面这层才上线。&lt;/p&gt;
@@ -63,8 +34,7 @@
  &lt;img src="https://sund.site/images/how-to-build-taste/fig-averaged-vs-authored.svg" alt="质量分布曲线：AI 输出挤在均值上，作者品味是有意偏离中心的那个点" loading="lazy" /&gt;
  
  &lt;figcaption&gt;质量分布曲线：AI 输出挤在均值上，作者品味是有意偏离中心的那个点&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;平均品味&lt;/strong&gt;是稳定地产出并识别共识质量的能力。它知道一般意义上的好是什么样，并且能打到那个标准。这确实有价值，而这正是模型现在大量拥有的东西。如果你的优势是平均品味，质疑者说的就是你。你在机器最强的那一条轴上跟机器比赛，而你会输，因为它能更快、更便宜地在凌晨三点做出那个「好的平均值」。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;作者品味&lt;/strong&gt;是另一回事。它是一种具体的、一贯的立场，毫不退缩地执行，而一个向均值回归的系统守不住它。它不关于比平均值更好，它关于在你选定的方向上可靠地偏离中心。它的全部价值恰恰来自它不是共识——而那正是模型被造出来要回避的区域。作者品味是有意图的偏离，反复到成为签名。平均品味问的是「这个好吗」，作者品味问的是「这是我们的吗」，这两个问题把答案拉向分布的两端。&lt;/p&gt;
 &lt;table&gt;
@@ -173,8 +143,7 @@
  &lt;img src="https://sund.site/images/how-to-build-taste/fig-taste-map.svg" alt="品味地图：横轴是分辨好坏的能力，纵轴是立场的作者性，右上角「签名」是唯一守得住的象限" loading="lazy" /&gt;
  
  &lt;figcaption&gt;品味地图：横轴是分辨好坏的能力，纵轴是立场的作者性，右上角「签名」是唯一守得住的象限&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;左下角是&lt;strong&gt;衍生型作品&lt;/strong&gt;：没有眼光，也没有立场——就是工具现在以工业规模产出的纯 slop。左上角是&lt;strong&gt;自信的业余者&lt;/strong&gt;：全是主张，没有参考，是那类立场鲜明、文库却很薄、嗓门很大又经常说错的人。大多数关于「要有自己的观点」的建议，都在无意中把人推到这里——推给有立场、却没有见识撑住它的人，而这本身是另一种噪音。&lt;/p&gt;
 &lt;p&gt;右下角是&lt;strong&gt;真正要紧的那个陷阱&lt;/strong&gt;，因为有才华的人会掉进去。叫它「有品味但通用」：一双真正好的眼睛，真实的辨别力，却没有作者的立场。这个人每次都能做出干净、合格、正确的作品，而它恰恰就是 AI 现在免费发放的东西。如果你花了多年练出一双好眼睛，却感觉脚下的地在移动，原因就在这。你的平均品味是真实的成就，而它刚刚被商品化了。该做的不是去弄一双更好的眼睛，而是加上那个纵向的维度——去取一个立场，去成为「作者」。右上角——锐利的眼睛加上通过拒绝执行的真实立场——是这台求平均的机器唯一占不住的象限，因为要占住它，你必须有意地成为某个具体的人。那就是全部的目标。这篇文章里的一切，都是通往那个角落的路线。&lt;/p&gt;
 &lt;h2 id="质疑者对在哪里以及为什么这救不了他们"&gt;质疑者对在哪里，以及为什么这救不了他们&lt;/h2&gt;

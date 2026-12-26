@@ -57,8 +57,7 @@
  &lt;img src="https://sund.site/images/go-dependency-inject/example.png" alt="Go example" loading="lazy" /&gt;
  
  &lt;figcaption&gt;Go example&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;Next, very easily, we implement the two interfaces and write their implementation classes. At the same time, we also write a &lt;code&gt;NewUserService&lt;/code&gt; in the &lt;code&gt;UserService&lt;/code&gt; implementation class to inject the &lt;code&gt;UserRepository&lt;/code&gt; implementation it depends on.&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-go" data-lang="go"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;// Implement the specific interface in user_repository.go&lt;/span&gt;&lt;span class="w"&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="w"&gt;&lt;/span&gt;&lt;span class="kd"&gt;type&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;UserRepository&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kd"&gt;interface&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="w"&gt;

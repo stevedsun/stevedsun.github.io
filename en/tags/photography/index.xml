@@ -13,15 +13,7 @@
 &lt;/ul&gt;
 &lt;h2 id="custom-profiles"&gt;Custom Profiles&lt;/h2&gt;
 &lt;h3 id="fuji-film-style"&gt;FUJI Film Style&lt;/h3&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/Pasted%20image%20%283%29.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/Pasted%20image%20%283%29.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Image Control: Positive Film. Saturation: 4, Contrast: 5, Vibrancy: 6&lt;/li&gt;
 &lt;li&gt;White Balance: Multi-Pattern AWB&lt;/li&gt;
@@ -30,15 +22,7 @@
 &lt;/ul&gt;
 &lt;p&gt;This profile imitates the look of Fuji film. It has high contrast and vibrancy, with a subtle green tone.&lt;/p&gt;
 &lt;h3 id="everyday-cool-blue"&gt;Everyday Cool Blue&lt;/h3&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/Pasted%20image%20%282%29.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/Pasted%20image%20%282%29.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Image Control: Positive Film. Saturation: 7, Contrast: 3, Vibrancy: 7&lt;/li&gt;
 &lt;li&gt;White Balance: Multi-Pattern AWB&lt;/li&gt;
@@ -55,15 +39,7 @@
 &lt;/ul&gt;
 &lt;p&gt;Good for low-contrast, fresh-looking travel shots.&lt;/p&gt;
 &lt;h3 id="minimalist--cold"&gt;Minimalist / Cold&lt;/h3&gt;
-&lt;p&gt;&lt;figure
- class="image-caption"
-&gt;
- 
- &lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/Pasted%20image%20%284%29.png" alt="" loading="lazy" /&gt;
- 
- &lt;figcaption&gt;&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/Pasted%20image%20%284%29.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Image Control: Soft. Saturation: 9, Contrast: 5, Vibrancy: 9&lt;/li&gt;
 &lt;li&gt;White Balance: CT: 4200K&lt;/li&gt;

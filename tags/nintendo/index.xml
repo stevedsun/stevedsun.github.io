@@ -7,8 +7,7 @@
  &lt;img src="https://tva1.sinaimg.cn/large/006y8mN6gy1g7pz8xft9ej31i30u0ng9.jpg" alt="1" loading="lazy" /&gt;
  
  &lt;figcaption&gt;1&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;h3 id="首先设置路由器的-wifi-类型为-5g"&gt;首先：设置路由器的 WIFI 类型为 5G&lt;/h3&gt;
 &lt;p&gt;因为 NS 对 2.4GHz 的 Wifi 优化非常差，所以一般玩家都选择设置 Wifi 类型为 5GHz，5G 的缺点是穿墙能力差，但是速度很快，所以建议把 NS 放在离路由器不太远的位置。&lt;/p&gt;
 &lt;p&gt;&lt;figure
@@ -18,8 +17,7 @@
  &lt;img src="https://tva1.sinaimg.cn/large/006y8mN6gy1g7pzbkstq4j30vy0l2mz4.jpg" alt="image-20191007215608157" loading="lazy" /&gt;
  
  &lt;figcaption&gt;image-20191007215608157&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;h3 id="最简单粗暴的方法购买加速器"&gt;最简单粗暴的方法：购买加速器&lt;/h3&gt;
 &lt;p&gt;购买加速器是最省心省力的方案，以网易 UU 加速器为例，加速后可以把 NAT 从 D 上升到 B 或 A，完全可以满足大部分延迟要求较低游戏的需要。&lt;/p&gt;
 &lt;p&gt;&lt;figure
@@ -29,8 +27,7 @@
  &lt;img src="https://tva1.sinaimg.cn/large/006y8mN6gy1g7pyt6dxbij31aw0qokjl.jpg" alt="image-20191007213820867" loading="lazy" /&gt;
  
  &lt;figcaption&gt;image-20191007213820867&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;Mac 版 UU 加速器目前还处于免费测试阶段，可以随意使用。按照提示配置 NS 上的 IP 和 DNS 即可。但是如果想让联机速度突破 A，甚至小于 30ms 延迟，就要结合第二部分「进阶方法」中的内容了。&lt;/p&gt;
 &lt;h3 id="最方便的方法dns-优化"&gt;最方便的方法：DNS 优化&lt;/h3&gt;
 &lt;p&gt;这也是最多人的办法，以「Splatoon2」为例，四川电信在不使用任何加速器的情况下，单单设置了合适的 DNS，就可以流畅体验乌贼娘了。注意这种方法在晚上 8 ～ 10 点高峰期间有一定概率掉线。下面提供一些我常用的 DNS，不同地区效果不同，需要自己尝试。&lt;/p&gt;
@@ -52,8 +49,7 @@
  &lt;img src="https://tva1.sinaimg.cn/large/006y8mN6gy1g7pyoqpcpsj311s0ccgow.jpg" alt="image-20191007213358497" loading="lazy" /&gt;
  
  &lt;figcaption&gt;image-20191007213358497&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;开启路由器的「Full Cone NAT」。以 pandavan 固件为例，在防火墙设置中可以找到。其他路由器也一定有类似的设置，耐心找一下。&lt;/p&gt;
@@ -64,8 +60,7 @@
  &lt;img src="https://tva1.sinaimg.cn/large/006y8mN6gy1g7pyq72iu5j311w0m8q5q.jpg" alt="image-20191007213535337" loading="lazy" /&gt;
  
  &lt;figcaption&gt;image-20191007213535337&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
 &lt;h3 id="电信宽带改为桥接方式"&gt;电信宽带改为桥接方式&lt;/h3&gt;
@@ -79,5 +74,4 @@
  &lt;img src="https://tva1.sinaimg.cn/large/006y8mN6gy1g7pz96eo7pj31hs0u07gp.jpg" alt="2" loading="lazy" /&gt;
  
  &lt;figcaption&gt;2&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;</description></item></channel></rss>
+&lt;/figure&gt;&lt;/p&gt;</description></item></channel></rss>

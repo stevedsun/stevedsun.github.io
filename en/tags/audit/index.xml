@@ -183,8 +183,7 @@ The Syslog protocol has great adaptability, and mTLS-based Syslog transport can 
  &lt;img src="https://sund.site/images/audit-system-design/Linux-Auditd-Architecture.png" alt="auditd-architecture" loading="lazy" /&gt;
  
  &lt;figcaption&gt;auditd-architecture&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;The default audit service for most Linux systems, when paired with tools like rsyslog, can solve local device log collection, viewing, and filtering. rsyslog&amp;rsquo;s string template-based log format configuration can meet the integration needs of users using different SIEM systems.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Advantages: process-based communication, standard log format, easy export. Excellent performance.&lt;/li&gt;
@@ -198,8 +197,7 @@ The Syslog protocol has great adaptability, and mTLS-based Syslog transport can 
  &lt;img src="https://sund.site/images/audit-system-design/aws-audit.png" alt="aws log" loading="lazy" /&gt;
  
  &lt;figcaption&gt;aws log&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;AWS CloudTrail adopts a model where application services actively push audit events. Users can set policies for designing tracking services, and the collected logs flow as needed into subsequent batch and stream processing toolchains.&lt;/p&gt;
 &lt;p&gt;Kubernetes&amp;rsquo;s log collection is similar to AWS&amp;rsquo;s implementation, also based on a centralized service, but this architecture is not designed solely for audit logs. It follows many Kubernetes declarative design philosophies and is well worth studying.&lt;/p&gt;
 &lt;p&gt;&lt;figure
@@ -209,8 +207,7 @@ The Syslog protocol has great adaptability, and mTLS-based Syslog transport can 
  &lt;img src="https://sund.site/images/audit-system-design/k8s-audit.png" alt="kubernetes log" loading="lazy" /&gt;
  
  &lt;figcaption&gt;kubernetes log&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;For example, Kubernetes has stages specifically designed for auditing:&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;Each request can be recorded with its associated stages. The defined stages are:&lt;/p&gt;
@@ -235,8 +232,7 @@ The Syslog protocol has great adaptability, and mTLS-based Syslog transport can 
  &lt;img src="https://sund.site/images/audit-system-design/opentel.png" alt="OpenTel" loading="lazy" /&gt;
  
  &lt;figcaption&gt;OpenTel&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
+&lt;/figure&gt;&lt;/p&gt;
 &lt;p&gt;OpenTelemetry is currently the most mainstream logging framework in cloud-native environments. It supports both invasive (SDK) and non-invasive (Agent) log collection modes. The Collector design allows some log processing work to be done on the log sender side.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Advantages: microservice design, supports infrastructure like Kubernetes, multi-language and multi-platform SDK and extensibility. Comprehensive security and integrity considerations. Suitable for small and medium-sized enterprises.&lt;/li&gt;

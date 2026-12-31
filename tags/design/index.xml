@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Design on Steve Sun</title><link>https://sund.site/tags/design/</link><description>Recent content in Design on Steve Sun</description><generator>Hugo</generator><language>zh</language><copyright>版权所有 © 2013-2026, Steve Sun</copyright><lastBuildDate>Sat, 26 Sep 2026 01:20:00 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://sund.site/tags/design/index.xml" rel="self" type="application/rss+xml"/><item><title>【译文】当 AI 什么都能生成，如何建立品味</title><link>https://sund.site/posts/2026/how-to-build-taste/</link><pubDate>Sat, 26 Sep 2026 01:20:00 +0800</pubDate><guid>https://sund.site/posts/2026/how-to-build-taste/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/how-to-build-taste-header.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Design on Steve Sun</title><link>https://stevedsun.github.io/tags/design/</link><description>Recent content in Design on Steve Sun</description><generator>Hugo</generator><language>zh</language><copyright>版权所有 © 2013-2026, Steve Sun</copyright><lastBuildDate>Sat, 26 Sep 2026 01:20:00 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://stevedsun.github.io/tags/design/index.xml" rel="self" type="application/rss+xml"/><item><title>【译文】当 AI 什么都能生成，如何建立品味</title><link>https://stevedsun.github.io/posts/2026/how-to-build-taste/</link><pubDate>Sat, 26 Sep 2026 01:20:00 +0800</pubDate><guid>https://stevedsun.github.io/posts/2026/how-to-build-taste/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/how-to-build-taste-header.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;过去几周，我的信息流一直在围绕「品味」争吵。Paul Graham 说，当任何人都能做任何东西时，差异化就变成了你选择做什么。一位知名工程师宣称，品味现在才是真正的工程能力。然后 Linear 的产品负责人强力反驳：你的品味大概并不比 AI 好，别再假装那是你的优势了。还有人补了一句我至今记得的话——整场关于品味的对话之所以成立，恰恰因为它含糊、无法被证伪、并且让引用它的人显得体面。&lt;/p&gt;
 &lt;p&gt;所有这些都是一次性的部分。名字会换，引用推文会滚走，下个月同一场争吵会在另一个话题标签下重开。不会过期的是它底下那个问题，而这个问题是真的：当机器能在几秒钟内做出几乎任何东西的合格版本时，人的贡献究竟是什么？「品味」是一个严肃的答案，还是一个舒服的托词？&lt;/p&gt;
 &lt;p&gt;我诚实的看法是，两边各对一半，而两边都漏掉了同一件事。把品味当护城河来卖的人，很少说清品味是什么、以及怎么把它建得更多，所以质疑者可以把它当成自我，一挥手就打发掉。质疑者说得也对：在一个已经吸收了每一座设计奖、每一本畅销书的模型面前，你不可能靠「在品味上普遍更好」取胜。但他们从一个为真的前提得出了错误的结论。品味是真实的，是可以建的，而真正要紧的那个版本，不是他们在攻击的版本。这篇文章讲的是那个要紧的版本，以及如何有意地把它建起来。&lt;/p&gt;
@@ -13,7 +13,7 @@
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/how-to-build-taste/fig-anatomy-of-taste.svg" alt="品味解剖图：四层嵌套——见识、辨别力、立场、拒绝，最内层最小最稀有" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/how-to-build-taste/fig-anatomy-of-taste.svg" alt="品味解剖图：四层嵌套——见识、辨别力、立场、拒绝，最内层最小最稀有" loading="lazy" /&gt;
  
  &lt;figcaption&gt;品味解剖图：四层嵌套——见识、辨别力、立场、拒绝，最内层最小最稀有&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -31,7 +31,7 @@
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/how-to-build-taste/fig-averaged-vs-authored.svg" alt="质量分布曲线：AI 输出挤在均值上，作者品味是有意偏离中心的那个点" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/how-to-build-taste/fig-averaged-vs-authored.svg" alt="质量分布曲线：AI 输出挤在均值上，作者品味是有意偏离中心的那个点" loading="lazy" /&gt;
  
  &lt;figcaption&gt;质量分布曲线：AI 输出挤在均值上，作者品味是有意偏离中心的那个点&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -140,7 +140,7 @@
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/how-to-build-taste/fig-taste-map.svg" alt="品味地图：横轴是分辨好坏的能力，纵轴是立场的作者性，右上角「签名」是唯一守得住的象限" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/how-to-build-taste/fig-taste-map.svg" alt="品味地图：横轴是分辨好坏的能力，纵轴是立场的作者性，右上角「签名」是唯一守得住的象限" loading="lazy" /&gt;
  
  &lt;figcaption&gt;品味地图：横轴是分辨好坏的能力，纵轴是立场的作者性，右上角「签名」是唯一守得住的象限&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;

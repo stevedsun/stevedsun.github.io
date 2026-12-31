@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Audit on Steve Sun</title><link>https://sund.site/tags/audit/</link><description>Recent content in Audit on Steve Sun</description><generator>Hugo</generator><language>zh</language><copyright>版权所有 © 2013-2026, Steve Sun</copyright><lastBuildDate>Mon, 15 Apr 2024 16:44:40 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://sund.site/tags/audit/index.xml" rel="self" type="application/rss+xml"/><item><title>如何设计一个符合工业标准的审计系统</title><link>https://sund.site/posts/2024/audit-system-design/</link><pubDate>Mon, 15 Apr 2024 16:44:40 +0800</pubDate><guid>https://sund.site/posts/2024/audit-system-design/</guid><description>&lt;p&gt;审计追踪（Audit Trail）是指一个系统中用于记录用户行为日志、控制组件的活动日志等关键安全信息的服务。日志通常以时间顺序排列，记录了“谁在什么时间做了什么”。&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Audit on Steve Sun</title><link>https://stevedsun.github.io/tags/audit/</link><description>Recent content in Audit on Steve Sun</description><generator>Hugo</generator><language>zh</language><copyright>版权所有 © 2013-2026, Steve Sun</copyright><lastBuildDate>Mon, 15 Apr 2024 16:44:40 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://stevedsun.github.io/tags/audit/index.xml" rel="self" type="application/rss+xml"/><item><title>如何设计一个符合工业标准的审计系统</title><link>https://stevedsun.github.io/posts/2024/audit-system-design/</link><pubDate>Mon, 15 Apr 2024 16:44:40 +0800</pubDate><guid>https://stevedsun.github.io/posts/2024/audit-system-design/</guid><description>&lt;p&gt;审计追踪（Audit Trail）是指一个系统中用于记录用户行为日志、控制组件的活动日志等关键安全信息的服务。日志通常以时间顺序排列，记录了“谁在什么时间做了什么”。&lt;/p&gt;
 &lt;p&gt;下面是 kubernetes 官方文档对其审计服务的描述：&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;Kubernetes 审计（Auditing） 功能提供了与安全相关的、按时间顺序排列的记录集，记录每个用户、使用 Kubernetes API 的应用以及控制面自身引发的活动。&lt;/p&gt;
@@ -260,7 +260,7 @@ Syslog 协议适配性很好，基于 mTLS 的 Syslog 传输可以在兼容传�
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/audit-system-design/Linux-Auditd-Architecture.png" alt="auditd-architecture" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/audit-system-design/Linux-Auditd-Architecture.png" alt="auditd-architecture" loading="lazy" /&gt;
  
  &lt;figcaption&gt;auditd-architecture&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -274,7 +274,7 @@ Syslog 协议适配性很好，基于 mTLS 的 Syslog 传输可以在兼容传�
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/audit-system-design/aws-audit.png" alt="aws log" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/audit-system-design/aws-audit.png" alt="aws log" loading="lazy" /&gt;
  
  &lt;figcaption&gt;aws log&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -284,7 +284,7 @@ Syslog 协议适配性很好，基于 mTLS 的 Syslog 传输可以在兼容传�
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/audit-system-design/k8s-audit.png" alt="kubernetes log" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/audit-system-design/k8s-audit.png" alt="kubernetes log" loading="lazy" /&gt;
  
  &lt;figcaption&gt;kubernetes log&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -309,7 +309,7 @@ Syslog 协议适配性很好，基于 mTLS 的 Syslog 传输可以在兼容传�
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/audit-system-design/opentel.png" alt="OpenTel" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/audit-system-design/opentel.png" alt="OpenTel" loading="lazy" /&gt;
  
  &lt;figcaption&gt;OpenTel&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>随笔 on Steve Sun</title><link>https://sund.site/categories/%E9%9A%8F%E7%AC%94/</link><description>Recent content in 随笔 on Steve Sun</description><generator>Hugo</generator><language>zh</language><copyright>版权所有 © 2013-2026, Steve Sun</copyright><lastBuildDate>Mon, 03 Nov 2025 22:07:40 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://sund.site/categories/%E9%9A%8F%E7%AC%94/index.xml" rel="self" type="application/rss+xml"/><item><title>外部化的J人</title><link>https://sund.site/posts/2025/ext-judging/</link><pubDate>Mon, 03 Nov 2025 22:07:40 +0800</pubDate><guid>https://sund.site/posts/2025/ext-judging/</guid><description>&lt;p&gt;生活中有一类人，喜欢催促别人制定计划。只要事情还悬在半空，他就感到不安。&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>随笔 on Steve Sun</title><link>https://stevedsun.github.io/categories/%E9%9A%8F%E7%AC%94/</link><description>Recent content in 随笔 on Steve Sun</description><generator>Hugo</generator><language>zh</language><copyright>版权所有 © 2013-2026, Steve Sun</copyright><lastBuildDate>Mon, 03 Nov 2025 22:07:40 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://stevedsun.github.io/categories/%E9%9A%8F%E7%AC%94/index.xml" rel="self" type="application/rss+xml"/><item><title>外部化的J人</title><link>https://stevedsun.github.io/posts/2025/ext-judging/</link><pubDate>Mon, 03 Nov 2025 22:07:40 +0800</pubDate><guid>https://stevedsun.github.io/posts/2025/ext-judging/</guid><description>&lt;p&gt;生活中有一类人，喜欢催促别人制定计划。只要事情还悬在半空，他就感到不安。&lt;/p&gt;
 &lt;p&gt;这种人不一定是公司老板，也不一定多强势，他就是喜欢问“什么时候能定下来？”“周末怎么安排，到底去哪？”，类似这样，向外寻找确定性。&lt;/p&gt;
 &lt;p&gt;这种人，我们暂且叫他们“外部化的 J 人”或“Ex J 人”，J 人就是 MBTI 人格分析中的 Judging 型性格的人，喜欢预判未来走向，热爱制定计划。与之相对的是 P 人，随性自在。&lt;/p&gt;
 &lt;p&gt;Ex J 人，就是把这种 J 属性外溢给他人的人，同化他人成为 J 人的 J 人。&lt;/p&gt;
@@ -14,7 +14,7 @@
 &lt;p&gt;如何跟 Ex J 人沟通呢？&lt;/p&gt;
 &lt;p&gt;我也不知道答案，所以不耻 Chat 问，请教了 GPT 答案：要分成两步，先缓和对方情绪，表达理解；再用模糊的步骤代替精确的结论，比如你定不出计划，就说现在定不下来，一旦发生什么，就可以如何应对。让对方看到你的思考过程。&lt;/p&gt;
 &lt;p&gt;这样，用大概的步骤，或模糊的时间点，代替精确的回答，让对方的控制欲有所缓解，也没有被对方卷入节奏。&lt;/p&gt;
-&lt;p&gt;啊，做人好累。最后，希望你成为 P 人吧，如果实在不行，也答应我，当个好 J 人，好吗。&lt;/p&gt;</description></item><item><title>Omarchy 一些中文环境下的设置</title><link>https://sund.site/posts/2025/omarchy-cn-setup/</link><pubDate>Wed, 22 Oct 2025 23:21:21 +0800</pubDate><guid>https://sund.site/posts/2025/omarchy-cn-setup/</guid><description>&lt;p&gt;最近把家里电脑装上了 DHH 的 &lt;a href="https://omarchy.org/" rel="noopener noreferrer"&gt;Omarchy&lt;/a&gt;
+&lt;p&gt;啊，做人好累。最后，希望你成为 P 人吧，如果实在不行，也答应我，当个好 J 人，好吗。&lt;/p&gt;</description></item><item><title>Omarchy 一些中文环境下的设置</title><link>https://stevedsun.github.io/posts/2025/omarchy-cn-setup/</link><pubDate>Wed, 22 Oct 2025 23:21:21 +0800</pubDate><guid>https://stevedsun.github.io/posts/2025/omarchy-cn-setup/</guid><description>&lt;p&gt;最近把家里电脑装上了 DHH 的 &lt;a href="https://omarchy.org/" rel="noopener noreferrer"&gt;Omarchy&lt;/a&gt;
 （一个基于 Hyprland 桌面环境的 Arch Linux 发行版）。&lt;/p&gt;
 &lt;p&gt;装完后有一些需要改造的配置记录在这篇文章中，供大家参考。&lt;/p&gt;
 &lt;h2 id="4k-显示器设置"&gt;4K 显示器设置&lt;/h2&gt;
@@ -58,7 +58,7 @@ env = QT_SCALE_FACTOR,1.75
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; &lt;span class="p"&gt;},&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; &lt;span class="p"&gt;},&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>遇到 Linux 系统 Kernel Panic 了该如何应对</title><link>https://sund.site/posts/2025/retro-kernel-panic/</link><pubDate>Sat, 19 Jul 2025 01:06:32 +0800</pubDate><guid>https://sund.site/posts/2025/retro-kernel-panic/</guid><description>&lt;p&gt;晚上打开家里的零刻 Ser6 主机，赫然发现 Kernel Panic 了 😱。&lt;/p&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>遇到 Linux 系统 Kernel Panic 了该如何应对</title><link>https://stevedsun.github.io/posts/2025/retro-kernel-panic/</link><pubDate>Sat, 19 Jul 2025 01:06:32 +0800</pubDate><guid>https://stevedsun.github.io/posts/2025/retro-kernel-panic/</guid><description>&lt;p&gt;晚上打开家里的零刻 Ser6 主机，赫然发现 Kernel Panic 了 😱。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://fastly.jsdelivr.net/gh/stevedsun/blog-img/kernel-panic-screenshot.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;这时候很多人就慌了，其实完全不必慌。只需要用一个 LiveUSB 启动盘修复一下。&lt;/p&gt;
 &lt;p&gt;不过我这个 Ubuntu 安装了一年多，一直很稳定，家里也没预备 LiveUSB，无奈只能掏出吃灰好几年的旧电脑，开机密码猜了半个多小时才进入系统……下载 Ubuntu ISO 文件，制作 LiveUSB。&lt;/p&gt;
@@ -120,11 +120,11 @@ nvme0n1
 &lt;li&gt;
 &lt;p&gt;用&lt;code&gt;mount&lt;/code&gt;挂载原系统必要文件，进入原系统并重建 initramfs&lt;/p&gt;
 &lt;/li&gt;
-&lt;/ol&gt;</description></item><item><title>如何与「老登」相处</title><link>https://sund.site/posts/2025/how-to-deal-with-elders/</link><pubDate>Sun, 13 Jul 2025 12:40:24 +0800</pubDate><guid>https://sund.site/posts/2025/how-to-deal-with-elders/</guid><description>&lt;p&gt;&lt;figure
+&lt;/ol&gt;</description></item><item><title>如何与「老登」相处</title><link>https://stevedsun.github.io/posts/2025/how-to-deal-with-elders/</link><pubDate>Sun, 13 Jul 2025 12:40:24 +0800</pubDate><guid>https://stevedsun.github.io/posts/2025/how-to-deal-with-elders/</guid><description>&lt;p&gt;&lt;figure
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/how-to-deal-with-elders/HollywoodVices.jpg" alt="Thou Shalt Not" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/how-to-deal-with-elders/HollywoodVices.jpg" alt="Thou Shalt Not" loading="lazy" /&gt;
  
  &lt;figcaption&gt;Thou Shalt Not&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -158,7 +158,7 @@ nvme0n1
 &lt;p&gt;答案就是玩一个&lt;a href="https://book.douban.com/subject/25742296/" rel="noopener noreferrer"&gt;无限的游戏&lt;/a&gt;
 （？）。&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;有限的游戏在边界内玩，无限的游戏玩的就是边界。&lt;/p&gt;&lt;/blockquote&gt;</description></item><item><title>读完这本书，沟通将是一个有迹可循的过程</title><link>https://sund.site/posts/2025/super-communicator/</link><pubDate>Tue, 13 May 2025 13:49:37 +0800</pubDate><guid>https://sund.site/posts/2025/super-communicator/</guid><description>&lt;p&gt;沟通能力能够决定了一个人是否幸福。在与周围人相处融洽的环境下，能让我们觉得被包容，被理解。反之会让我们苦恼：明明抱有善意的交流，为什么总是导致冲突和分歧。到底问题出在哪里？&lt;/p&gt;
+&lt;p&gt;有限的游戏在边界内玩，无限的游戏玩的就是边界。&lt;/p&gt;&lt;/blockquote&gt;</description></item><item><title>读完这本书，沟通将是一个有迹可循的过程</title><link>https://stevedsun.github.io/posts/2025/super-communicator/</link><pubDate>Tue, 13 May 2025 13:49:37 +0800</pubDate><guid>https://stevedsun.github.io/posts/2025/super-communicator/</guid><description>&lt;p&gt;沟通能力能够决定了一个人是否幸福。在与周围人相处融洽的环境下，能让我们觉得被包容，被理解。反之会让我们苦恼：明明抱有善意的交流，为什么总是导致冲突和分歧。到底问题出在哪里？&lt;/p&gt;
 &lt;p&gt;《超级沟通者》这本书最近给我很多启发，我希望和你分享一些沟通技巧。这和那些强调同理心，强调谈判方法的书籍不同，它提出了一个更深层次的观点：&lt;strong&gt;对话的目的，是了解身边人如何看待世界的同时，帮助他们理解我们的想法&lt;/strong&gt;。&lt;/p&gt;
 &lt;h2 id="当对话进入到个人感受层面的交流时人与人才能建立起深度的连接"&gt;当对话进入到个人感受层面的交流时，人与人才能建立起深度的连接&lt;/h2&gt;
 &lt;p&gt;哈佛大学进行过一项调查，为什么有些会议能够缓和参与各方的冲突并达成共识，为什么有些谈话的参与者能够建立起深层次的连接。研究者发现，这类沟通中往往存在一个高中心度参与者，也就是标题中的「超级沟通者」，他具有这些特点：&lt;/p&gt;
@@ -218,7 +218,7 @@ nvme0n1
 &lt;p&gt;对于不同主张、不同信仰的人，交流的目的更多是互相理解，分享经历和观点，而不是说服他人改变想法。&lt;/p&gt;
 &lt;h2 id="总结"&gt;总结&lt;/h2&gt;
 &lt;p&gt;我最近在与朋友闲聊时有个体会，一个成熟的人，不能止步于「尊重但不理解」或是「谁好谁坏」的讨论中，即使我们不能解决大部分矛盾和误解，仍然可以做到「我不完全认同，但是我能理解你为什么这样做」。理解观点不同的人，也会让我们自己避免内耗，更加开朗。&lt;/p&gt;
-&lt;p&gt;回顾上面三种类型的对话，日常交流我们可以通过区分对话类型，切换不同的思维模式，从开放性话题渐进地进入到感受层面的交流，和他人建立更深层次的连接。善加实践，我们的生活和工作都必将获益。&lt;/p&gt;</description></item><item><title>Hand on Enablement</title><link>https://sund.site/posts/2025/hand-on-enablement/</link><pubDate>Tue, 29 Apr 2025 10:49:39 +0800</pubDate><guid>https://sund.site/posts/2025/hand-on-enablement/</guid><description>&lt;p&gt;最近在读《沃顿商学院最受欢迎的谈判课》这本书。有两个可以快速上手的实用技巧：&lt;/p&gt;
+&lt;p&gt;回顾上面三种类型的对话，日常交流我们可以通过区分对话类型，切换不同的思维模式，从开放性话题渐进地进入到感受层面的交流，和他人建立更深层次的连接。善加实践，我们的生活和工作都必将获益。&lt;/p&gt;</description></item><item><title>Hand on Enablement</title><link>https://stevedsun.github.io/posts/2025/hand-on-enablement/</link><pubDate>Tue, 29 Apr 2025 10:49:39 +0800</pubDate><guid>https://stevedsun.github.io/posts/2025/hand-on-enablement/</guid><description>&lt;p&gt;最近在读《沃顿商学院最受欢迎的谈判课》这本书。有两个可以快速上手的实用技巧：&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;在做没有把握的事之前，找人一起模拟演练一下&lt;/li&gt;
 &lt;li&gt;快速行动，避免焦虑&lt;/li&gt;
@@ -232,7 +232,7 @@ nvme0n1
 &lt;p&gt;要 Hand on enablement，有些焦虑的本质，是缺少行动。互联网的发达让人习惯性地收集信息，而不是采取行动。&lt;/p&gt;
 &lt;p&gt;我最近在犹豫是否需要买一辆车做代步工具，我发现我无法决策的原因是缺少开车的机会，不了解自己的需求。所以「是否买车」的问题对我来说可以转换成「创造条件开车」。下一步就是租车先了解自己的需求。&lt;/p&gt;
 &lt;p&gt;快速行动，也可以获得一种全新的视角，你会发现这和前边强调模拟演练的共通之处：&lt;strong&gt;多种视角下的得到的浅显认识，往往能胜过单一视角下的深入研究&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;Let&amp;rsquo;s do it.&lt;/p&gt;</description></item><item><title>磨合</title><link>https://sund.site/posts/2024/symbiosis/</link><pubDate>Mon, 16 Sep 2024 23:31:14 +0800</pubDate><guid>https://sund.site/posts/2024/symbiosis/</guid><description>&lt;p&gt;前几天买了一辆公路车，车店老板说，新买的自行车要骑一段时间，需要慢慢磨合。&lt;/p&gt;
+&lt;p&gt;Let&amp;rsquo;s do it.&lt;/p&gt;</description></item><item><title>磨合</title><link>https://stevedsun.github.io/posts/2024/symbiosis/</link><pubDate>Mon, 16 Sep 2024 23:31:14 +0800</pubDate><guid>https://stevedsun.github.io/posts/2024/symbiosis/</guid><description>&lt;p&gt;前几天买了一辆公路车，车店老板说，新买的自行车要骑一段时间，需要慢慢磨合。&lt;/p&gt;
 &lt;p&gt;我不知道老板说的「磨合」，是人适应车，还是车适应人。也可能两者都有。&lt;/p&gt;
 &lt;p&gt;这让我联想起书里这段话：&lt;/p&gt;
 &lt;blockquote&gt;
@@ -247,48 +247,48 @@ nvme0n1
 &lt;p&gt;与某物共生，前提是它必须足够复杂。需要你认真去理解，去体会。简单就意味着「参数」太少，它无法向你拟合，你只能傻傻地向它拟合，适应它。&lt;/p&gt;
 &lt;p&gt;为了让某物达到你预期的状态，你要经过漫长的、名为磨合的旅程。这期间，你看到了和预期中不同的风景，最初预设的目标不那么重要了，无尽的可能性在前方等着你。&lt;/p&gt;
 &lt;p&gt;这就是最佳状态，不用纠结于完美，完美是平衡，旅程本身就是目的地。&lt;/p&gt;
-&lt;p&gt;朋友们，像车手训练自己耐力那样，不断去和你周遭的一切磨合吧，因为磨合就是人生的全部意义。&lt;/p&gt;</description></item><item><title>乐山游记</title><link>https://sund.site/posts/2024/leshan/</link><pubDate>Sun, 23 Jun 2024 18:50:51 +0800</pubDate><guid>https://sund.site/posts/2024/leshan/</guid><description>&lt;p&gt;&lt;img src="https://sund.site/images/leshan/1.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;朋友们，像车手训练自己耐力那样，不断去和你周遭的一切磨合吧，因为磨合就是人生的全部意义。&lt;/p&gt;</description></item><item><title>乐山游记</title><link>https://stevedsun.github.io/posts/2024/leshan/</link><pubDate>Sun, 23 Jun 2024 18:50:51 +0800</pubDate><guid>https://stevedsun.github.io/posts/2024/leshan/</guid><description>&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/1.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;最近工作节奏放缓，业余时间也多了。我决定去乐山看看。久闻小吃之都的美名，但是来成都之后一直在全国出差，对这座高铁只要 50 分钟就能到达的城市，一次面都没见过，实在说不过去。&lt;/p&gt;
 &lt;p&gt;作为时间管理小能手，我星期六早上 6 点就从家出发，8 点多到了乐山站。先找个早餐店弄一碗乐山豆腐脑吧，这是我在成都最爱的小吃之一，很期待原产地的风味。很多店铺都还没开门，一直走到了火车站对面的美食街才找到一家。坐下，一碗酥肉豆腐脑，一个牛肉咔饼。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/2.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/2.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;乐山豆腐脑和北方豆腐脑不太一样。它的主食是豆花和红薯粉丝。在粘稠的豆花粉丝汤里，加上炸黄豆、花生、牛肉（或者酥肉、鸡丝）、香菜。洒上辣椒油。有时候再放点薄脆。吃到嘴里是滑滑的咸辣汤汁裹着肉和黄豆的酥脆口感。乐山本地的豆腐脑用的豆花似乎和成都小店里有区别，是比嫩豆腐要稍微老一点的豆腐，汤也更入味。&lt;/p&gt;
 &lt;p&gt;牛肉咔饼其实就是肉夹馍的四川版。把牛肉剁碎，再用葱姜蒜等调料用粉蒸肉的手法蒸熟，夹在一个软软的面饼里。一大早肉刚出锅，眼看老板夹着带热气的蒸肉放到饼里，香得很！&lt;/p&gt;
 &lt;p&gt;吃饱喝足之后，第一个要去的地方是乐山大佛。&lt;/p&gt;
 &lt;p&gt;乐山大佛在地图上很容易找到。乐山市面积不大，整个城市位于三江交汇处。乐山大佛就坐在三江口，眼观峨眉山。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/3.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/3.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;从地图上就能看出，大渡河泥沙更多，河水偏黄色。而岷江水是青绿色。在大佛前的交汇点，形成一条非常明显的分界线。&lt;/p&gt;
 &lt;p&gt;打车 40 分钟到了景区，门票分两种：坐船和爬山。小小一座凌云山，被当地开辟出山和水两条收费路线，颇有四川小吃的特色，一菜多吃。&lt;/p&gt;
 &lt;p&gt;我选择了更轻松的坐船。船从岷江的嘉州渡开船，行至大渡河交汇处，江水已经开始由青泛黄。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/4.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/4.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;复行十几分钟，就到了大佛脚下。大佛的左脚先映入眼帘，大佛身边左右护法已经被千年的江风磨平了棱角。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/5.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/5.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;乐山大佛项目立项于唐代，经过了三代项目经理才完工。到现代也在不断修缮。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/6.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/6.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;大佛周围的山崖有很多方孔，是用来搭建脚手架的。据说大佛外层原本有一座叫“大像阁”的七层建筑罩住大佛本体。但在历史上被毁掉了。在乐山博物馆还能看到很多相关资料。博物馆里还有一些有趣的豆知识：大佛头上的每一个圆圈都是一根长条状的石头，工匠先于大佛头部开凿出一个个插槽，再把这些长条状的“慧根”嵌进去。这可能是最早期的模块化设计。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/7.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/7.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;继续前行，绕过大佛，就能看到凌云山的栈道和像蚂蚁穴一样的山路，如果选了登山门票，你就会和其他游客像小蚂蚁一样出现在这里。凌云山其实只是江上的一座小山丘，能在这样一个光滑无附着的地方凿出道路，很佩服古人的毅力。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/8.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/9.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/8.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/9.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;船往回开时，站在船尾能看到凌云山的远影形成一尊向右躺平的卧佛形象。这个躺平的形象，就是乐山的精神图腾。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/10.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/10.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;离开乐山大佛景区，继续探索乐山的美食吧！坐公交车前往上中顺特色街区。&lt;/p&gt;
 &lt;p&gt;上中顺有很多小吃，比如叶婆婆钵钵鸡，但是因为排队人太多，一个人吃钵钵鸡又浪费了一大锅锅底，所以我这次就放弃了。直奔海汇源纸皮烧麦。&lt;/p&gt;
 &lt;p&gt;海汇源的烧麦有鲜肉、牛肉、羊肉三种馅，还可以加钱把烧麦做成锅贴。我这次买的就是锅贴烧麦。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/11.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/11.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;乐山纸皮烧麦跟成都的烧麦、北方的烧麦都不一样。成都烧麦的馅是肉粒和糯米混合的，味道像广式粽子；北方是牛羊肉馅。乐山烧麦肉馅更像北方，皮非常薄，用油煎一下口感脆香。我过去吃烧麦最不喜欢吃它顶端的褶皱。因为蒸烧麦时那里经常蒸不熟，会有生面渣的口感。但是海汇源的烧麦完全没有这个问题，它把服务态度以外的卖点都做足了（服务态度不好也是四川小吃的特色）。海汇源的烧麦不但皮薄馅大，小料（四川叫蘸水）也很有特色，辣椒油里似乎还能吃出一点点柠檬汁的味道。&lt;/p&gt;
 &lt;p&gt;从海汇源出来，我又在街边买了三串糖醋酱裹着的炸豆腐，算是乐山近年和绵绵冰（中式 Gelato）一样流行的街边小吃，不过味道一般，不作推荐。&lt;/p&gt;
 &lt;p&gt;从上中顺街区往东南方向走，就能看到大渡河。沿着大渡河有几座渡口，可以眺望对面的凌云山。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/12.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/12.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;沿江有很多小亭子，当地老年人会聚到这里打一种叫“贰柒拾”的四川桥牌。这种牌有 1~10 十种数字和红黑两类花色。像打麻将一样可以吃碰胡，本质是个凑牌型算番数的概率计分游戏。&lt;/p&gt;
 &lt;p&gt;据说之所以用这种长条形的纸牌，是因为过去物质匮乏，人们用工厂里填物料用的废纸来制作纸牌。这种乐山“贰柒拾”应该是四川长牌的一个变种，四川长牌在湖广地区也曾经流行，很多老年人都会打。但是现如今当地的年轻人也都沉迷王者荣耀了，再过几年只能在非遗博物馆听讲解员讲解玩法。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/13.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/13.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;我很欣赏乐山街头这种随处可见的景象：茶馆、打牌的小桌子。根本不需要特别的场地，一棵树周围的三米圈出一个阴凉，就是当地老年人的天然棋牌馆。随着年纪增长，我也越来越享受这种不容易变质的快乐，像下班回家看看体育运动，或者打开斗鱼看魔兽争霸比赛。这些赛事最大的特点是规则几乎不会变化，它们不像王者荣耀，几天不玩就陌生了，不会时不时给你更新个玩法，增加个人物。人不是计算机，更不是所谓“用户”，我不需要经常更新。年纪越大，多巴胺越是依赖那些简单、不变的东西。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/14.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/14.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;沿着大渡河：远处是镇坐千年的大佛，脚下三江汇聚，水花在岷江与大渡河之间，像用粉笔划出的分界线。近处是急流中游泳的老人。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/15.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/15.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;结束了乐山之行，赶回成都已经困得睁不开眼了，一觉睡到第二天下午两点。发现上午朋友在微信群里发了张图片。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/leshan/16.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;从乐山回来我突然领悟了那句话：如果浪费时间能让你感到快乐，那时间就没有浪费。&lt;/p&gt;</description></item><item><title>Ricoh GR 2 使用心得</title><link>https://sund.site/posts/2024/ricoh_gr2_sharing/</link><pubDate>Fri, 17 May 2024 23:07:29 +0800</pubDate><guid>https://sund.site/posts/2024/ricoh_gr2_sharing/</guid><description>&lt;p&gt;买 GR2 已经很多年了，几年前写过一篇&lt;a href="https://sund.site/posts/2019/ricoh-gr2-settings/"&gt;Ricol GR 2 参数说明&lt;/a&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/leshan/16.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;从乐山回来我突然领悟了那句话：如果浪费时间能让你感到快乐，那时间就没有浪费。&lt;/p&gt;</description></item><item><title>Ricoh GR 2 使用心得</title><link>https://stevedsun.github.io/posts/2024/ricoh_gr2_sharing/</link><pubDate>Fri, 17 May 2024 23:07:29 +0800</pubDate><guid>https://stevedsun.github.io/posts/2024/ricoh_gr2_sharing/</guid><description>&lt;p&gt;买 GR2 已经很多年了，几年前写过一篇&lt;a href="https://stevedsun.github.io/posts/2019/ricoh-gr2-settings/"&gt;Ricol GR 2 参数说明&lt;/a&gt;
 ，作为初学者分享了参数的说明。今天这篇分享一下这几年的使用心得。&lt;/p&gt;
 &lt;h2 id="机内裁剪"&gt;机内裁剪&lt;/h2&gt;
 &lt;p&gt;GR2 作为 28mm 相机，对于普通人扫街来说，最大的痛点就是经常抓不到合适的构图。28mm 的优点是取景范围更大，可以捕捉更多环境信息，但是相对地，用它拍摄时经常混入太多杂乱的场景元素。&lt;/p&gt;
@@ -346,7 +346,7 @@ nvme0n1
 。&lt;/p&gt;
 &lt;h2 id="tav-模式和-p-模式"&gt;Tav 模式和 P 模式&lt;/h2&gt;
 &lt;p&gt;Tav 和 P 模式很相似，是 GR2 特有的一种模式。在 Tav 模式下，你可以手动调节 F 和 快门速度，让相机自动调节 ISO，这个好处就是你可以用一个相对较快的快门速度（比如 1/125）来保证抓拍街道上移动的人物的同时，很轻松地调节 F 来获得不同的取景深度。但是要切忌让 ISO 高于 800，噪点会明显增加。&lt;/p&gt;
-&lt;p&gt;P 模式是我街拍用的比较多的模式，它固定了 ISO，你可以在 F 和快门二选一，另一个交给相机自动设置。这种适合在光线环境不好的情况下抓拍，尤其适合成都这种常年阴暗的城市 🤣&lt;/p&gt;</description></item><item><title>2023 年终个人总结</title><link>https://sund.site/posts/2023/2023-year-summary/</link><pubDate>Mon, 25 Dec 2023 13:05:52 +0800</pubDate><guid>https://sund.site/posts/2023/2023-year-summary/</guid><description>&lt;p&gt;又到年底了，现在一年过得像小时候一个月那么快。今年是从疫情走出来的第一年，似乎恢复正常了又似乎没有。不知道哪里出了问题。&lt;/p&gt;
+&lt;p&gt;P 模式是我街拍用的比较多的模式，它固定了 ISO，你可以在 F 和快门二选一，另一个交给相机自动设置。这种适合在光线环境不好的情况下抓拍，尤其适合成都这种常年阴暗的城市 🤣&lt;/p&gt;</description></item><item><title>2023 年终个人总结</title><link>https://stevedsun.github.io/posts/2023/2023-year-summary/</link><pubDate>Mon, 25 Dec 2023 13:05:52 +0800</pubDate><guid>https://stevedsun.github.io/posts/2023/2023-year-summary/</guid><description>&lt;p&gt;又到年底了，现在一年过得像小时候一个月那么快。今年是从疫情走出来的第一年，似乎恢复正常了又似乎没有。不知道哪里出了问题。&lt;/p&gt;
 &lt;p&gt;这篇年终总结我将分享一些今年我遇到的问题和困惑。既是整理一些生活经历，也分享一些解决问题的思路。&lt;/p&gt;
 &lt;h2 id="相亲婚姻爱是什么"&gt;相亲、婚姻、爱是什么&lt;/h2&gt;
 &lt;p&gt;今年没少相亲，可以说每一个遇到的人都很真诚。但是很遗憾，没有结果。这件事我最在意所以第一个拿出来聊。&lt;/p&gt;

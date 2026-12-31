@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI on Steve Sun</title><link>https://sund.site/tags/ai/</link><description>Recent content in AI on Steve Sun</description><generator>Hugo</generator><language>zh</language><copyright>版权所有 © 2013-2026, Steve Sun</copyright><lastBuildDate>Sat, 26 Sep 2026 01:20:00 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://sund.site/tags/ai/index.xml" rel="self" type="application/rss+xml"/><item><title>【译文】当 AI 什么都能生成，如何建立品味</title><link>https://sund.site/posts/2026/how-to-build-taste/</link><pubDate>Sat, 26 Sep 2026 01:20:00 +0800</pubDate><guid>https://sund.site/posts/2026/how-to-build-taste/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/how-to-build-taste-header.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI on Steve Sun</title><link>https://stevedsun.github.io/tags/ai/</link><description>Recent content in AI on Steve Sun</description><generator>Hugo</generator><language>zh</language><copyright>版权所有 © 2013-2026, Steve Sun</copyright><lastBuildDate>Sat, 26 Sep 2026 01:20:00 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://stevedsun.github.io/tags/ai/index.xml" rel="self" type="application/rss+xml"/><item><title>【译文】当 AI 什么都能生成，如何建立品味</title><link>https://stevedsun.github.io/posts/2026/how-to-build-taste/</link><pubDate>Sat, 26 Sep 2026 01:20:00 +0800</pubDate><guid>https://stevedsun.github.io/posts/2026/how-to-build-taste/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/how-to-build-taste-header.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;过去几周，我的信息流一直在围绕「品味」争吵。Paul Graham 说，当任何人都能做任何东西时，差异化就变成了你选择做什么。一位知名工程师宣称，品味现在才是真正的工程能力。然后 Linear 的产品负责人强力反驳：你的品味大概并不比 AI 好，别再假装那是你的优势了。还有人补了一句我至今记得的话——整场关于品味的对话之所以成立，恰恰因为它含糊、无法被证伪、并且让引用它的人显得体面。&lt;/p&gt;
 &lt;p&gt;所有这些都是一次性的部分。名字会换，引用推文会滚走，下个月同一场争吵会在另一个话题标签下重开。不会过期的是它底下那个问题，而这个问题是真的：当机器能在几秒钟内做出几乎任何东西的合格版本时，人的贡献究竟是什么？「品味」是一个严肃的答案，还是一个舒服的托词？&lt;/p&gt;
 &lt;p&gt;我诚实的看法是，两边各对一半，而两边都漏掉了同一件事。把品味当护城河来卖的人，很少说清品味是什么、以及怎么把它建得更多，所以质疑者可以把它当成自我，一挥手就打发掉。质疑者说得也对：在一个已经吸收了每一座设计奖、每一本畅销书的模型面前，你不可能靠「在品味上普遍更好」取胜。但他们从一个为真的前提得出了错误的结论。品味是真实的，是可以建的，而真正要紧的那个版本，不是他们在攻击的版本。这篇文章讲的是那个要紧的版本，以及如何有意地把它建起来。&lt;/p&gt;
@@ -13,7 +13,7 @@
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/how-to-build-taste/fig-anatomy-of-taste.svg" alt="品味解剖图：四层嵌套——见识、辨别力、立场、拒绝，最内层最小最稀有" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/how-to-build-taste/fig-anatomy-of-taste.svg" alt="品味解剖图：四层嵌套——见识、辨别力、立场、拒绝，最内层最小最稀有" loading="lazy" /&gt;
  
  &lt;figcaption&gt;品味解剖图：四层嵌套——见识、辨别力、立场、拒绝，最内层最小最稀有&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -31,7 +31,7 @@
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/how-to-build-taste/fig-averaged-vs-authored.svg" alt="质量分布曲线：AI 输出挤在均值上，作者品味是有意偏离中心的那个点" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/how-to-build-taste/fig-averaged-vs-authored.svg" alt="质量分布曲线：AI 输出挤在均值上，作者品味是有意偏离中心的那个点" loading="lazy" /&gt;
  
  &lt;figcaption&gt;质量分布曲线：AI 输出挤在均值上，作者品味是有意偏离中心的那个点&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -140,7 +140,7 @@
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/how-to-build-taste/fig-taste-map.svg" alt="品味地图：横轴是分辨好坏的能力，纵轴是立场的作者性，右上角「签名」是唯一守得住的象限" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/how-to-build-taste/fig-taste-map.svg" alt="品味地图：横轴是分辨好坏的能力，纵轴是立场的作者性，右上角「签名」是唯一守得住的象限" loading="lazy" /&gt;
  
  &lt;figcaption&gt;品味地图：横轴是分辨好坏的能力，纵轴是立场的作者性，右上角「签名」是唯一守得住的象限&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -179,7 +179,7 @@
 &lt;p&gt;&lt;strong&gt;问：品味真的能成为商业护城河吗？&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;答：能。最清楚的证据是 Linear 这样的公司：它靠手艺赢下了一个拥挤的软件品类，在营销花费只有几万美元量级的情况下达到超过十亿美元的估值，持有一个具体的、不流行的关于速度与精致的立场，并在所有地方执行它。竞争对手能抄功能——功能是谁都能复制的规格书——但没有那支持有它的队伍，就抄不走作者品味，因为那是一千次一贯的拒绝，而不是一份文档。Superhuman 在邮件里跑了同一套剧本。品味同时处在分发和定价权的上游。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;问：什么是品味债？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;答：品味债，是你反复交付未经拒绝的机器产物时，你的产品向均值发生的漂移。每一个被接受的平均值，都是一个被推向分布中心的决策；一百个小选择之后，你的产品就变得可以替换成任何一个从同样的模型、同样的同质化网络里取料的竞争对手。它和认知债不同，认知债是你自己思考能力的萎缩；品味债住在产品里，而不是你脑子里。还债的方式是把模型输出当草稿，对每一件东西问的不是「这个好吗」而是「这是我们的吗」，并杀掉那些仅仅是「好」的。&lt;/p&gt;</description></item><item><title>【译文】每个 AI 工程师都应该知道的 20 个循环设计模式</title><link>https://sund.site/posts/2026/20-loop-design-patterns-every-ai-engineer-should-know/</link><pubDate>Thu, 02 Jul 2026 00:00:01 +0800</pubDate><guid>https://sund.site/posts/2026/20-loop-design-patterns-every-ai-engineer-should-know/</guid><description>&lt;p&gt;&lt;figure
+&lt;p&gt;答：品味债，是你反复交付未经拒绝的机器产物时，你的产品向均值发生的漂移。每一个被接受的平均值，都是一个被推向分布中心的决策；一百个小选择之后，你的产品就变得可以替换成任何一个从同样的模型、同样的同质化网络里取料的竞争对手。它和认知债不同，认知债是你自己思考能力的萎缩；品味债住在产品里，而不是你脑子里。还债的方式是把模型输出当草稿，对每一件东西问的不是「这个好吗」而是「这是我们的吗」，并杀掉那些仅仅是「好」的。&lt;/p&gt;</description></item><item><title>【译文】每个 AI 工程师都应该知道的 20 个循环设计模式</title><link>https://stevedsun.github.io/posts/2026/20-loop-design-patterns-every-ai-engineer-should-know/</link><pubDate>Thu, 02 Jul 2026 00:00:01 +0800</pubDate><guid>https://stevedsun.github.io/posts/2026/20-loop-design-patterns-every-ai-engineer-should-know/</guid><description>&lt;p&gt;&lt;figure
  class="image-caption"
 &gt;
  
@@ -516,7 +516,7 @@ if metrics.quality &amp;lt; threshold:
 &lt;p&gt;转向 &lt;strong&gt;Generate → Evaluate → Learn → Improve&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;掌握循环设计的团队不会写出更好的 prompt。&lt;/p&gt;
 &lt;p&gt;他们会构建出每天都在变好的系统。&lt;/p&gt;
-&lt;p&gt;部署之后，不需要任何人碰它们。&lt;/p&gt;</description></item><item><title>【译文】我们现在是工厂工程师，不是产品工程师</title><link>https://sund.site/posts/2026/factory-engineers/</link><pubDate>Thu, 25 Jun 2026 17:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/factory-engineers/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/factory-engineers-header.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;部署之后，不需要任何人碰它们。&lt;/p&gt;</description></item><item><title>【译文】我们现在是工厂工程师，不是产品工程师</title><link>https://stevedsun.github.io/posts/2026/factory-engineers/</link><pubDate>Thu, 25 Jun 2026 17:00:00 +0800</pubDate><guid>https://stevedsun.github.io/posts/2026/factory-engineers/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/factory-engineers-header.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/factory-cover.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;这是我们与 Warp 团队分享的一篇备忘——关于构建 Warp 这件事应该如何重新理解。它混合了我们从客户那里听到的反馈、我对开发未来的判断、以及 Warp 团队要如何调整才能保持领先。&lt;/p&gt;
 &lt;p&gt;过去一年里，我们经历了从 AI 自动补全到交互式编码 Agent 的跨越。未来六个月，范式将再次进化到 &lt;strong&gt;Automated Development&lt;/strong&gt;。&lt;/p&gt;
@@ -568,7 +568,7 @@ if metrics.quality &amp;lt; threshold:
 &lt;p&gt;这听起来可能像是对苦差事的拥抱，或者是一个理想主义但不切实际的愿景——好像我们不能再摆弄代码了，或者要把所有时间花在审查 agent 生成的垃圾上。&lt;/p&gt;
 &lt;p&gt;我的看法不同。我认为这是软件工程最后一个、也是最重要的一个问题——可以称之为&lt;strong&gt;元工程&lt;/strong&gt;：设计一个让 coding agent 能够最高效地构建和交付有用东西的系统。&lt;/p&gt;
 &lt;p&gt;是的，短期内会有一大堆痛苦——agent 失败，我们不得不审查它们的垃圾代码。但我们必须让自己经历这些痛苦，这样才能找到自动化解决它们的方法。如果我们不做，别人会做。&lt;/p&gt;
-&lt;p&gt;我们的使命始终是赋能开发者更快地交付更好的软件。让所有人学会构建、管理和调优云端的软件工厂——就是这个使命的最终形态。&lt;/p&gt;</description></item><item><title>【译文】请不要搞个"企业大脑"就指望自动形成学习循环</title><link>https://sund.site/posts/2026/dont-implement-company-brain-expect-learning-loop/</link><pubDate>Tue, 16 Jun 2026 23:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/dont-implement-company-brain-expect-learning-loop/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/dont-implement-company-brain-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;我们的使命始终是赋能开发者更快地交付更好的软件。让所有人学会构建、管理和调优云端的软件工厂——就是这个使命的最终形态。&lt;/p&gt;</description></item><item><title>【译文】请不要搞个"企业大脑"就指望自动形成学习循环</title><link>https://stevedsun.github.io/posts/2026/dont-implement-company-brain-expect-learning-loop/</link><pubDate>Tue, 16 Jun 2026 23:00:00 +0800</pubDate><guid>https://stevedsun.github.io/posts/2026/dont-implement-company-brain-expect-learning-loop/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/dont-implement-company-brain-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Satya 的那篇&lt;a href="https://x.com/satyanadella/status/2066182223213293753?s=20" rel="noopener noreferrer"&gt;推文&lt;/a&gt;
 爆了，不奇怪。&lt;/p&gt;
 &lt;p&gt;他把两件事联系在了一起——人力资本和算力资本——通过一个学习循环：人类如何引导 AI，AI 如何让人类更聪明，以及整个系统如何滚雪球。&lt;/p&gt;
@@ -606,7 +606,7 @@ if metrics.quality &amp;lt; threshold:
 &lt;p&gt;你必须奖励那些推动这件事的人。&lt;/p&gt;
 &lt;p&gt;大多数组织把精力花在采购 AI 工具上，结果只培养出一小撮精英早期采用者。&lt;/p&gt;
 &lt;p&gt;如果每个员工都有自己的聊天、自己的记忆、自己的文件——少数人会私下变强，组织什么都没有。甚至可能加速走向冲突的方向。这叫 &lt;strong&gt;&amp;ldquo;AI 英雄主义&amp;rdquo;&lt;/strong&gt;，靠英雄球拿不了冠军。&lt;/p&gt;
-&lt;p&gt;忽略那些不使用或不改进组织系统的 AI 输出。奖励构建系统的人，和使用系统的人。&lt;/p&gt;</description></item><item><title>【译文】自主长时运行编程 Agent</title><link>https://sund.site/posts/2026/autonomous-long-running-coding-agents/</link><pubDate>Sun, 14 Jun 2026 09:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/autonomous-long-running-coding-agents/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-long-running-coding-agents-header.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;忽略那些不使用或不改进组织系统的 AI 输出。奖励构建系统的人，和使用系统的人。&lt;/p&gt;</description></item><item><title>【译文】自主长时运行编程 Agent</title><link>https://stevedsun.github.io/posts/2026/autonomous-long-running-coding-agents/</link><pubDate>Sun, 14 Jun 2026 09:00:00 +0800</pubDate><guid>https://stevedsun.github.io/posts/2026/autonomous-long-running-coding-agents/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-long-running-coding-agents-header.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-cover.jpg" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;自主编程正从&amp;quot;更好的提示词&amp;quot;转向&amp;quot;更好的控制系统&amp;quot;。关键的转变在于，工程师们正在学习如何用目标、评估器、循环和工件来封装 Agent，让它们在人类停止输入后继续工作。&lt;/p&gt;
 &lt;p&gt;这很重要，因为大多数严肃的工程工作跨越很长的周期：模糊的需求、隐藏的约束、部分失败、不断变化的上下文、以及反复的验证。新的前沿是围绕 Agent 设计系统，让它能够规划、执行、检查自己的成果、从错误中恢复，并在没有持续人工操控的情况下持续取得进展。&lt;/p&gt;
@@ -665,7 +665,7 @@ if metrics.quality &amp;lt; threshold:
 &lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/autonomous-coding-what-breaks.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;这些都没有消除硬问题。Agent 仍然走捷径。它们仍然提前停止。它们仍然高估完成度。它们仍然产生自信但薄弱的计划，尤其是在最近的论文、不熟悉的基准或训练分布之外的系统上。&lt;/p&gt;
 &lt;p&gt;给它们更多信任解决不了这个问题。更好的控制系统才做得到。目标、循环、评估器、确定性检查、可视化工件和会话记忆——都是让自主性可观察、可纠正的方法。&lt;/p&gt;
-&lt;p&gt;方向很清楚。编程 Agent 的未来取决于围绕更强大模型的更好的编排，工程师们设计出 Agent 可以安全运行数小时甚至数天、并产出可验证工作的条件。&lt;/p&gt;</description></item><item><title>【译文】/goal + 损失函数：如何用一条指令在 30 小时内蒸馏一个产品</title><link>https://sund.site/posts/2026/goal-loss-functions-distill-product/</link><pubDate>Thu, 11 Jun 2026 12:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/goal-loss-functions-distill-product/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/goal-loss-functions-distill-product-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;方向很清楚。编程 Agent 的未来取决于围绕更强大模型的更好的编排，工程师们设计出 Agent 可以安全运行数小时甚至数天、并产出可验证工作的条件。&lt;/p&gt;</description></item><item><title>【译文】/goal + 损失函数：如何用一条指令在 30 小时内蒸馏一个产品</title><link>https://stevedsun.github.io/posts/2026/goal-loss-functions-distill-product/</link><pubDate>Thu, 11 Jun 2026 12:00:00 +0800</pubDate><guid>https://stevedsun.github.io/posts/2026/goal-loss-functions-distill-product/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/goal-loss-functions-distill-product-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;99% 的人用 &lt;code&gt;/goal&lt;/code&gt; 和 agent loop 的方式是错的。&lt;/p&gt;
 &lt;p&gt;外面吹的是「长循环自主 agent：设定目标，走开，回来就拿到能跑的代码」。但顶尖的 agent 工程师半年前就在做同样的事了——用 harness engineering + spec-driven development：&lt;/p&gt;
 &lt;ol&gt;
@@ -737,7 +737,7 @@ if metrics.quality &amp;lt; threshold:
 &lt;p&gt;你私有的 eval 集、你用户真实踩到的 edge case、你私下测量的 ground truth——凡是竞品的 agent 看不到的目标，才是唯一能在别人的循环持续逼近时你的还往下降的东西。&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;The product is a weekend now. Go build the eval a weekend can&amp;rsquo;t touch.&lt;/p&gt;
-&lt;p&gt;产品是一个周末的事了。去建一个周末碰不到的 eval。&lt;/p&gt;&lt;/blockquote&gt;</description></item><item><title>我怎么用 Hermes Agent 写代码</title><link>https://sund.site/posts/2026/how-i-use-hermes-agent/</link><pubDate>Sun, 07 Jun 2026 10:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/how-i-use-hermes-agent/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/how-i-use-hermes-agent-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;产品是一个周末的事了。去建一个周末碰不到的 eval。&lt;/p&gt;&lt;/blockquote&gt;</description></item><item><title>我怎么用 Hermes Agent 写代码</title><link>https://stevedsun.github.io/posts/2026/how-i-use-hermes-agent/</link><pubDate>Sun, 07 Jun 2026 10:00:00 +0800</pubDate><guid>https://stevedsun.github.io/posts/2026/how-i-use-hermes-agent/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/how-i-use-hermes-agent-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;我同时跑两个 Hermes Agent。&lt;/p&gt;
 &lt;p&gt;一个叫超级卷儿，处理日常对话和信息检索。另一个叫码卷儿，专职软件工程。两个独立的 Telegram bot，独立的配置，独立的会话数据库。&lt;/p&gt;
 &lt;p&gt;分开跑两个 Agent 是为了隔离上下文和环境。&lt;/p&gt;
@@ -803,7 +803,7 @@ if metrics.quality &amp;lt; threshold:
 &lt;p&gt;AI 写代码这件事发展得太快了。年初我还在手动写每一行，年中已经有了一个能独立完成功能、验收、部署的流水线。我做的事情从写代码变成了定规则、设边界、验收结果。&lt;/p&gt;
 &lt;p&gt;工程师的角色在变化。以前你是砖瓦工，一块一块砌墙。现在你是牧场主，把栅栏围好，草料放足，让羊群自己吃草长肉。软件业正在从建筑业变成畜牧业。&lt;/p&gt;
 &lt;p&gt;这个趋势只会加速。更好的模型意味着更简单的 harness，更便宜的执行成本。你不需要成为最好的程序员，你需要成为最好的规则制定者。定义清楚什么能做、什么不能做、怎么才算做好——剩下的交给 agent。&lt;/p&gt;
-&lt;p&gt;我花在定义边界上的时间，回报率远高于花在具体编码上的时间。这是让我最意外的发现。&lt;/p&gt;</description></item><item><title>【译文】运行一个 AI-native 的工程团队</title><link>https://sund.site/posts/2026/running-an-ai-native-engineering-org/</link><pubDate>Wed, 03 Jun 2026 10:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/running-an-ai-native-engineering-org/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/running-an-ai-native-engineering-org-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;我花在定义边界上的时间，回报率远高于花在具体编码上的时间。这是让我最意外的发现。&lt;/p&gt;</description></item><item><title>【译文】运行一个 AI-native 的工程团队</title><link>https://stevedsun.github.io/posts/2026/running-an-ai-native-engineering-org/</link><pubDate>Wed, 03 Jun 2026 10:00:00 +0800</pubDate><guid>https://stevedsun.github.io/posts/2026/running-an-ai-native-engineering-org/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/running-an-ai-native-engineering-org-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;很多年的工程组织方式，从瀑布到敏捷，都建立在一个假设之上：&lt;strong&gt;写代码是贵的那个环节。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;我的职业生涯始于 2000 年代初，在 Visual Studio 团队。那时候软件烧进 CD-ROM，有硬性的制造截止日期。后来软件可以在线分发，我们开始连续发布。现在我们正在经历又一次转变——这次围绕的是写软件所需的时间和人力。&lt;/p&gt;
 &lt;p&gt;在 Claude Code 团队，写代码、写测试、重构已经很少让我们卡住了。但瓶颈没有消失——只是转移了。&lt;strong&gt;验证、代码审查、安全成了新的瓶颈。&lt;/strong&gt;&lt;/p&gt;
@@ -874,7 +874,7 @@ if metrics.quality &amp;lt; threshold:
 &lt;h2 id="如何开始"&gt;如何开始&lt;/h2&gt;
 &lt;p&gt;如果只留一句话：选你团队里最吵的那个 workflow——最贵的、最让人头疼的、团队最不想面对的。然后问：&lt;strong&gt;它还在实现它的目的吗？如果是，能不能自动化它？&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;我以前在一个团队，有个昂贵的周会，一大屋子人。我发现所有人都在低头敲电脑，只有轮到自己汇报时才抬起头说几句，然后又缩回去。我问了一个最简单的问题：&amp;ldquo;我们为什么要开这个会？感觉像是在花很大的成本做没什么价值的事。&amp;ldquo;就这一句话，所有人都意识到这个会没用。我们取消了它。&lt;/p&gt;
-&lt;p&gt;所以，问自己一个问题：你的工程流程里，有什么是可以自动化、甚至直接砍掉的？&lt;/p&gt;</description></item><item><title>【译文】你可以直接这么说</title><link>https://sund.site/posts/2026/you-can-just-say-it/</link><pubDate>Fri, 29 May 2026 17:00:00 +0800</pubDate><guid>https://sund.site/posts/2026/you-can-just-say-it/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/you-can-just-say-it-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;所以，问自己一个问题：你的工程流程里，有什么是可以自动化、甚至直接砍掉的？&lt;/p&gt;</description></item><item><title>【译文】你可以直接这么说</title><link>https://stevedsun.github.io/posts/2026/you-can-just-say-it/</link><pubDate>Fri, 29 May 2026 17:00:00 +0800</pubDate><guid>https://stevedsun.github.io/posts/2026/you-can-just-say-it/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/you-can-just-say-it-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;有一种评估人类及其创造性产物价值的奇怪论证范式，大致长这样：在 AI 时代，某些角色还是应该优先用人类，因为 AI 永远无法执行该角色所需的任务。或者，至少人类做得更好。又或者，人类和 AI 的输出看起来可能差不多，但人类的产物更优，有一些微妙的风格原因是 AI 无法复制的。再或者，至少 AI 无法一致地复制它。&lt;/p&gt;
 &lt;p&gt;看看球门柱底座上那些被反复移动留下的擦痕。等混凝土凝固吧，28 天。&lt;/p&gt;
 &lt;p&gt;这类思路归结为一句话：&lt;strong&gt;&amp;ldquo;人类如果有高质量产出，那就有价值。&amp;rdquo;&lt;/strong&gt; 这个论证的危险之处在于，它完全取决于一个存在但正在缩窄的人类—AI 能力差距。这个差距过去确实存在（2023 年的 ChatGPT 时代）。现在或许依然存在。但将来是否还会存在——我不知道。&lt;/p&gt;
@@ -890,7 +890,7 @@ if metrics.quality &amp;lt; threshold:
 &lt;p&gt;&lt;em&gt;&amp;ldquo;人的尊严不依赖于人的能力。&amp;rdquo;&lt;/em&gt; —— Magnifica Humanitas, §50&lt;/p&gt;
 &lt;p&gt;神学中也使用类似的术语。&lt;/p&gt;
 &lt;hr&gt;
-&lt;p&gt;&lt;strong&gt;本文由 AI 翻译，可能存在错误&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>【译文】为什么你的"AI-First"策略很可能是错的</title><link>https://sund.site/posts/2026/why-your-ai-first-strategy-translation/</link><pubDate>Mon, 25 May 2026 23:55:00 +0800</pubDate><guid>https://sund.site/posts/2026/why-your-ai-first-strategy-translation/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/ai-first-strategy-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;本文由 AI 翻译，可能存在错误&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>【译文】为什么你的"AI-First"策略很可能是错的</title><link>https://stevedsun.github.io/posts/2026/why-your-ai-first-strategy-translation/</link><pubDate>Mon, 25 May 2026 23:55:00 +0800</pubDate><guid>https://stevedsun.github.io/posts/2026/why-your-ai-first-strategy-translation/</guid><description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/stevedsun/blog-img/main/ai-first-strategy-header-900x383.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;我们 99% 的生产代码由 AI 编写。上周二，我们上午 10 点发布了一个新功能，中午做了 A/B 测试，下午 3 点因为数据不通过把它下线了。下午 5 点，我们发布了更好的版本。三个月前，这样一个循环需要六周。&lt;/p&gt;
 &lt;p&gt;我们不是通过给 IDE 装上 Copilot 走到这一步的。我们拆掉了原有的工程流程，围绕 AI 重新搭建。我们改变了计划、构建、测试、部署和组织团队的方式。我们改变了公司里每个人的角色。&lt;/p&gt;
 &lt;p&gt;CREAO 是一个 agent 平台。25 名员工，10 名工程师。我们从 2025 年 11 月开始构建 agent，两个月前我从零重构了整个产品架构和工程工作流。&lt;/p&gt;

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Software Architecture on Steve Sun</title><link>https://sund.site/en/categories/software-architecture/</link><description>Recent content in Software Architecture on Steve Sun</description><generator>Hugo</generator><language>en</language><copyright>© 2013-2026, Steve Sun</copyright><lastBuildDate>Mon, 02 Jun 2025 07:58:17 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://sund.site/en/categories/software-architecture/index.xml" rel="self" type="application/rss+xml"/><item><title>How AI Coding Tools Like Cursor Work Under the Hood</title><link>https://sund.site/en/posts/2025/ast-chunk/</link><pubDate>Mon, 02 Jun 2025 07:58:17 +0800</pubDate><guid>https://sund.site/en/posts/2025/ast-chunk/</guid><description>&lt;p&gt;In my previous post, &lt;a href="https://sund.site/posts/2025/build-deepwiki"&gt;How DeepWiki Works&lt;/a&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Software Architecture on Steve Sun</title><link>https://stevedsun.github.io/en/categories/software-architecture/</link><description>Recent content in Software Architecture on Steve Sun</description><generator>Hugo</generator><language>en</language><copyright>© 2013-2026, Steve Sun</copyright><lastBuildDate>Mon, 02 Jun 2025 07:58:17 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://stevedsun.github.io/en/categories/software-architecture/index.xml" rel="self" type="application/rss+xml"/><item><title>How AI Coding Tools Like Cursor Work Under the Hood</title><link>https://stevedsun.github.io/en/posts/2025/ast-chunk/</link><pubDate>Mon, 02 Jun 2025 07:58:17 +0800</pubDate><guid>https://stevedsun.github.io/en/posts/2025/ast-chunk/</guid><description>&lt;p&gt;In my previous post, &lt;a href="https://stevedsun.github.io/posts/2025/build-deepwiki"&gt;How DeepWiki Works&lt;/a&gt;
 , I shared one possible way DeepWiki is implemented. I left a question there: how does DeepWiki chunk a source code repository?&lt;/p&gt;
 &lt;p&gt;The answer is AST chunking.&lt;/p&gt;
 &lt;p&gt;In this post I want to analyze how two software development aids — Cursor and Cline — implement &amp;ldquo;code indexing.&amp;rdquo; In fact, they are not fundamentally different from DeepWiki; all of them use AST chunking.&lt;/p&gt;
@@ -52,7 +52,7 @@
 &lt;p&gt;When Cursor tries to autocomplete user code or generate new code from context, it queries the Turbopuffer database, finds the vectors with the highest similarity, and gets the file path and line numbers for that segment. Cursor then reads the corresponding source code from the user&amp;rsquo;s repository and puts it into the LLM&amp;rsquo;s system context. Finally, the LLM returns the newly generated code to Cursor.&lt;/p&gt;
 &lt;p&gt;A &lt;a href="https://x.com/ProgramerJohann/status/1927296026861252934" rel="noopener noreferrer"&gt;user on X&lt;/a&gt;
  put together this flow diagram:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/ast-chunk/cursor.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/ast-chunk/cursor.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="cline"&gt;Cline&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://cline.bot/blog/why-cline-doesnt-index-your-codebase-and-why-thats-a-good-thing" rel="noopener noreferrer"&gt;Cline&amp;rsquo;s official blog&lt;/a&gt;
  offers a glimpse of how it is implemented.&lt;/p&gt;
@@ -62,7 +62,7 @@
 &lt;p&gt;When you point Cline at a codebase, it doesn&amp;rsquo;t immediately try to read every file. Instead, it begins by understanding the architecture. Using Abstract Syntax Trees (ASTs), Cline extracts a high-level map of your code – the classes, functions, methods, and their relationships. This happens through our list_code_definition_names tool, which provides structural understanding without requiring full implementation details.&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p&gt;Cline uses its &lt;code&gt;list_code_definition_names&lt;/code&gt; tool to convert source code into an AST. Cline treats that AST as a &amp;ldquo;map&amp;rdquo; of the entire codebase.&lt;/p&gt;
 &lt;p&gt;When Cline runs a task automatically, it analyzes the file that needs to be modified, builds an AST for that file, and converts the AST into natural-language context (similar to how DeepWiki turns code into documents). It feeds this context to the LLM, letting the LLM decide whether to modify the file or look at another file to gather more context.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://sund.site/images/ast-chunk/cline.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stevedsun.github.io/images/ast-chunk/cline.png" alt="" aria-hidden="true" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;If Cursor compares similarity between vector-space code snippets, Cline converts code snippets into natural-language descriptions and lets the LLM, through semantic understanding, hunt for clues across the repository and compare the semantic similarity of code segments.&lt;/p&gt;
 &lt;p&gt;Cline&amp;rsquo;s approach is clearly safer — enterprise users don&amp;rsquo;t have to worry about Cline abusing the source code. The side effect, however, is higher token consumption. Constantly fetching context across files also takes more time. In some edge cases, Cline may even bounce back and forth between two files, falling into a loop.&lt;/p&gt;
 &lt;p&gt;In my own experience, Cline performs better than Cursor&amp;rsquo;s Agent mode on certain models (Deepseek-r1, OpenAI-4o), because Cline&amp;rsquo;s semantic understanding makes better use of these models&amp;rsquo; natural-language abilities than vector similarity does.&lt;/p&gt;
@@ -74,8 +74,8 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="http://www.hubwiz.com/blog/ast-based-rag-code-chunking/" rel="noopener noreferrer"&gt;http://www.hubwiz.com/blog/ast-based-rag-code-chunking/&lt;/a&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>A General Approach to Server-Side Performance Issues in Go</title><link>https://sund.site/en/posts/2025/go-performance/</link><pubDate>Tue, 06 May 2025 10:35:41 +0800</pubDate><guid>https://sund.site/en/posts/2025/go-performance/</guid><description>&lt;p&gt;I recently ran into a performance issue. A customer reported that two Go-based service processes running in the background of their IPC device kept climbing in memory usage, peaking at 40% of total memory. One of those processes was our log-collection agent.&lt;/p&gt;
-&lt;p&gt;My first suspicion was a memory leak, because we&amp;rsquo;d had memory leaks caused by goroutine blocking in the past (I discussed this in &lt;a href="https://sund.site/posts/2023/goroutine-leak/"&gt;Common Patterns of Memory Leaks in Go&lt;/a&gt;
+&lt;/ul&gt;</description></item><item><title>A General Approach to Server-Side Performance Issues in Go</title><link>https://stevedsun.github.io/en/posts/2025/go-performance/</link><pubDate>Tue, 06 May 2025 10:35:41 +0800</pubDate><guid>https://stevedsun.github.io/en/posts/2025/go-performance/</guid><description>&lt;p&gt;I recently ran into a performance issue. A customer reported that two Go-based service processes running in the background of their IPC device kept climbing in memory usage, peaking at 40% of total memory. One of those processes was our log-collection agent.&lt;/p&gt;
+&lt;p&gt;My first suspicion was a memory leak, because we&amp;rsquo;d had memory leaks caused by goroutine blocking in the past (I discussed this in &lt;a href="https://stevedsun.github.io/posts/2023/goroutine-leak/"&gt;Common Patterns of Memory Leaks in Go&lt;/a&gt;
 ), so I started by reviewing everywhere we created and released goroutines.&lt;/p&gt;
 &lt;p&gt;After the last incident, we&amp;rsquo;d added goroutine leak detection at the unit-test level using &lt;code&gt;go.uber.org/goleak&lt;/code&gt;. You only need to add a single line at the start of a test:&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-go" data-lang="go"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="kd"&gt;func&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nf"&gt;TestXXX&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nx"&gt;t&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;*&lt;/span&gt;&lt;span class="nx"&gt;testing&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;T&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="w"&gt;
@@ -102,7 +102,7 @@
 &lt;p&gt;The customer&amp;rsquo;s IPC device was a lower-performance version—while it had plenty of memory, the CPU was struggling. When multiple processes run background tasks simultaneously, the CPU periodically maxes out, causing tasks to block. And the third-party library we use implements scheduled tasks on top of goroutines. When the previous task is blocked, the next task still creates a new background goroutine, causing goroutines to pile up in memory.&lt;/p&gt;
 &lt;p&gt;This was a goroutine blocking problem caused by high CPU usage and overly short intervals in the scheduled tasks.&lt;/p&gt;
 &lt;p&gt;Once we knew the cause, the rest was straightforward: optimize the code logic, ship a new version, and explain the issue to the customer&amp;hellip;&lt;/p&gt;
-&lt;p&gt;That&amp;rsquo;s the full process of debugging this Go service performance issue. If you run into something similar, I hope this helps.&lt;/p&gt;</description></item><item><title>Pairing with AI for Programming — Testing</title><link>https://sund.site/en/posts/2024/pairing-with-ai-01/</link><pubDate>Wed, 11 Dec 2024 17:02:43 +0800</pubDate><guid>https://sund.site/en/posts/2024/pairing-with-ai-01/</guid><description>&lt;p&gt;The future paradigm of software development will be human-AI collaborative programming. This is already an indisputable fact in the software industry. Programming tools like Windsurf, Cursor, and Copilot have, on one hand, improved development efficiency; on the other hand, they&amp;rsquo;ve made code more black-boxed, less readable, and harder to maintain.&lt;/p&gt;
+&lt;p&gt;That&amp;rsquo;s the full process of debugging this Go service performance issue. If you run into something similar, I hope this helps.&lt;/p&gt;</description></item><item><title>Pairing with AI for Programming — Testing</title><link>https://stevedsun.github.io/en/posts/2024/pairing-with-ai-01/</link><pubDate>Wed, 11 Dec 2024 17:02:43 +0800</pubDate><guid>https://stevedsun.github.io/en/posts/2024/pairing-with-ai-01/</guid><description>&lt;p&gt;The future paradigm of software development will be human-AI collaborative programming. This is already an indisputable fact in the software industry. Programming tools like Windsurf, Cursor, and Copilot have, on one hand, improved development efficiency; on the other hand, they&amp;rsquo;ve made code more black-boxed, less readable, and harder to maintain.&lt;/p&gt;
 &lt;p&gt;I try to briefly discuss which software development practices are more suitable for improving the observability and maintainability of AI-generated code in the AI era. All articles titled &amp;ldquo;Pairing with AI for Programming&amp;rdquo; are just thoughts to get the conversation started, not a systematic methodology. I welcome readers&amp;rsquo; corrections for any mistakes.&lt;/p&gt;
 &lt;h2 id="what-are-the-common-problems-with-using-ai-to-write-code"&gt;What Are the Common Problems with Using AI to Write Code?&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Observability problem: AI&amp;rsquo;s implementation is incomplete and often requires manual modification of fragments&lt;/strong&gt;&lt;/p&gt;
@@ -139,7 +139,7 @@
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/pairing-with-ai-01/functional_core.png" alt="functional_core.png" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/pairing-with-ai-01/functional_core.png" alt="functional_core.png" loading="lazy" /&gt;
  
  &lt;figcaption&gt;functional_core.png&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -148,7 +148,7 @@
 &lt;h2 id="summary"&gt;Summary&lt;/h2&gt;
 &lt;p&gt;This article, as the beginning of a series on human-AI collaborative programming, attempts from a testing perspective to alleviate the observability issues of AI-generated code.&lt;/p&gt;
 &lt;p&gt;In future articles, I hope to discuss, from an architectural design perspective, how to design AI-friendly architectures that are easy to maintain context for.&lt;/p&gt;
-&lt;p&gt;The content of the article will continue to be updated over time, and discussion is welcome.&lt;/p&gt;</description></item><item><title>Dependency Inversion in Go</title><link>https://sund.site/en/posts/2024/go-dependency-inject/</link><pubDate>Thu, 21 Nov 2024 11:26:22 +0800</pubDate><guid>https://sund.site/en/posts/2024/go-dependency-inject/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;The content of the article will continue to be updated over time, and discussion is welcome.&lt;/p&gt;</description></item><item><title>Dependency Inversion in Go</title><link>https://stevedsun.github.io/en/posts/2024/go-dependency-inject/</link><pubDate>Thu, 21 Nov 2024 11:26:22 +0800</pubDate><guid>https://stevedsun.github.io/en/posts/2024/go-dependency-inject/</guid><description>&lt;blockquote&gt;
 &lt;p&gt;This article is fairly basic; it was material I used when training Java programmers in Go.&lt;/p&gt;&lt;/blockquote&gt;
 &lt;h2 id="why-dependency-inversion-principle-dip"&gt;Why Dependency Inversion Principle (DIP)?&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Dependency_inversion_principle" rel="noopener noreferrer"&gt;Dependency Inversion&lt;/a&gt;
@@ -176,7 +176,7 @@
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/go-dependency-inject/example.png" alt="Go example" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/go-dependency-inject/example.png" alt="Go example" loading="lazy" /&gt;
  
  &lt;figcaption&gt;Go example&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -222,7 +222,7 @@
 &lt;li&gt;Modules do not depend on other modules, but both depend on abstract interfaces.&lt;/li&gt;
 &lt;li&gt;Abstract interfaces do not depend on implementations; implementations depend on abstract interfaces.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Implementing these two principles in Go isn&amp;rsquo;t difficult—you just need to transform the original caller-implementer relationship into a registrar-caller-implementer relationship. There are also some libraries and frameworks in Go that implement dependency inversion, but the core ideas are not different.&lt;/p&gt;</description></item><item><title>Monitoring System Project Retrospective</title><link>https://sund.site/en/posts/2024/metrics-project-retro/</link><pubDate>Thu, 24 Oct 2024 15:52:22 +0800</pubDate><guid>https://sund.site/en/posts/2024/metrics-project-retro/</guid><description>&lt;p&gt;This article is a retrospective of a large chunk of my work over the past 3 years. As the project&amp;rsquo;s architect, I&amp;rsquo;ll also reflect on some issues left over from the early stages of the project and share my personal approach to solving them.&lt;/p&gt;
+&lt;p&gt;Implementing these two principles in Go isn&amp;rsquo;t difficult—you just need to transform the original caller-implementer relationship into a registrar-caller-implementer relationship. There are also some libraries and frameworks in Go that implement dependency inversion, but the core ideas are not different.&lt;/p&gt;</description></item><item><title>Monitoring System Project Retrospective</title><link>https://stevedsun.github.io/en/posts/2024/metrics-project-retro/</link><pubDate>Thu, 24 Oct 2024 15:52:22 +0800</pubDate><guid>https://stevedsun.github.io/en/posts/2024/metrics-project-retro/</guid><description>&lt;p&gt;This article is a retrospective of a large chunk of my work over the past 3 years. As the project&amp;rsquo;s architect, I&amp;rsquo;ll also reflect on some issues left over from the early stages of the project and share my personal approach to solving them.&lt;/p&gt;
 &lt;h2 id="the-project-relies-heavily-on-an-open-source-component-over-customized"&gt;The Project Relies Heavily on an Open-Source Component, Over-Customized&lt;/h2&gt;
 &lt;p&gt;Our project is a collection/monitoring system for logs and software/hardware performance metrics that runs on edge devices. Considering the performance of edge computing devices (IPCs), when selecting open-source components, we emphasized being lightweight and supporting a rich set of output standards. In the early days, the department architect chose Fluent-Bit as the core component. Fluent-Bit is an open-source, lightweight, mildly extensible data collector written in C. It was originally used for log collection and has gradually evolved into a full-featured Agent. Compared to the popular &lt;a href="https://github.com/open-telemetry" rel="noopener noreferrer"&gt;OpenTelemetry&lt;/a&gt;
 , Fluent-Bit is more out-of-the-box and lighter, but harder to modify and extend.&lt;/p&gt;
@@ -250,7 +250,7 @@
 , while putting some API-related integration tests inside the backend code to reduce the number of commits and make atomic commits easier.&lt;/p&gt;
 &lt;p&gt;However, the deployment problem remained unresolved, because there were too many modules on the edge platform, system integration required cooperation from multiple teams, deployment and release cycles were long, and there were too many points of failure. For this situation, the department&amp;rsquo;s technical lead set strict processes for code submission, testing, review, and documentation updates, but the root problem was still ambiguous team responsibilities, the department&amp;rsquo;s teams spanning multiple countries and time zones, and the lack of a unified scheduling and communication mechanism. These problems can only be gradually alleviated by management, or as the business converges, reducing and diverting project teams.&lt;/p&gt;
 &lt;h2 id="summary"&gt;Summary&lt;/h2&gt;
-&lt;p&gt;Overall, many of the problems our team encountered stemmed from a lack of project and technical team management experience in the project&amp;rsquo;s early stages. Not understanding the business vision, they brought their experience in making consumer-facing SaaS products to the industrial sector, applying familiar development paradigms to manufacturing. Of course, to be honest, on the business side, the department has many long processes, and business leaders can only feel around blindly; user feedback has to first reach the Support team, then be reported upward, and only finally reach the development team. This meant that the products we developed took at least 3-6 months to receive effective feedback. Iteration cycles were too long, and R&amp;amp;D worked in isolation.&lt;/p&gt;</description></item><item><title>Notes on the RESTful Web Services Cookbook</title><link>https://sund.site/en/posts/2024/restful-api-cookbook/</link><pubDate>Sat, 13 Jul 2024 16:12:34 +0800</pubDate><guid>https://sund.site/en/posts/2024/restful-api-cookbook/</guid><description>&lt;p&gt;&lt;a href="https://www.oreilly.com/library/view/restful-web-services/9780596809140/" rel="noopener noreferrer"&gt;RESTful Web Services Cookbook&lt;/a&gt;
+&lt;p&gt;Overall, many of the problems our team encountered stemmed from a lack of project and technical team management experience in the project&amp;rsquo;s early stages. Not understanding the business vision, they brought their experience in making consumer-facing SaaS products to the industrial sector, applying familiar development paradigms to manufacturing. Of course, to be honest, on the business side, the department has many long processes, and business leaders can only feel around blindly; user feedback has to first reach the Support team, then be reported upward, and only finally reach the development team. This meant that the products we developed took at least 3-6 months to receive effective feedback. Iteration cycles were too long, and R&amp;amp;D worked in isolation.&lt;/p&gt;</description></item><item><title>Notes on the RESTful Web Services Cookbook</title><link>https://stevedsun.github.io/en/posts/2024/restful-api-cookbook/</link><pubDate>Sat, 13 Jul 2024 16:12:34 +0800</pubDate><guid>https://stevedsun.github.io/en/posts/2024/restful-api-cookbook/</guid><description>&lt;p&gt;&lt;a href="https://www.oreilly.com/library/view/restful-web-services/9780596809140/" rel="noopener noreferrer"&gt;RESTful Web Services Cookbook&lt;/a&gt;
  is a short, concise guide to designing RESTful APIs. This post (notes) records the key points from the book.&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;Since RESTful conventions are second nature to most backend developers, I will skip the well-known parts and focus on the details in the book that many developers tend to overlook.&lt;/p&gt;&lt;/blockquote&gt;
@@ -341,7 +341,7 @@
 &lt;ol&gt;
 &lt;li&gt;Return a collection. Add appropriate cache expiration headers.&lt;/li&gt;
 &lt;li&gt;If there are no results, return an &lt;strong&gt;empty collection&lt;/strong&gt;.&lt;/li&gt;
-&lt;/ol&gt;</description></item><item><title>How to Design an Industry-Standard Audit System</title><link>https://sund.site/en/posts/2024/audit-system-design/</link><pubDate>Mon, 15 Apr 2024 16:44:40 +0800</pubDate><guid>https://sund.site/en/posts/2024/audit-system-design/</guid><description>&lt;p&gt;An audit trail is a service within a system that records critical security information such as user behavior logs and control component activity logs. Logs are typically arranged in chronological order, recording &amp;ldquo;who did what and when.&amp;rdquo;&lt;/p&gt;
+&lt;/ol&gt;</description></item><item><title>How to Design an Industry-Standard Audit System</title><link>https://stevedsun.github.io/en/posts/2024/audit-system-design/</link><pubDate>Mon, 15 Apr 2024 16:44:40 +0800</pubDate><guid>https://stevedsun.github.io/en/posts/2024/audit-system-design/</guid><description>&lt;p&gt;An audit trail is a service within a system that records critical security information such as user behavior logs and control component activity logs. Logs are typically arranged in chronological order, recording &amp;ldquo;who did what and when.&amp;rdquo;&lt;/p&gt;
 &lt;p&gt;Below is the Kubernetes official documentation&amp;rsquo;s description of its audit service:&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;Kubernetes auditing provides a security-relevant, time-ordered set of records documenting the sequence of activities that affected the system by individual users, by applications using the Kubernetes API, and by the control plane itself.&lt;/p&gt;
@@ -523,7 +523,7 @@ The Syslog protocol has great adaptability, and mTLS-based Syslog transport can 
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/audit-system-design/Linux-Auditd-Architecture.png" alt="auditd-architecture" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/audit-system-design/Linux-Auditd-Architecture.png" alt="auditd-architecture" loading="lazy" /&gt;
  
  &lt;figcaption&gt;auditd-architecture&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -537,7 +537,7 @@ The Syslog protocol has great adaptability, and mTLS-based Syslog transport can 
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/audit-system-design/aws-audit.png" alt="aws log" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/audit-system-design/aws-audit.png" alt="aws log" loading="lazy" /&gt;
  
  &lt;figcaption&gt;aws log&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -547,7 +547,7 @@ The Syslog protocol has great adaptability, and mTLS-based Syslog transport can 
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/audit-system-design/k8s-audit.png" alt="kubernetes log" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/audit-system-design/k8s-audit.png" alt="kubernetes log" loading="lazy" /&gt;
  
  &lt;figcaption&gt;kubernetes log&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -572,7 +572,7 @@ The Syslog protocol has great adaptability, and mTLS-based Syslog transport can 
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/audit-system-design/opentel.png" alt="OpenTel" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/audit-system-design/opentel.png" alt="OpenTel" loading="lazy" /&gt;
  
  &lt;figcaption&gt;OpenTel&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;

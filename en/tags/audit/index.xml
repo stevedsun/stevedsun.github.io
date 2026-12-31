@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Audit on Steve Sun</title><link>https://sund.site/en/tags/audit/</link><description>Recent content in Audit on Steve Sun</description><generator>Hugo</generator><language>en</language><copyright>© 2013-2026, Steve Sun</copyright><lastBuildDate>Mon, 15 Apr 2024 16:44:40 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://sund.site/en/tags/audit/index.xml" rel="self" type="application/rss+xml"/><item><title>How to Design an Industry-Standard Audit System</title><link>https://sund.site/en/posts/2024/audit-system-design/</link><pubDate>Mon, 15 Apr 2024 16:44:40 +0800</pubDate><guid>https://sund.site/en/posts/2024/audit-system-design/</guid><description>&lt;p&gt;An audit trail is a service within a system that records critical security information such as user behavior logs and control component activity logs. Logs are typically arranged in chronological order, recording &amp;ldquo;who did what and when.&amp;rdquo;&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Audit on Steve Sun</title><link>https://stevedsun.github.io/en/tags/audit/</link><description>Recent content in Audit on Steve Sun</description><generator>Hugo</generator><language>en</language><copyright>© 2013-2026, Steve Sun</copyright><lastBuildDate>Mon, 15 Apr 2024 16:44:40 +0800</lastBuildDate><follow_challenge><feedId>41397727810093074</feedId><userId>56666701051455488</userId></follow_challenge><atom:link href="https://stevedsun.github.io/en/tags/audit/index.xml" rel="self" type="application/rss+xml"/><item><title>How to Design an Industry-Standard Audit System</title><link>https://stevedsun.github.io/en/posts/2024/audit-system-design/</link><pubDate>Mon, 15 Apr 2024 16:44:40 +0800</pubDate><guid>https://stevedsun.github.io/en/posts/2024/audit-system-design/</guid><description>&lt;p&gt;An audit trail is a service within a system that records critical security information such as user behavior logs and control component activity logs. Logs are typically arranged in chronological order, recording &amp;ldquo;who did what and when.&amp;rdquo;&lt;/p&gt;
 &lt;p&gt;Below is the Kubernetes official documentation&amp;rsquo;s description of its audit service:&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;Kubernetes auditing provides a security-relevant, time-ordered set of records documenting the sequence of activities that affected the system by individual users, by applications using the Kubernetes API, and by the control plane itself.&lt;/p&gt;
@@ -180,7 +180,7 @@ The Syslog protocol has great adaptability, and mTLS-based Syslog transport can 
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/audit-system-design/Linux-Auditd-Architecture.png" alt="auditd-architecture" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/audit-system-design/Linux-Auditd-Architecture.png" alt="auditd-architecture" loading="lazy" /&gt;
  
  &lt;figcaption&gt;auditd-architecture&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -194,7 +194,7 @@ The Syslog protocol has great adaptability, and mTLS-based Syslog transport can 
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/audit-system-design/aws-audit.png" alt="aws log" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/audit-system-design/aws-audit.png" alt="aws log" loading="lazy" /&gt;
  
  &lt;figcaption&gt;aws log&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -204,7 +204,7 @@ The Syslog protocol has great adaptability, and mTLS-based Syslog transport can 
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/audit-system-design/k8s-audit.png" alt="kubernetes log" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/audit-system-design/k8s-audit.png" alt="kubernetes log" loading="lazy" /&gt;
  
  &lt;figcaption&gt;kubernetes log&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;
@@ -229,7 +229,7 @@ The Syslog protocol has great adaptability, and mTLS-based Syslog transport can 
  class="image-caption"
 &gt;
  
- &lt;img src="https://sund.site/images/audit-system-design/opentel.png" alt="OpenTel" loading="lazy" /&gt;
+ &lt;img src="https://stevedsun.github.io/images/audit-system-design/opentel.png" alt="OpenTel" loading="lazy" /&gt;
  
  &lt;figcaption&gt;OpenTel&lt;/figcaption&gt;
 &lt;/figure&gt;&lt;/p&gt;

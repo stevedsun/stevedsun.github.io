@@ -1,4 +1,4 @@
-<!doctype html><html lang=zh><head><meta http-equiv=X-Clacks-Overhead content="GNU Terry Pratchett"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel="shortcut icon" href=https://sund.site/favicon.ico><title>文章 | Steve Sun</title><meta name=title content="文章"><meta name=description content="拆解复杂问题，聊聊软件设计品味，探索工程实践。AI Agent、Go 编程、软件工程。"><meta name=keywords content="agile,ai,efficiency,engineering,go,kubernetes,python,software architecture,技术规范,翻译,随笔,agent,agent 框架,agent 设计,agile，user-story,ai,ai agent,ai-first,api,audit,automated development,autonomous,claude code,codex,codex cli,coding agents,company brain,craft,deepwiki,design,design-patterns,docker,engineering,evernote,fluentbit,go,hermes agent,human value,judgment,langchain,learning loop,linux,llm,llm knowledge management,loop,loop engineering,loss-function,mac,macbook,mcp,memory leak,nintendo,notion,omakub,organizational ai,philosophy,pi agent,prometheus,python,redis,seth rosen,skill,sse,taste,testing,tool calling,translation,unit test,vibe coding,warp,windows,zettelkasten,写作,分布式,工程管理,技术文档,投资,摄影,旅行,日常记录,智能体架构,电影,缓存,职业规划,读书，沟通，软技能,软件开发,输入法,边缘计算,错误日志,"><link rel=canonical href=https://sund.site/posts/><meta property="og:title" content="文章"><meta property="og:description" content="拆解复杂问题，聊聊软件设计品味，探索工程实践。AI Agent、Go 编程、软件工程。"><meta property="og:type" content="website"><meta property="og:url" content="https://sund.site/posts/"><meta property="og:site_name" content="Steve Sun"><meta property="og:image" content="https://sund.site/images/share.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:title content="文章"><meta name=twitter:description content="拆解复杂问题，聊聊软件设计品味，探索工程实践。AI Agent、Go 编程、软件工程。"><meta name=twitter:image content="https://sund.site/images/share.png"><meta name=referrer content="no-referrer-when-downgrade"><link rel=alternate type=application/rss+xml href=https://sund.site/posts/index.xml title="Steve Sun"><style>:root{--width-max:720px;--font-primary:'Source Serif 4', 'Charter', 'Bitstream Charter', 'Lora',
+<!doctype html><html lang=zh><head><meta http-equiv=X-Clacks-Overhead content="GNU Terry Pratchett"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel="shortcut icon" href=https://stevedsun.github.io/favicon.ico><title>文章 | Steve Sun</title><meta name=title content="文章"><meta name=description content="拆解复杂问题，聊聊软件设计品味，探索工程实践。AI Agent、Go 编程、软件工程。"><meta name=keywords content="agile,ai,efficiency,engineering,go,kubernetes,python,software architecture,技术规范,翻译,随笔,agent,agent 框架,agent 设计,agile，user-story,ai,ai agent,ai-first,api,audit,automated development,autonomous,claude code,codex,codex cli,coding agents,company brain,craft,deepwiki,design,design-patterns,docker,engineering,evernote,fluentbit,go,hermes agent,human value,judgment,langchain,learning loop,linux,llm,llm knowledge management,loop,loop engineering,loss-function,mac,macbook,mcp,memory leak,nintendo,notion,omakub,organizational ai,philosophy,pi agent,prometheus,python,redis,seth rosen,skill,sse,taste,testing,tool calling,translation,unit test,vibe coding,warp,windows,zettelkasten,写作,分布式,工程管理,技术文档,投资,摄影,旅行,日常记录,智能体架构,电影,缓存,职业规划,读书，沟通，软技能,软件开发,输入法,边缘计算,错误日志,"><link rel=canonical href=https://stevedsun.github.io/posts/><meta property="og:title" content="文章"><meta property="og:description" content="拆解复杂问题，聊聊软件设计品味，探索工程实践。AI Agent、Go 编程、软件工程。"><meta property="og:type" content="website"><meta property="og:url" content="https://stevedsun.github.io/posts/"><meta property="og:site_name" content="Steve Sun"><meta property="og:image" content="https://stevedsun.github.io/images/share.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:title content="文章"><meta name=twitter:description content="拆解复杂问题，聊聊软件设计品味，探索工程实践。AI Agent、Go 编程、软件工程。"><meta name=twitter:image content="https://stevedsun.github.io/images/share.png"><meta name=referrer content="no-referrer-when-downgrade"><link rel=alternate type=application/rss+xml href=https://stevedsun.github.io/posts/index.xml title="Steve Sun"><style>:root{--width-max:720px;--font-primary:'Source Serif 4', 'Charter', 'Bitstream Charter', 'Lora',
                      'Source Han Serif SC', 'Noto Serif SC', serif;--font-body:'Inter', 'Source Han Sans SC', 'Source Han Sans CN',
                  'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB',
                  'Microsoft YaHei', sans-serif;--font-secondary:'JetBrains Mono', 'Source Code Pro', 'SF Mono', Menlo,
@@ -6,164 +6,164 @@
 <a href=/friends/>友链</a>
 <a href=/posts/ aria-current=page>文章</a></nav></header><main><content><h1>文章</h1><input id=search-input class=search-input type=text placeholder=搜索... aria-label=搜索文章>
 <script>document.addEventListener("DOMContentLoaded",function(){const t=document.getElementById("search-input"),n=document.querySelectorAll(".blog-posts li"),s=document.querySelectorAll(".blog-posts h3"),e=document.getElementById("search-empty");function o(t){let o=0;const i=new Set;n.forEach(function(e){const n=e.querySelector("a").textContent.toLowerCase(),s=e.querySelector("time").getAttribute("datetime").split("-")[0];n.includes(t)?(e.style.display="",o++,i.add(s)):e.style.display="none"}),s.forEach(function(e){const t=e.textContent;e.style.display=i.has(t)?"":"none"});const a="共 0 篇".replace("0",o);document.getElementById("post-count").innerHTML=a,e&&(e.hidden=o>0)}t.addEventListener("input",function(){o(this.value.toLowerCase().trim())})})</script><p id=post-count>共 81 篇</p><ul class=blog-posts><h3>2026</h3><li><span class=grouped><i><time datetime=2026-09-26 pubdate>09.26
-</time></i></span><a href=https://sund.site/posts/2026/how-to-build-taste/>【译文】当 AI 什么都能生成，如何建立品味</a></li><li><span class=grouped><i><time datetime=2026-07-02 pubdate>07.02
-</time></i></span><a href=https://sund.site/posts/2026/20-loop-design-patterns-every-ai-engineer-should-know/>【译文】每个 AI 工程师都应该知道的 20 个循环设计模式</a></li><li><span class=grouped><i><time datetime=2026-06-25 pubdate>06.25
-</time></i></span><a href=https://sund.site/posts/2026/factory-engineers/>【译文】我们现在是工厂工程师，不是产品工程师</a></li><li><span class=grouped><i><time datetime=2026-06-18 pubdate>06.18
-</time></i></span><a href=https://sund.site/posts/2026/the-art-of-loop-engineering/>【译文】循环工程的艺术</a></li><li><span class=grouped><i><time datetime=2026-06-16 pubdate>06.16
-</time></i></span><a href=https://sund.site/posts/2026/dont-implement-company-brain-expect-learning-loop/>【译文】请不要搞个"企业大脑"就指望自动形成学习循环</a></li><li><span class=grouped><i><time datetime=2026-06-14 pubdate>06.14
-</time></i></span><a href=https://sund.site/posts/2026/autonomous-long-running-coding-agents/>【译文】自主长时运行编程 Agent</a></li><li><span class=grouped><i><time datetime=2026-06-11 pubdate>06.11
-</time></i></span><a href=https://sund.site/posts/2026/goal-loss-functions-distill-product/>【译文】/goal + 损失函数：如何用一条指令在 30 小时内蒸馏一个产品</a></li><li><span class=grouped><i><time datetime=2026-06-07 pubdate>06.07
-</time></i></span><a href=https://sund.site/posts/2026/how-i-use-hermes-agent/>我怎么用 Hermes Agent 写代码</a></li><li><span class=grouped><i><time datetime=2026-06-03 pubdate>06.03
-</time></i></span><a href=https://sund.site/posts/2026/running-an-ai-native-engineering-org/>【译文】运行一个 AI-native 的工程团队</a></li><li><span class=grouped><i><time datetime=2026-05-29 pubdate>05.29
-</time></i></span><a href=https://sund.site/posts/2026/you-can-just-say-it/>【译文】你可以直接这么说</a></li><li><span class=grouped><i><time datetime=2026-05-26 pubdate>05.26
-</time></i></span><a href=https://sund.site/posts/2026/how-to-make-an-agent/>如何设计一个智能体（AI Agent）</a></li><li><span class=grouped><i><time datetime=2026-05-25 pubdate>05.25
-</time></i></span><a href=https://sund.site/posts/2026/why-your-ai-first-strategy-translation/>【译文】为什么你的"AI-First"策略很可能是错的</a></li><li><span class=grouped><i><time datetime=2026-04-20 pubdate>04.20
-</time></i></span><a href=https://sund.site/posts/2026/ai-agent-tool-comparison-mcp-transitional/>AI Agent 工具对比：MCP 为什么只是个过渡产物</a></li><h3>2025</h3><li><span class=grouped><i><time datetime=2025-11-03 pubdate>11.03
-</time></i></span><a href=https://sund.site/posts/2025/ext-judging/>外部化的J人</a></li><li><span class=grouped><i><time datetime=2025-10-22 pubdate>10.22
-</time></i></span><a href=https://sund.site/posts/2025/omarchy-cn-setup/>Omarchy 一些中文环境下的设置</a></li><li><span class=grouped><i><time datetime=2025-10-08 pubdate>10.08
-</time></i></span><a href=https://sund.site/posts/2025/ai-e2e-testing/>AI Agent + 产品经理 = 产品测试工程师</a></li><li><span class=grouped><i><time datetime=2025-07-19 pubdate>07.19
-</time></i></span><a href=https://sund.site/posts/2025/retro-kernel-panic/>遇到 Linux 系统 Kernel Panic 了该如何应对</a></li><li><span class=grouped><i><time datetime=2025-07-13 pubdate>07.13
-</time></i></span><a href=https://sund.site/posts/2025/how-to-deal-with-elders/>如何与「老登」相处</a></li><li><span class=grouped><i><time datetime=2025-06-02 pubdate>06.02
-</time></i></span><a href=https://sund.site/posts/2025/ast-chunk/>Cursor等AI编程工具的背后原理</a></li><li><span class=grouped><i><time datetime=2025-05-24 pubdate>05.24
-</time></i></span><a href=https://sund.site/posts/2025/build-deepwiki/>DeepWIKI 是如何工作的</a></li><li><span class=grouped><i><time datetime=2025-05-13 pubdate>05.13
-</time></i></span><a href=https://sund.site/posts/2025/super-communicator/>读完这本书，沟通将是一个有迹可循的过程</a></li><li><span class=grouped><i><time datetime=2025-05-06 pubdate>05.06
-</time></i></span><a href=https://sund.site/posts/2025/go-performance/>Go服务端性能的一般解决思路</a></li><li><span class=grouped><i><time datetime=2025-05-01 pubdate>05.01
-</time></i></span><a href=https://sund.site/posts/2025/do-not-vibe-testing/>为什么不应该让AI生成单元测试</a></li><li><span class=grouped><i><time datetime=2025-04-29 pubdate>04.29
-</time></i></span><a href=https://sund.site/posts/2025/hand-on-enablement/>Hand on Enablement</a></li><li><span class=grouped><i><time datetime=2025-03-23 pubdate>03.23
-</time></i></span><a href=https://sund.site/posts/2025/pairing-with-ai-02/>与AI协作编程──痛点篇</a></li><h3>2024</h3><li><span class=grouped><i><time datetime=2024-12-11 pubdate>12.11
-</time></i></span><a href=https://sund.site/posts/2024/pairing-with-ai-01/>与AI协作编程──测试篇</a></li><li><span class=grouped><i><time datetime=2024-11-21 pubdate>11.21
-</time></i></span><a href=https://sund.site/posts/2024/go-dependency-inject/>Go 语言的依赖倒置</a></li><li><span class=grouped><i><time datetime=2024-10-24 pubdate>10.24
-</time></i></span><a href=https://sund.site/posts/2024/metrics-project-retro/>监控系统项目复盘</a></li><li><span class=grouped><i><time datetime=2024-09-16 pubdate>09.16
-</time></i></span><a href=https://sund.site/posts/2024/symbiosis/>磨合</a></li><li><span class=grouped><i><time datetime=2024-08-31 pubdate>08.31
-</time></i></span><a href=https://sund.site/posts/2024/windows-efficient-setup/>Windows Efficient Setup</a></li><li><span class=grouped><i><time datetime=2024-07-13 pubdate>07.13
-</time></i></span><a href=https://sund.site/posts/2024/restful-api-cookbook/>RESTful Web Service Cookbook 笔记</a></li><li><span class=grouped><i><time datetime=2024-06-23 pubdate>06.23
-</time></i></span><a href=https://sund.site/posts/2024/leshan/>乐山游记</a></li><li><span class=grouped><i><time datetime=2024-05-17 pubdate>05.17
-</time></i></span><a href=https://sund.site/posts/2024/ricoh_gr2_sharing/>Ricoh GR 2 使用心得</a></li><li><span class=grouped><i><time datetime=2024-04-15 pubdate>04.15
-</time></i></span><a href=https://sund.site/posts/2024/audit-system-design/>如何设计一个符合工业标准的审计系统</a></li><h3>2023</h3><li><span class=grouped><i><time datetime=2023-12-25 pubdate>12.25
-</time></i></span><a href=https://sund.site/posts/2023/2023-year-summary/>2023 年终个人总结</a></li><li><span class=grouped><i><time datetime=2023-09-13 pubdate>09.13
-</time></i></span><a href=https://sund.site/posts/2023/go-server-side-events/>Go Server Side Events</a></li><li><span class=grouped><i><time datetime=2023-06-27 pubdate>06.27
-</time></i></span><a href=https://sund.site/posts/2023/goroutine-leak/>Go 内存泄漏常见模式</a></li><li><span class=grouped><i><time datetime=2023-04-07 pubdate>04.07
-</time></i></span><a href=https://sund.site/posts/2023/user-story-mapping/>用户故事地图</a></li><li><span class=grouped><i><time datetime=2023-01-19 pubdate>01.19
-</time></i></span><a href=https://sund.site/posts/2023/python-packaging/>Python 依赖管理工具的研究</a></li><h3>2022</h3><li><span class=grouped><i><time datetime=2022-12-04 pubdate>12.04
-</time></i></span><a href=https://sund.site/posts/2022/essay-2022-12-04/>构建一幅图景，了解一个环境</a></li><li><span class=grouped><i><time datetime=2022-11-24 pubdate>11.24
-</time></i></span><a href=https://sund.site/posts/2022/implementing-prometheus-exporter-for-fluentbit/>Implementing a Prometheus Exporter for Fluent-bit</a></li><li><span class=grouped><i><time datetime=2022-11-01 pubdate>11.01
-</time></i></span><a href=https://sund.site/posts/2022/fogg-behavior-model/>渐进式地改变生活习惯——我对福格行为模型的理解</a></li><li><span class=grouped><i><time datetime=2022-08-23 pubdate>08.23
-</time></i></span><a href=https://sund.site/posts/2022/write-error-message/>规范的错误信息</a></li><li><span class=grouped><i><time datetime=2022-08-21 pubdate>08.21
-</time></i></span><a href=https://sund.site/posts/2022/technical-writing/>技术文档写作指南</a></li><li><span class=grouped><i><time datetime=2022-08-14 pubdate>08.14
-</time></i></span><a href=https://sund.site/posts/2022/%E5%88%86%E6%89%8B%E7%9A%84%E5%86%B3%E5%BF%83%E7%BB%86%E8%8A%82%E5%88%86%E6%9E%90/>《分手的决心》细节分析</a></li><li><span class=grouped><i><time datetime=2022-08-08 pubdate>08.08
-</time></i></span><a href=https://sund.site/posts/2022/3_ways_to_access_host_system_in_container/>3 Ways to Access Host System in a Docker Container</a></li><li><span class=grouped><i><time datetime=2022-08-04 pubdate>08.04
-</time></i></span><a href=https://sund.site/posts/2022/2022-08-04/>品味和效率</a></li><li><span class=grouped><i><time datetime=2022-07-31 pubdate>07.31
-</time></i></span><a href=https://sund.site/posts/2022/notion-as-a-dashboard/>Notion as a Dashboard</a></li><li><span class=grouped><i><time datetime=2022-05-08 pubdate>05.08
-</time></i></span><a href=https://sund.site/posts/2022/building-a-file-parser/>Building a File Parser</a></li><h3>2021</h3><li><span class=grouped><i><time datetime=2021-03-18 pubdate>03.18
-</time></i></span><a href=https://sund.site/posts/2021/distributed-cache/>分布式缓存系统的设计</a></li><h3>2020</h3><li><span class=grouped><i><time datetime=2020-12-12 pubdate>12.12
-</time></i></span><a href=https://sund.site/posts/2020/2020-12-12_notion-as-zettelkasten/>用 Notion 实践卡片盒笔记法</a></li><li><span class=grouped><i><time datetime=2020-06-06 pubdate>06.06
-</time></i></span><a href=https://sund.site/posts/2020/2020-6-6_career_strategies/>职业生涯说明书</a></li><li><span class=grouped><i><time datetime=2020-05-10 pubdate>05.10
-</time></i></span><a href=https://sund.site/posts/2020/2020-5-10_build_world_2_0/>译文：重建世界2.0</a></li><li><span class=grouped><i><time datetime=2020-03-08 pubdate>03.08
-</time></i></span><a href=https://sund.site/posts/2020/2020-3-8_the_irishman/>看懂电影《爱尔兰人》</a></li><li><span class=grouped><i><time datetime=2020-02-17 pubdate>02.17
-</time></i></span><a href=https://sund.site/posts/2020/2020-2-17_wfh/>番茄工作法和Keep是绝配</a></li><li><span class=grouped><i><time datetime=2020-01-27 pubdate>01.27
-</time></i></span><a href=https://sund.site/posts/2020/2020-1-27_rumour/>谣言的利与弊</a></li><li><span class=grouped><i><time datetime=2020-01-19 pubdate>01.19
-</time></i></span><a href=https://sund.site/posts/2020/2020-1-19_xnheulpb/>如何练习双拼输入法</a></li><li><span class=grouped><i><time datetime=2020-01-05 pubdate>01.05
-</time></i></span><a href=https://sund.site/posts/2020/2020-1-5_ningbo/>宁波见闻</a></li><h3>2019</h3><li><span class=grouped><i><time datetime=2019-12-28 pubdate>12.28
-</time></i></span><a href=https://sund.site/posts/2019/2019-12-28_learn-to-write/>一篇心得，开始2020年写作之旅</a></li><li><span class=grouped><i><time datetime=2019-12-15 pubdate>12.15
-</time></i></span><a href=https://sund.site/posts/2019/ted-nelson/>互联网曾经有另一种可能</a></li><li><span class=grouped><i><time datetime=2019-12-08 pubdate>12.08
-</time></i></span><a href=https://sund.site/posts/2019/permanent-record/>我们的隐私被谁拿走了</a></li><li><span class=grouped><i><time datetime=2019-12-05 pubdate>12.05
-</time></i></span><a href=https://sund.site/posts/2019/what-is-hacking/>Kevin Kelly's Hacking 和 《列子天瑞》的盗亦有道</a></li><li><span class=grouped><i><time datetime=2019-11-24 pubdate>11.24
-</time></i></span><a href=https://sund.site/posts/2019/macbook-hidpi/>为 Mac OS 10.15 开启 HiDPI，让 2K 显示器更舒适</a></li><li><span class=grouped><i><time datetime=2019-11-18 pubdate>11.18
-</time></i></span><a href=https://sund.site/posts/2019/all-tag-in-evernote/>抛弃笔记本，完全用标签管理笔记有什么需要注意的</a></li><li><span class=grouped><i><time datetime=2019-11-14 pubdate>11.14
-</time></i></span><a href=https://sund.site/posts/2019/attention-model/>注意力的边缘</a></li><li><span class=grouped><i><time datetime=2019-11-14 pubdate>11.14
-</time></i></span><a href=https://sund.site/posts/2019/ricoh-gr2-settings/>Ricoh GR2 参数说明</a></li><li><span class=grouped><i><time datetime=2019-10-07 pubdate>10.07
-</time></i></span><a href=https://sund.site/posts/2019/nintendo-switch-network-opt/>Nintendo Switch 联机优化策略</a></li><li><span class=grouped><i><time datetime=2019-09-02 pubdate>09.02
-</time></i></span><a href=https://sund.site/posts/2019/aug-routine/>8月做了什么</a></li><li><span class=grouped><i><time datetime=2019-04-11 pubdate>04.11
-</time></i></span><a href=https://sund.site/posts/2019/jp-travel/>制定一个人的日本旅行计划</a></li><h3>2018</h3><li><span class=grouped><i><time datetime=2018-10-04 pubdate>10.04
-</time></i></span><a href=https://sund.site/posts/2018/csqstz/>跨过真实和虚无的河</a></li><h3>2017</h3><li><span class=grouped><i><time datetime=2017-07-14 pubdate>07.14
-</time></i></span><a href=https://sund.site/posts/2017/python-3/>《Python源码剖析》第三部分——Python虚拟机进阶</a></li><li><span class=grouped><i><time datetime=2017-07-13 pubdate>07.13
-</time></i></span><a href=https://sund.site/posts/2017/python-2/>《Python源码剖析》第二部分——Python虚拟机基础</a></li><li><span class=grouped><i><time datetime=2017-07-12 pubdate>07.12
-</time></i></span><a href=https://sund.site/posts/2017/python/>《Python源码剖析》第一部分——Python对象基础</a></li><li><span class=grouped><i><time datetime=2017-01-19 pubdate>01.19
-</time></i></span><a href=https://sund.site/posts/2017/investment/>一些投资知识</a></li><li><span class=grouped><i><time datetime=2017-01-11 pubdate>01.11
-</time></i></span><a href=https://sund.site/posts/2017/py-str/>Python2 中字符类型的一些坑</a></li><h3>2016</h3><li><span class=grouped><i><time datetime=2016-12-28 pubdate>12.28
-</time></i></span><a href=https://sund.site/posts/2016/py-yield/>Python yield关键字的底层实现</a></li><li><span class=grouped><i><time datetime=2016-10-25 pubdate>10.25
-</time></i></span><a href=https://sund.site/posts/2016/py-pythonic/>Python 巧妙地将rpc接口封装成pythonic的链式调用</a></li><li><span class=grouped><i><time datetime=2016-10-19 pubdate>10.19
-</time></i></span><a href=https://sund.site/posts/2016/py-fabric/>Python Fabric库无法启动后台进程的问题和解决办法</a></li><li><span class=grouped><i><time datetime=2016-10-11 pubdate>10.11
-</time></i></span><a href=https://sund.site/posts/2016/py-defaultdict/>Python defaultdict结构作计数器的用法</a></li><li><span class=grouped><i><time datetime=2016-08-25 pubdate>08.25
-</time></i></span><a href=https://sund.site/posts/2016/talk-is-cheap/>怎样的建议才有价值</a></li><h3>2013</h3><li><span class=grouped><i><time datetime=2013-01-04 pubdate>01.04
-</time></i></span><a href=https://sund.site/posts/2013/macbook_ubuntu/>macbook安装ubuntu</a></li></ul><p id=search-empty class=search-empty hidden>没有匹配的文章</p><small><div><a href=https://sund.site/tags/agent/>#Agent</a>&nbsp;
-<a href=https://sund.site/tags/agent-%E6%A1%86%E6%9E%B6/>#Agent 框架</a>&nbsp;
-<a href=https://sund.site/tags/agent-%E8%AE%BE%E8%AE%A1/>#Agent 设计</a>&nbsp;
-<a href=https://sund.site/tags/agileuser-story/>#Agile，user-Story</a>&nbsp;
-<a href=https://sund.site/tags/ai/>#AI</a>&nbsp;
-<a href=https://sund.site/tags/ai-agent/>#AI Agent</a>&nbsp;
-<a href=https://sund.site/tags/ai-first/>#AI-First</a>&nbsp;
-<a href=https://sund.site/tags/api/>#Api</a>&nbsp;
-<a href=https://sund.site/tags/audit/>#Audit</a>&nbsp;
-<a href=https://sund.site/tags/automated-development/>#Automated Development</a>&nbsp;
-<a href=https://sund.site/tags/autonomous/>#Autonomous</a>&nbsp;
-<a href=https://sund.site/tags/claude-code/>#Claude Code</a>&nbsp;
-<a href=https://sund.site/tags/codex/>#Codex</a>&nbsp;
-<a href=https://sund.site/tags/codex-cli/>#Codex CLI</a>&nbsp;
-<a href=https://sund.site/tags/coding-agents/>#Coding Agents</a>&nbsp;
-<a href=https://sund.site/tags/company-brain/>#Company Brain</a>&nbsp;
-<a href=https://sund.site/tags/craft/>#Craft</a>&nbsp;
-<a href=https://sund.site/tags/deepwiki/>#Deepwiki</a>&nbsp;
-<a href=https://sund.site/tags/design/>#Design</a>&nbsp;
-<a href=https://sund.site/tags/design-patterns/>#Design-Patterns</a>&nbsp;
-<a href=https://sund.site/tags/docker/>#Docker</a>&nbsp;
-<a href=https://sund.site/tags/engineering/>#Engineering</a>&nbsp;
-<a href=https://sund.site/tags/evernote/>#Evernote</a>&nbsp;
-<a href=https://sund.site/tags/fluentbit/>#Fluentbit</a>&nbsp;
-<a href=https://sund.site/tags/go/>#Go</a>&nbsp;
-<a href=https://sund.site/tags/hermes-agent/>#Hermes Agent</a>&nbsp;
-<a href=https://sund.site/tags/human-value/>#Human Value</a>&nbsp;
-<a href=https://sund.site/tags/judgment/>#Judgment</a>&nbsp;
-<a href=https://sund.site/tags/langchain/>#Langchain</a>&nbsp;
-<a href=https://sund.site/tags/learning-loop/>#Learning Loop</a>&nbsp;
-<a href=https://sund.site/tags/linux/>#Linux</a>&nbsp;
-<a href=https://sund.site/tags/llm/>#LLM</a>&nbsp;
-<a href=https://sund.site/tags/llm-knowledge-management/>#Llm Knowledge Management</a>&nbsp;
-<a href=https://sund.site/tags/loop/>#Loop</a>&nbsp;
-<a href=https://sund.site/tags/loop-engineering/>#Loop Engineering</a>&nbsp;
-<a href=https://sund.site/tags/loss-function/>#Loss-Function</a>&nbsp;
-<a href=https://sund.site/tags/mac/>#Mac</a>&nbsp;
-<a href=https://sund.site/tags/macbook/>#MacBook</a>&nbsp;
-<a href=https://sund.site/tags/mcp/>#MCP</a>&nbsp;
-<a href=https://sund.site/tags/memory-leak/>#Memory Leak</a>&nbsp;
-<a href=https://sund.site/tags/nintendo/>#Nintendo</a>&nbsp;
-<a href=https://sund.site/tags/notion/>#Notion</a>&nbsp;
-<a href=https://sund.site/tags/omakub/>#Omakub</a>&nbsp;
-<a href=https://sund.site/tags/organizational-ai/>#Organizational AI</a>&nbsp;
-<a href=https://sund.site/tags/philosophy/>#Philosophy</a>&nbsp;
-<a href=https://sund.site/tags/pi-agent/>#PI Agent</a>&nbsp;
-<a href=https://sund.site/tags/prometheus/>#Prometheus</a>&nbsp;
-<a href=https://sund.site/tags/python/>#Python</a>&nbsp;
-<a href=https://sund.site/tags/redis/>#Redis</a>&nbsp;
-<a href=https://sund.site/tags/seth-rosen/>#Seth Rosen</a>&nbsp;
-<a href=https://sund.site/tags/skill/>#Skill</a>&nbsp;
-<a href=https://sund.site/tags/sse/>#Sse</a>&nbsp;
-<a href=https://sund.site/tags/taste/>#Taste</a>&nbsp;
-<a href=https://sund.site/tags/testing/>#Testing</a>&nbsp;
-<a href=https://sund.site/tags/tool-calling/>#Tool Calling</a>&nbsp;
-<a href=https://sund.site/tags/translation/>#Translation</a>&nbsp;
-<a href=https://sund.site/tags/unit-test/>#Unit Test</a>&nbsp;
-<a href=https://sund.site/tags/vibe-coding/>#Vibe Coding</a>&nbsp;
-<a href=https://sund.site/tags/warp/>#Warp</a>&nbsp;
-<a href=https://sund.site/tags/windows/>#Windows</a>&nbsp;
-<a href=https://sund.site/tags/zettelkasten/>#Zettelkasten</a>&nbsp;
-<a href=https://sund.site/tags/%E5%86%99%E4%BD%9C/>#写作</a>&nbsp;
-<a href=https://sund.site/tags/%E5%88%86%E5%B8%83%E5%BC%8F/>#分布式</a>&nbsp;
-<a href=https://sund.site/tags/%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86/>#工程管理</a>&nbsp;
-<a href=https://sund.site/tags/%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3/>#技术文档</a>&nbsp;
-<a href=https://sund.site/tags/%E6%8A%95%E8%B5%84/>#投资</a>&nbsp;
-<a href=https://sund.site/tags/%E6%91%84%E5%BD%B1/>#摄影</a>&nbsp;
-<a href=https://sund.site/tags/%E6%97%85%E8%A1%8C/>#旅行</a>&nbsp;
-<a href=https://sund.site/tags/%E6%97%A5%E5%B8%B8%E8%AE%B0%E5%BD%95/>#日常记录</a>&nbsp;
-<a href=https://sund.site/tags/%E6%99%BA%E8%83%BD%E4%BD%93%E6%9E%B6%E6%9E%84/>#智能体架构</a>&nbsp;
-<a href=https://sund.site/tags/%E7%94%B5%E5%BD%B1/>#电影</a>&nbsp;
-<a href=https://sund.site/tags/%E7%BC%93%E5%AD%98/>#缓存</a>&nbsp;
-<a href=https://sund.site/tags/%E8%81%8C%E4%B8%9A%E8%A7%84%E5%88%92/>#职业规划</a>&nbsp;
-<a href=https://sund.site/tags/%E8%AF%BB%E4%B9%A6%E6%B2%9F%E9%80%9A%E8%BD%AF%E6%8A%80%E8%83%BD/>#读书，沟通，软技能</a>&nbsp;
-<a href=https://sund.site/tags/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/>#软件开发</a>&nbsp;
-<a href=https://sund.site/tags/%E8%BE%93%E5%85%A5%E6%B3%95/>#输入法</a>&nbsp;
-<a href=https://sund.site/tags/%E8%BE%B9%E7%BC%98%E8%AE%A1%E7%AE%97/>#边缘计算</a>&nbsp;
-<a href=https://sund.site/tags/%E9%94%99%E8%AF%AF%E6%97%A5%E5%BF%97/>#错误日志</a>&nbsp;</div></small></content></main><footer>订阅 <a href=/index.xml>RSS</a>。<br>由 Hugo Bear Neo 驱动<br>版权所有 © 2013-2026, Steve Sun
+</time></i></span><a href=https://stevedsun.github.io/posts/2026/how-to-build-taste/>【译文】当 AI 什么都能生成，如何建立品味</a></li><li><span class=grouped><i><time datetime=2026-07-02 pubdate>07.02
+</time></i></span><a href=https://stevedsun.github.io/posts/2026/20-loop-design-patterns-every-ai-engineer-should-know/>【译文】每个 AI 工程师都应该知道的 20 个循环设计模式</a></li><li><span class=grouped><i><time datetime=2026-06-25 pubdate>06.25
+</time></i></span><a href=https://stevedsun.github.io/posts/2026/factory-engineers/>【译文】我们现在是工厂工程师，不是产品工程师</a></li><li><span class=grouped><i><time datetime=2026-06-18 pubdate>06.18
+</time></i></span><a href=https://stevedsun.github.io/posts/2026/the-art-of-loop-engineering/>【译文】循环工程的艺术</a></li><li><span class=grouped><i><time datetime=2026-06-16 pubdate>06.16
+</time></i></span><a href=https://stevedsun.github.io/posts/2026/dont-implement-company-brain-expect-learning-loop/>【译文】请不要搞个"企业大脑"就指望自动形成学习循环</a></li><li><span class=grouped><i><time datetime=2026-06-14 pubdate>06.14
+</time></i></span><a href=https://stevedsun.github.io/posts/2026/autonomous-long-running-coding-agents/>【译文】自主长时运行编程 Agent</a></li><li><span class=grouped><i><time datetime=2026-06-11 pubdate>06.11
+</time></i></span><a href=https://stevedsun.github.io/posts/2026/goal-loss-functions-distill-product/>【译文】/goal + 损失函数：如何用一条指令在 30 小时内蒸馏一个产品</a></li><li><span class=grouped><i><time datetime=2026-06-07 pubdate>06.07
+</time></i></span><a href=https://stevedsun.github.io/posts/2026/how-i-use-hermes-agent/>我怎么用 Hermes Agent 写代码</a></li><li><span class=grouped><i><time datetime=2026-06-03 pubdate>06.03
+</time></i></span><a href=https://stevedsun.github.io/posts/2026/running-an-ai-native-engineering-org/>【译文】运行一个 AI-native 的工程团队</a></li><li><span class=grouped><i><time datetime=2026-05-29 pubdate>05.29
+</time></i></span><a href=https://stevedsun.github.io/posts/2026/you-can-just-say-it/>【译文】你可以直接这么说</a></li><li><span class=grouped><i><time datetime=2026-05-26 pubdate>05.26
+</time></i></span><a href=https://stevedsun.github.io/posts/2026/how-to-make-an-agent/>如何设计一个智能体（AI Agent）</a></li><li><span class=grouped><i><time datetime=2026-05-25 pubdate>05.25
+</time></i></span><a href=https://stevedsun.github.io/posts/2026/why-your-ai-first-strategy-translation/>【译文】为什么你的"AI-First"策略很可能是错的</a></li><li><span class=grouped><i><time datetime=2026-04-20 pubdate>04.20
+</time></i></span><a href=https://stevedsun.github.io/posts/2026/ai-agent-tool-comparison-mcp-transitional/>AI Agent 工具对比：MCP 为什么只是个过渡产物</a></li><h3>2025</h3><li><span class=grouped><i><time datetime=2025-11-03 pubdate>11.03
+</time></i></span><a href=https://stevedsun.github.io/posts/2025/ext-judging/>外部化的J人</a></li><li><span class=grouped><i><time datetime=2025-10-22 pubdate>10.22
+</time></i></span><a href=https://stevedsun.github.io/posts/2025/omarchy-cn-setup/>Omarchy 一些中文环境下的设置</a></li><li><span class=grouped><i><time datetime=2025-10-08 pubdate>10.08
+</time></i></span><a href=https://stevedsun.github.io/posts/2025/ai-e2e-testing/>AI Agent + 产品经理 = 产品测试工程师</a></li><li><span class=grouped><i><time datetime=2025-07-19 pubdate>07.19
+</time></i></span><a href=https://stevedsun.github.io/posts/2025/retro-kernel-panic/>遇到 Linux 系统 Kernel Panic 了该如何应对</a></li><li><span class=grouped><i><time datetime=2025-07-13 pubdate>07.13
+</time></i></span><a href=https://stevedsun.github.io/posts/2025/how-to-deal-with-elders/>如何与「老登」相处</a></li><li><span class=grouped><i><time datetime=2025-06-02 pubdate>06.02
+</time></i></span><a href=https://stevedsun.github.io/posts/2025/ast-chunk/>Cursor等AI编程工具的背后原理</a></li><li><span class=grouped><i><time datetime=2025-05-24 pubdate>05.24
+</time></i></span><a href=https://stevedsun.github.io/posts/2025/build-deepwiki/>DeepWIKI 是如何工作的</a></li><li><span class=grouped><i><time datetime=2025-05-13 pubdate>05.13
+</time></i></span><a href=https://stevedsun.github.io/posts/2025/super-communicator/>读完这本书，沟通将是一个有迹可循的过程</a></li><li><span class=grouped><i><time datetime=2025-05-06 pubdate>05.06
+</time></i></span><a href=https://stevedsun.github.io/posts/2025/go-performance/>Go服务端性能的一般解决思路</a></li><li><span class=grouped><i><time datetime=2025-05-01 pubdate>05.01
+</time></i></span><a href=https://stevedsun.github.io/posts/2025/do-not-vibe-testing/>为什么不应该让AI生成单元测试</a></li><li><span class=grouped><i><time datetime=2025-04-29 pubdate>04.29
+</time></i></span><a href=https://stevedsun.github.io/posts/2025/hand-on-enablement/>Hand on Enablement</a></li><li><span class=grouped><i><time datetime=2025-03-23 pubdate>03.23
+</time></i></span><a href=https://stevedsun.github.io/posts/2025/pairing-with-ai-02/>与AI协作编程──痛点篇</a></li><h3>2024</h3><li><span class=grouped><i><time datetime=2024-12-11 pubdate>12.11
+</time></i></span><a href=https://stevedsun.github.io/posts/2024/pairing-with-ai-01/>与AI协作编程──测试篇</a></li><li><span class=grouped><i><time datetime=2024-11-21 pubdate>11.21
+</time></i></span><a href=https://stevedsun.github.io/posts/2024/go-dependency-inject/>Go 语言的依赖倒置</a></li><li><span class=grouped><i><time datetime=2024-10-24 pubdate>10.24
+</time></i></span><a href=https://stevedsun.github.io/posts/2024/metrics-project-retro/>监控系统项目复盘</a></li><li><span class=grouped><i><time datetime=2024-09-16 pubdate>09.16
+</time></i></span><a href=https://stevedsun.github.io/posts/2024/symbiosis/>磨合</a></li><li><span class=grouped><i><time datetime=2024-08-31 pubdate>08.31
+</time></i></span><a href=https://stevedsun.github.io/posts/2024/windows-efficient-setup/>Windows Efficient Setup</a></li><li><span class=grouped><i><time datetime=2024-07-13 pubdate>07.13
+</time></i></span><a href=https://stevedsun.github.io/posts/2024/restful-api-cookbook/>RESTful Web Service Cookbook 笔记</a></li><li><span class=grouped><i><time datetime=2024-06-23 pubdate>06.23
+</time></i></span><a href=https://stevedsun.github.io/posts/2024/leshan/>乐山游记</a></li><li><span class=grouped><i><time datetime=2024-05-17 pubdate>05.17
+</time></i></span><a href=https://stevedsun.github.io/posts/2024/ricoh_gr2_sharing/>Ricoh GR 2 使用心得</a></li><li><span class=grouped><i><time datetime=2024-04-15 pubdate>04.15
+</time></i></span><a href=https://stevedsun.github.io/posts/2024/audit-system-design/>如何设计一个符合工业标准的审计系统</a></li><h3>2023</h3><li><span class=grouped><i><time datetime=2023-12-25 pubdate>12.25
+</time></i></span><a href=https://stevedsun.github.io/posts/2023/2023-year-summary/>2023 年终个人总结</a></li><li><span class=grouped><i><time datetime=2023-09-13 pubdate>09.13
+</time></i></span><a href=https://stevedsun.github.io/posts/2023/go-server-side-events/>Go Server Side Events</a></li><li><span class=grouped><i><time datetime=2023-06-27 pubdate>06.27
+</time></i></span><a href=https://stevedsun.github.io/posts/2023/goroutine-leak/>Go 内存泄漏常见模式</a></li><li><span class=grouped><i><time datetime=2023-04-07 pubdate>04.07
+</time></i></span><a href=https://stevedsun.github.io/posts/2023/user-story-mapping/>用户故事地图</a></li><li><span class=grouped><i><time datetime=2023-01-19 pubdate>01.19
+</time></i></span><a href=https://stevedsun.github.io/posts/2023/python-packaging/>Python 依赖管理工具的研究</a></li><h3>2022</h3><li><span class=grouped><i><time datetime=2022-12-04 pubdate>12.04
+</time></i></span><a href=https://stevedsun.github.io/posts/2022/essay-2022-12-04/>构建一幅图景，了解一个环境</a></li><li><span class=grouped><i><time datetime=2022-11-24 pubdate>11.24
+</time></i></span><a href=https://stevedsun.github.io/posts/2022/implementing-prometheus-exporter-for-fluentbit/>Implementing a Prometheus Exporter for Fluent-bit</a></li><li><span class=grouped><i><time datetime=2022-11-01 pubdate>11.01
+</time></i></span><a href=https://stevedsun.github.io/posts/2022/fogg-behavior-model/>渐进式地改变生活习惯——我对福格行为模型的理解</a></li><li><span class=grouped><i><time datetime=2022-08-23 pubdate>08.23
+</time></i></span><a href=https://stevedsun.github.io/posts/2022/write-error-message/>规范的错误信息</a></li><li><span class=grouped><i><time datetime=2022-08-21 pubdate>08.21
+</time></i></span><a href=https://stevedsun.github.io/posts/2022/technical-writing/>技术文档写作指南</a></li><li><span class=grouped><i><time datetime=2022-08-14 pubdate>08.14
+</time></i></span><a href=https://stevedsun.github.io/posts/2022/%E5%88%86%E6%89%8B%E7%9A%84%E5%86%B3%E5%BF%83%E7%BB%86%E8%8A%82%E5%88%86%E6%9E%90/>《分手的决心》细节分析</a></li><li><span class=grouped><i><time datetime=2022-08-08 pubdate>08.08
+</time></i></span><a href=https://stevedsun.github.io/posts/2022/3_ways_to_access_host_system_in_container/>3 Ways to Access Host System in a Docker Container</a></li><li><span class=grouped><i><time datetime=2022-08-04 pubdate>08.04
+</time></i></span><a href=https://stevedsun.github.io/posts/2022/2022-08-04/>品味和效率</a></li><li><span class=grouped><i><time datetime=2022-07-31 pubdate>07.31
+</time></i></span><a href=https://stevedsun.github.io/posts/2022/notion-as-a-dashboard/>Notion as a Dashboard</a></li><li><span class=grouped><i><time datetime=2022-05-08 pubdate>05.08
+</time></i></span><a href=https://stevedsun.github.io/posts/2022/building-a-file-parser/>Building a File Parser</a></li><h3>2021</h3><li><span class=grouped><i><time datetime=2021-03-18 pubdate>03.18
+</time></i></span><a href=https://stevedsun.github.io/posts/2021/distributed-cache/>分布式缓存系统的设计</a></li><h3>2020</h3><li><span class=grouped><i><time datetime=2020-12-12 pubdate>12.12
+</time></i></span><a href=https://stevedsun.github.io/posts/2020/2020-12-12_notion-as-zettelkasten/>用 Notion 实践卡片盒笔记法</a></li><li><span class=grouped><i><time datetime=2020-06-06 pubdate>06.06
+</time></i></span><a href=https://stevedsun.github.io/posts/2020/2020-6-6_career_strategies/>职业生涯说明书</a></li><li><span class=grouped><i><time datetime=2020-05-10 pubdate>05.10
+</time></i></span><a href=https://stevedsun.github.io/posts/2020/2020-5-10_build_world_2_0/>译文：重建世界2.0</a></li><li><span class=grouped><i><time datetime=2020-03-08 pubdate>03.08
+</time></i></span><a href=https://stevedsun.github.io/posts/2020/2020-3-8_the_irishman/>看懂电影《爱尔兰人》</a></li><li><span class=grouped><i><time datetime=2020-02-17 pubdate>02.17
+</time></i></span><a href=https://stevedsun.github.io/posts/2020/2020-2-17_wfh/>番茄工作法和Keep是绝配</a></li><li><span class=grouped><i><time datetime=2020-01-27 pubdate>01.27
+</time></i></span><a href=https://stevedsun.github.io/posts/2020/2020-1-27_rumour/>谣言的利与弊</a></li><li><span class=grouped><i><time datetime=2020-01-19 pubdate>01.19
+</time></i></span><a href=https://stevedsun.github.io/posts/2020/2020-1-19_xnheulpb/>如何练习双拼输入法</a></li><li><span class=grouped><i><time datetime=2020-01-05 pubdate>01.05
+</time></i></span><a href=https://stevedsun.github.io/posts/2020/2020-1-5_ningbo/>宁波见闻</a></li><h3>2019</h3><li><span class=grouped><i><time datetime=2019-12-28 pubdate>12.28
+</time></i></span><a href=https://stevedsun.github.io/posts/2019/2019-12-28_learn-to-write/>一篇心得，开始2020年写作之旅</a></li><li><span class=grouped><i><time datetime=2019-12-15 pubdate>12.15
+</time></i></span><a href=https://stevedsun.github.io/posts/2019/ted-nelson/>互联网曾经有另一种可能</a></li><li><span class=grouped><i><time datetime=2019-12-08 pubdate>12.08
+</time></i></span><a href=https://stevedsun.github.io/posts/2019/permanent-record/>我们的隐私被谁拿走了</a></li><li><span class=grouped><i><time datetime=2019-12-05 pubdate>12.05
+</time></i></span><a href=https://stevedsun.github.io/posts/2019/what-is-hacking/>Kevin Kelly's Hacking 和 《列子天瑞》的盗亦有道</a></li><li><span class=grouped><i><time datetime=2019-11-24 pubdate>11.24
+</time></i></span><a href=https://stevedsun.github.io/posts/2019/macbook-hidpi/>为 Mac OS 10.15 开启 HiDPI，让 2K 显示器更舒适</a></li><li><span class=grouped><i><time datetime=2019-11-18 pubdate>11.18
+</time></i></span><a href=https://stevedsun.github.io/posts/2019/all-tag-in-evernote/>抛弃笔记本，完全用标签管理笔记有什么需要注意的</a></li><li><span class=grouped><i><time datetime=2019-11-14 pubdate>11.14
+</time></i></span><a href=https://stevedsun.github.io/posts/2019/attention-model/>注意力的边缘</a></li><li><span class=grouped><i><time datetime=2019-11-14 pubdate>11.14
+</time></i></span><a href=https://stevedsun.github.io/posts/2019/ricoh-gr2-settings/>Ricoh GR2 参数说明</a></li><li><span class=grouped><i><time datetime=2019-10-07 pubdate>10.07
+</time></i></span><a href=https://stevedsun.github.io/posts/2019/nintendo-switch-network-opt/>Nintendo Switch 联机优化策略</a></li><li><span class=grouped><i><time datetime=2019-09-02 pubdate>09.02
+</time></i></span><a href=https://stevedsun.github.io/posts/2019/aug-routine/>8月做了什么</a></li><li><span class=grouped><i><time datetime=2019-04-11 pubdate>04.11
+</time></i></span><a href=https://stevedsun.github.io/posts/2019/jp-travel/>制定一个人的日本旅行计划</a></li><h3>2018</h3><li><span class=grouped><i><time datetime=2018-10-04 pubdate>10.04
+</time></i></span><a href=https://stevedsun.github.io/posts/2018/csqstz/>跨过真实和虚无的河</a></li><h3>2017</h3><li><span class=grouped><i><time datetime=2017-07-14 pubdate>07.14
+</time></i></span><a href=https://stevedsun.github.io/posts/2017/python-3/>《Python源码剖析》第三部分——Python虚拟机进阶</a></li><li><span class=grouped><i><time datetime=2017-07-13 pubdate>07.13
+</time></i></span><a href=https://stevedsun.github.io/posts/2017/python-2/>《Python源码剖析》第二部分——Python虚拟机基础</a></li><li><span class=grouped><i><time datetime=2017-07-12 pubdate>07.12
+</time></i></span><a href=https://stevedsun.github.io/posts/2017/python/>《Python源码剖析》第一部分——Python对象基础</a></li><li><span class=grouped><i><time datetime=2017-01-19 pubdate>01.19
+</time></i></span><a href=https://stevedsun.github.io/posts/2017/investment/>一些投资知识</a></li><li><span class=grouped><i><time datetime=2017-01-11 pubdate>01.11
+</time></i></span><a href=https://stevedsun.github.io/posts/2017/py-str/>Python2 中字符类型的一些坑</a></li><h3>2016</h3><li><span class=grouped><i><time datetime=2016-12-28 pubdate>12.28
+</time></i></span><a href=https://stevedsun.github.io/posts/2016/py-yield/>Python yield关键字的底层实现</a></li><li><span class=grouped><i><time datetime=2016-10-25 pubdate>10.25
+</time></i></span><a href=https://stevedsun.github.io/posts/2016/py-pythonic/>Python 巧妙地将rpc接口封装成pythonic的链式调用</a></li><li><span class=grouped><i><time datetime=2016-10-19 pubdate>10.19
+</time></i></span><a href=https://stevedsun.github.io/posts/2016/py-fabric/>Python Fabric库无法启动后台进程的问题和解决办法</a></li><li><span class=grouped><i><time datetime=2016-10-11 pubdate>10.11
+</time></i></span><a href=https://stevedsun.github.io/posts/2016/py-defaultdict/>Python defaultdict结构作计数器的用法</a></li><li><span class=grouped><i><time datetime=2016-08-25 pubdate>08.25
+</time></i></span><a href=https://stevedsun.github.io/posts/2016/talk-is-cheap/>怎样的建议才有价值</a></li><h3>2013</h3><li><span class=grouped><i><time datetime=2013-01-04 pubdate>01.04
+</time></i></span><a href=https://stevedsun.github.io/posts/2013/macbook_ubuntu/>macbook安装ubuntu</a></li></ul><p id=search-empty class=search-empty hidden>没有匹配的文章</p><small><div><a href=https://stevedsun.github.io/tags/agent/>#Agent</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/agent-%E6%A1%86%E6%9E%B6/>#Agent 框架</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/agent-%E8%AE%BE%E8%AE%A1/>#Agent 设计</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/agileuser-story/>#Agile，user-Story</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/ai/>#AI</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/ai-agent/>#AI Agent</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/ai-first/>#AI-First</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/api/>#Api</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/audit/>#Audit</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/automated-development/>#Automated Development</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/autonomous/>#Autonomous</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/claude-code/>#Claude Code</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/codex/>#Codex</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/codex-cli/>#Codex CLI</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/coding-agents/>#Coding Agents</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/company-brain/>#Company Brain</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/craft/>#Craft</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/deepwiki/>#Deepwiki</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/design/>#Design</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/design-patterns/>#Design-Patterns</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/docker/>#Docker</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/engineering/>#Engineering</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/evernote/>#Evernote</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/fluentbit/>#Fluentbit</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/go/>#Go</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/hermes-agent/>#Hermes Agent</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/human-value/>#Human Value</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/judgment/>#Judgment</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/langchain/>#Langchain</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/learning-loop/>#Learning Loop</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/linux/>#Linux</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/llm/>#LLM</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/llm-knowledge-management/>#Llm Knowledge Management</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/loop/>#Loop</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/loop-engineering/>#Loop Engineering</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/loss-function/>#Loss-Function</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/mac/>#Mac</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/macbook/>#MacBook</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/mcp/>#MCP</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/memory-leak/>#Memory Leak</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/nintendo/>#Nintendo</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/notion/>#Notion</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/omakub/>#Omakub</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/organizational-ai/>#Organizational AI</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/philosophy/>#Philosophy</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/pi-agent/>#PI Agent</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/prometheus/>#Prometheus</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/python/>#Python</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/redis/>#Redis</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/seth-rosen/>#Seth Rosen</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/skill/>#Skill</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/sse/>#Sse</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/taste/>#Taste</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/testing/>#Testing</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/tool-calling/>#Tool Calling</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/translation/>#Translation</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/unit-test/>#Unit Test</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/vibe-coding/>#Vibe Coding</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/warp/>#Warp</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/windows/>#Windows</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/zettelkasten/>#Zettelkasten</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E5%86%99%E4%BD%9C/>#写作</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E5%88%86%E5%B8%83%E5%BC%8F/>#分布式</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86/>#工程管理</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3/>#技术文档</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E6%8A%95%E8%B5%84/>#投资</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E6%91%84%E5%BD%B1/>#摄影</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E6%97%85%E8%A1%8C/>#旅行</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E6%97%A5%E5%B8%B8%E8%AE%B0%E5%BD%95/>#日常记录</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E6%99%BA%E8%83%BD%E4%BD%93%E6%9E%B6%E6%9E%84/>#智能体架构</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E7%94%B5%E5%BD%B1/>#电影</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E7%BC%93%E5%AD%98/>#缓存</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E8%81%8C%E4%B8%9A%E8%A7%84%E5%88%92/>#职业规划</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E8%AF%BB%E4%B9%A6%E6%B2%9F%E9%80%9A%E8%BD%AF%E6%8A%80%E8%83%BD/>#读书，沟通，软技能</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/>#软件开发</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E8%BE%93%E5%85%A5%E6%B3%95/>#输入法</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E8%BE%B9%E7%BC%98%E8%AE%A1%E7%AE%97/>#边缘计算</a>&nbsp;
+<a href=https://stevedsun.github.io/tags/%E9%94%99%E8%AF%AF%E6%97%A5%E5%BF%97/>#错误日志</a>&nbsp;</div></small></content></main><footer>订阅 <a href=/index.xml>RSS</a>。<br>由 Hugo Bear Neo 驱动<br>版权所有 © 2013-2026, Steve Sun
 <a href=/sitemap.xml>站点地图</a>。</footer><div aria-hidden=true id=paper-texture></div><style>#paper-texture{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:var(--paper-texture-opacity,.02);mix-blend-mode:var(--paper-blend,multiply);background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.16  0 0 0 0 0.15  0 0 0 0 0.13  0 0 0 0.9 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");background-repeat:repeat}</style><button class=theme-toggle id=theme-toggle type=button aria-label="Toggle dark mode" title="Toggle dark mode">
 <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
 <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>

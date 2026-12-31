@@ -1,4 +1,4 @@
-# stevedsun.github.io — Hugo blog at sund.site
+# stevedsun.github.io — Hugo blog at stevedsun.github.io
 
 ## Project info
 - **Hugo** v0.150.1, module-based theme: `github.com/rokcso/hugo-bearblog-neo`
@@ -6,7 +6,7 @@
 - **Config**: `hugo.toml`
 - **Content**: `/content/posts/YYYY/slug.md` — date-based URL: `/posts/:year/:slug`
 - **Deploy**: GitHub Pages via GitHub Actions (.github/workflows/)
-- **Live**: https://sund.site
+- **Live**: https://stevedsun.github.io/（自定义域名 sund.site 2026-12-28 到期未续费，已停用）
 
 ## Key layout files
 | File | Purpose |

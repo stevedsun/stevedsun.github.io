@@ -33,7 +33,7 @@ description: "Deconstructing complex problems, writing about software design tas
   <p class="project-desc">A Chrome extension that shows a random quote on every new tab.</p>
 </li>
 <li>
-  <p class="project-title"><a href="https://f1.sund.site">F1 MAP</a> <span class="project-meta">Online</span></p>
+  <p class="project-title"><a href="https://f1-maps.vercel.app">F1 MAP</a> <span class="project-meta">Online</span></p>
   <p class="project-desc">Interactive maps and information overview for F1 circuits.</p>
 </li>
 </ul>

@@ -33,7 +33,7 @@ description: "拆解复杂问题，聊聊软件设计品味，探索工程实践
   <p class="project-desc">一个 Chrome 扩展，在新建标签页时随机展示一条名言。</p>
 </li>
 <li>
-  <p class="project-title"><a href="https://f1.sund.site">F1 MAP</a> <span class="project-meta">在线</span></p>
+  <p class="project-title"><a href="https://f1-maps.vercel.app">F1 MAP</a> <span class="project-meta">在线</span></p>
   <p class="project-desc">F1 各大赛道的交互式地图与信息概览。</p>
 </li>
 </ul>

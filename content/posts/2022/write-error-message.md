@@ -44,7 +44,7 @@ Google 文档原文：[Error Messages](https://developers.google.com/tech-writin
 
 ## 清晰的错误信息
 
-- 简明扼要，使用主动语态。（这方面内容可以参考[技术文档写作指南](https://sund.site/posts/2022/technical-writing/)）
+- 简明扼要，使用主动语态。（这方面内容可以参考[技术文档写作指南](/posts/2022/technical-writing/)）
 - 避免出现双重否定句式。
 - 让目标用户能够理解，即根据用户掌握的知识，提供有帮助的内容。
 - 专业术语应前后一致。

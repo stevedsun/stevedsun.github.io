@@ -1,6 +1,6 @@
 # 生成页面链接时使用的基本 URL，设置为你网站的 URL
 # The basic URL used to generate page links, set it to your website's URL.
-baseURL = "https://sund.site/"
+baseURL = "https://stevedsun.github.io/"
 title = "Steve Sun"
 description = "拆解复杂问题，聊聊软件设计品味，探索工程实践。AI Agent、Go 编程、软件工程。"
 languageCode = "zh-CN"
